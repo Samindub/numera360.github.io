@@ -15,12 +15,16 @@
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" type="image/png" href="images/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap" />
 <link rel="stylesheet" href="styles/style.css" />
+<link rel="stylesheet" href="styles/inner.css" />
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ContactPage","name":"Contact Numera 360","url":"https://www.numera360.com/contact.html"}
 </script>
 </head>
-<body>
+<body class="inner">
 <div class="brand-bar"></div>
 <header class="site-header">
   <div class="container header-inner">
@@ -40,7 +44,6 @@
 
 <section class="page-hero">
   <div class="container">
-    <span class="eyebrow">We'd love to hear from you</span>
     <h1>Let's talk numbers.</h1>
     <p>Send us a message or book a free 30-minute discovery call — we typically reply within one business day.</p>
   </div>
@@ -51,10 +54,10 @@
 <section>
   <div class="container contact-grid">
     <div class="contact-info">
-      <div class="info-card"><div class="ico">📍</div><div><strong>Visit</strong><span>502/09, Co-operative Road, Panagoda, Homagama, Sri Lanka</span></div></div>
-      <div class="info-card"><div class="ico">📞</div><div><strong>Call</strong><a href="tel:+94717071829">+94 71 707 1829</a><br/><a href="tel:+94717748364">+94 71 774 8364</a></div></div>
-      <div class="info-card"><div class="ico">✉</div><div><strong>Email</strong><a href="mailto:hello@numera360.com">hello@numera360.com</a></div></div>
-      <div class="info-card"><div class="ico">🕒</div><div><strong>Hours</strong><span>Mon – Fri · 9:00 AM – 6:00 PM (GMT+5:30)</span></div></div>
+      <div class="info-card"><div><strong>Visit us</strong><span>502/09, Co-operative Road, Panagoda, Homagama, Sri Lanka</span></div></div>
+      <div class="info-card"><div><strong>Call</strong><a href="tel:+94717071829">+94 71 707 1829</a><br/><a href="tel:+94717748364">+94 71 774 8364</a></div></div>
+      <div class="info-card"><div><strong>Email</strong><a href="mailto:hello@numera360.com">hello@numera360.com</a></div></div>
+      <div class="info-card"><div><strong>Hours</strong><span>Monday to Friday, 9:00 AM to 6:00 PM (GMT+5:30)</span></div></div>
       <div class="map-embed">
         <iframe title="Numera 360 office location" src="https://www.google.com/maps?q=Numera+360+Private+Limited&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
@@ -73,7 +76,7 @@
         <option>Tax & VAT</option><option>Payroll & HR</option><option>ERP & Advisory</option><option>Other</option>
       </select>
       <label for="cf-message">Message</label><textarea id="cf-message" name="message" required></textarea>
-      <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center">Send message</button>
+      <button type="submit" class="btn-send" style="width:100%;justify-content:center">Send message</button>
     </form>
   </div>
 </section>
