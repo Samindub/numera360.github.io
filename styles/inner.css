@@ -1,0 +1,48 @@
+/* Inner pages — matches home redesign */
+body.inner{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.65;background:#fbfaf7}
+body.inner h1,body.inner h2,body.inner h3,body.inner h4,body.inner .btn,body.inner .btn-send,body.inner label,body.inner .site-nav a,body.inner .info-card strong{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+body.inner h1{font-size:clamp(38px,5.5vw,64px);font-weight:700;line-height:1.04;letter-spacing:-.03em}
+body.inner h2{font-size:clamp(26px,3.2vw,38px);font-weight:700;letter-spacing:-.025em;line-height:1.12}
+body.inner h3{font-weight:600;letter-spacing:-.01em}
+body.inner a:focus-visible,body.inner button:focus-visible,body.inner input:focus-visible,body.inner select:focus-visible,body.inner textarea:focus-visible{outline:3px solid #c9a352;outline-offset:3px}
+/* page hero: light, left aligned */
+body.inner .page-hero{background:#fff;color:var(--navy);text-align:left;padding:72px 0 56px;border-bottom:1px solid var(--line)}
+body.inner .page-hero::before,body.inner .page-hero::after{display:none}
+body.inner .page-hero h1{color:var(--navy);margin:0 0 18px;max-width:14em}
+body.inner .page-hero p{color:#3d4c5e;max-width:34em;margin:0}
+body.inner section{padding:72px 0}
+/* about */
+body.inner .intro{max-width:760px;margin-left:max(24px,calc((100vw - 1200px)/2 + 24px));text-align:left}
+body.inner .intro p{font-size:20px;line-height:1.75;color:#2b3b4d}
+body.inner .value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+body.inner .value-card{background:none;border:0;border-top:3px solid var(--navy);border-radius:0;box-shadow:none;padding:22px 32px 0 0;margin-right:24px}
+body.inner .value-card:nth-child(2){border-color:#6b84a0}body.inner .value-card:nth-child(3){border-color:#c9a352}
+body.inner .section-head{text-align:left;margin-bottom:36px}
+body.inner .feature-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+body.inner .creds{border-left:3px solid #c9a352;padding-left:28px}
+body.inner .creds h3{font-size:17px;margin:0 0 2px;color:var(--navy)}body.inner .creds p{margin:0 0 20px;color:#3d4c5e}
+/* services */
+body.inner .svc-detail .svc-row{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;padding:48px 0;border-top:1px solid var(--line);align-items:start}
+body.inner .svc-detail .svc-row:first-child{border-top:0;padding-top:0}
+body.inner .svc-detail .svc-row h2{margin:0}
+body.inner .svc-detail .svc-row>div{display:block}
+/* contact */
+body.inner .info-card{display:block;padding:18px 0;border:0;border-top:1px solid var(--line);background:none;box-shadow:none;border-radius:0}
+body.inner .info-card strong{display:block;color:var(--navy);margin-bottom:2px}
+body.inner .info-card span,body.inner .info-card a{color:#2b3b4d}
+body.inner .contact-form{background:#fff;border:1px solid var(--line);border-radius:4px;box-shadow:none;padding:36px}
+body.inner .contact-form input,body.inner .contact-form select,body.inner .contact-form textarea{font:inherit;font-size:16px;border-radius:4px}
+body.inner .btn-send{display:block;width:100%;margin-top:18px;padding:15px 28px;background:#0a2540;color:#fff;font-weight:600;font-size:16px;border:0;border-radius:6px;cursor:pointer}
+body.inner .btn-send:hover{background:#12406f}
+/* cta band */
+body.inner .cta-band{background:#c9a352}
+body.inner .cta-band h2,body.inner .cta-band p{color:#0a2540}
+body.inner .cta-band .btn{background:#0a2540;color:#fff;border-radius:6px}
+@media(max-width:900px){body.inner section{padding:56px 0}body.inner .value-grid,body.inner .feature-grid,body.inner .svc-detail .svc-row{grid-template-columns:1fr;gap:20px}body.inner .value-card{margin:0 0 20px}}
+body.inner .svc-detail .svc-row>div{display:grid;grid-template-columns:.9fr 1.1fr;column-gap:48px;align-items:start}
+body.inner .svc-detail .svc-row>div>h2{grid-column:1;grid-row:1}
+body.inner .svc-detail .svc-row>div>p{grid-column:1;grid-row:2}
+body.inner .svc-detail .svc-row>div>ul{grid-column:2;grid-row:1/span 3;margin:0}
+body.inner .svc-detail .svc-row{display:block}
+body.inner .section-head,body.inner .section-head h2{text-align:left;margin-left:0;margin-right:0}
+@media(max-width:900px){body.inner .svc-detail .svc-row>div{display:block}}
