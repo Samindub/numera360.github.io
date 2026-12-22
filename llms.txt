@@ -11,9 +11,15 @@
 - [ERP and process design](https://www.numera360.com/services.html#erp): ERP selection and setup (Odoo, SAP Business One, NetSuite, Zoho), audit readiness.
 - [Business and company registration](https://www.numera360.com/services.html#registrations): private limited company and business registration, TIN and VAT registration, Beneficial Ownership (BO) filing with the Registrar of Companies, logo and trademark registration.
 
+## Sri Lanka tax resources
+- [Tax hub](https://www.numera360.com/tax-hub.html): index of free tools and updates.
+- [Tax calendar](https://www.numera360.com/tax-calendar.html): due dates for APIT, WHT, VAT, SSCL, EPF, ETF and income tax.
+- [How to pay tax](https://www.numera360.com/how-to-pay-tax.html): paying IRD taxes online or at a bank, tax type codes and period code examples.
+- [Gazettes and notices](https://www.numera360.com/tax-updates.html): Acts, gazettes and notices from IRD, ROC and the Labour Department, with sources.
+
 ## Free tools
-- [Global Tax Calculator](https://www.numera360.com/tax-calculator.html): VAT/GST, sales tax and income tax estimates for 16+ countries.
-- [Invoice Generator](https://www.numera360.com/invoice-generator.html): create, print or save invoices as PDF. No signup.
+- [Tax Calculator](https://www.numera360.com/tax-calculator.html): Sri Lanka income tax for 2024/25 to 2026/27 and VAT, plus 15 other countries.
+- [Invoice and Quotation Generator](https://www.numera360.com/invoice-generator.html): Sri Lanka VAT tax invoice, invoice and quotation. Print or save as PDF. No signup.
 
 ## Company
 - [About Numera 360](https://www.numera360.com/about.html): ACCA, CA and CIMA qualified accountants.
@@ -21,3 +27,5 @@
 - Address: 502/09, Co-operative Road, Panagoda, Homagama, Sri Lanka
 - Instagram: https://www.instagram.com/numera_360/
 - Facebook: https://www.facebook.com/Numera360/
+- TikTok: https://www.tiktok.com/@numera.360.privat
+- LinkedIn: https://www.linkedin.com/company/110906048/

@@ -1,0 +1,159 @@
+{
+  "range": "ROC!A1:I306",
+  "values": [
+    [
+      "Topic",
+      "Instrument",
+      "Number / Gazette",
+      "Date",
+      "What it says / changed",
+      "Effective from",
+      "Status",
+      "Source link",
+      "Verification note"
+    ],
+    [
+      "Companies Act",
+      "Companies Act (principal law)",
+      "No. 7 of 2007",
+      "2007",
+      "Principal law for company incorporation, directors, shares, annual returns.",
+      "-",
+      "In force (amended)",
+      "https://drc.gov.lk/en/?page_id=1933 ; https://www.parliament.lk/uploads/acts/gbills/english/3776.pdf ; https://www.documents.gov.lk/view/acts/2014/4/13-2014_E.pdf",
+      "Add link to principal act and earlier amendments | Updated 2026-10-19: ROC 'The Companies ACT' page linked as principal act source; amendments list not checked | Updated 2026-10-27: parliament.lk copy of Companies Act No. 07 of 2007 (3776.pdf) added as official principal act link; earlier amendments (e.g. Act No. 13 of 2014, parliament.lk 5946.pdf) listed in search but not yet read | Updated 2026-11-12: earlier amendments found on documents.gov.lk (search snippets only, full texts not read): Companies (Amendment) Act No. 13 of 2014 (certified 24 Apr 2014; replaces s.132, amends Ninth Schedule and s.529; link added in H); Act No. 13 of 2019 (certified 6 Aug 2019; amends ss.9 and 10 among others; https://documents.gov.lk/view/acts/2019/8/13-2019_E.pdf); Act No. 23 of 2024 is listed by lankalaw.net but not located on a government site yet | Updated 2026-11-13: Act No. 23 of 2024 now located on documents.gov.lk: https://documents.gov.lk/view/acts/2024/4/23-2024_E.pdf (certified 1 Apr 2024; search snippet only, full text not read; H already holds 3 links so URL is given here). Secondary source srilankalaw.lk bulletin says it amends ss.427, 428 and 431 and inserts s.433A, commencement on notice (not verified from the Act) | Updated 2026-11-21: documents.gov.lk text of Act No. 23 of 2024 (search snippet) confirms it amends s.427 and s.428 (references move to the Secured Transactions Act No. 17 of 2024); s.431 amendment and new s.433A (floating charge) are shown in the Bill text (documents.gov.lk 449-2024_E.pdf) and a lankalaw.net summary; the Act's s.1(2) makes the other sections operate on a date the Minister appoints by gazette Order; no commencement order found yet. Not related to annual return or incorporation"
+    ],
+    [
+      "Companies Act",
+      "Companies (Amendment) Act",
+      "No. 12 of 2025; commencement order Gazette 2480/47 (21 Mar 2026)",
+      "Certified 4 Aug 2025",
+      "Beneficial ownership sections 130A to 130J. Bearer shares banned (section 51A; holders convert within 60 days). Companies (other than limited by guarantee) may have a single shareholder. Directors facing removal get special notice. Share allotment within 20 working days. Name approval time extended from 10 to 20 working days. Liquidators file returns within one week of meetings. Struck-off companies may apply for re-registration within 10 years by court order.",
+      "30 Mar 2026 (Gazette 2480/47)",
+      "In force",
+      "https://www.parliament.lk/uploads/acts/gbills/english/6389.pdf ; https://drc.gov.lk/en/wp-content/uploads/2026/04/COMPANIES-AMENDMENT-ACT-No.-12-OF-2025-6389.pdf ; https://lankalaw.net/2025/08/28/companies-amendment-act-no-12-of-2025/",
+      "Effective date not stated in this article | Updated 2026-10-20: official Act text found (parliament.lk and ROC copy); certified 4 Aug 2025, gazette supplement 7 Aug 2025; sections other than s.1 operate on a date the Minister appoints by gazette Order (no date in the Act itself); Act does not change the s.131/132 annual return deadline | Updated 2026-10-21: commencement order read, Gazette Extraordinary 2480/47 dated 21 Mar 2026 (Minister Wasantha Samarasinghe, s.1(2)) appoints 30 Mar 2026; link https://www.documents.gov.lk/view/extra-gazettes/2026/3/2480-47_E.pdf"
+    ],
+    [
+      "Beneficial ownership",
+      "Companies (Beneficial Ownership) Regulations",
+      "No. 1 of 2026; Gazette 2480/48",
+      "21 Mar 2026",
+      "Beneficial owner: natural person holding 10% or more or with effective control. BO1 at incorporation. BO2 / BO3 within 20 working days of a share issue / transfer. BO4 with annual return. Changes notified within 14 working days via eROC. BO5 appoints a Sri Lankan resident authorised person (existing companies within 30 days). BO6 if the register moves. BO7 transition filing (verify within 30 days, full details within 6 months). Penalties up to Rs. 1,000,000 and up to 10 years.",
+      "Operation 30 Mar 2026",
+      "Amended by BO Regs No. 1(II) of 2026 (Gaz 2511/47)",
+      "https://www.documents.gov.lk/view/extra-gazettes/2026/3/2480-48_E.pdf ; https://www.desaram.com/beneficial-ownership-in-sri-lanka-compliance-rules-202/",
+      "One law-firm article that states its own inconsistencies. Verify in Gazette 2480/48 | Updated 2026-10-19: official gazette link found (documents.gov.lk 2480-48_E.pdf); text not yet read | Updated 2026-10-22: ROC post https://drc.gov.lk/en/?p=5007 says Gazette 2511/47 rescinds Regulation 9 of Regulations No. 1(I) of 2026 (assumed to be this instrument); only Reg 9 (late-submission penalty) affected, rest unchanged | Updated 2026-11-14: search snippet of the gazette itself (documents.gov.lk 2480-48_E.pdf) shows regulation 1(2): operation on 30 March 2026, so Effective from in F is confirmed from the government source; full text still not read in this run | Updated 2026-12-10: UNVERIFIED third-party claim (https://wincore.lk/blog/sri-lanka-tax-law-changes-2026) that these regulations were rescinded by reg 11 of Regulations No. 1(I) of 2026 (Gazette 2509/67), so the 'Amended by 1(II)' status in G may be wrong (it should perhaps be Superseded). The ROC page https://drc.gov.lk/en/?p=5001 could not be opened by the tool; team to read the 2509/67 PDF before relying on this row. G not changed"
+    ],
+    [
+      "Beneficial ownership",
+      "Regulations under s.527 Companies Act, read with ss.130A, 130C, 130D, 130H, 130I",
+      "Gazette Extraordinary 2509/67 dated 9 Oct 2026 (stated on ROC website listing and ROC post 5007)",
+      "Made 9 Oct 2026; posted by ROC 14 Oct 2026",
+      "New Minister of Trade regulations under the beneficial ownership sections (130A, 130C, 130D, 130H, 130I) of the Companies Act. Full text not read (PDF on Google Drive); contents, forms, fees and deadlines not yet confirmed.",
+      "Not stated",
+      "Amended by BO Regs No. 1(II) of 2026 (Gaz 2511/47)",
+      "https://drc.gov.lk/en/?p=5001 ; https://drc.gov.lk/en/?cat=44 ; https://drc.gov.lk/en/?p=5007",
+      "One law-firm article that states its own inconsistencies. Verify in Gazette 2480/48 | Updated 2026-10-19: official gazette link found (documents.gov.lk 2480-48_E.pdf); text not yet read | Updated 2026-10-22: ROC post https://drc.gov.lk/en/?p=5007 says Gazette 2511/47 rescinds Regulation 9 of Regulations No. 1(I) of 2026 (assumed to be this instrument); only Reg 9 (late-submission penalty) affected, rest unchanged | Updated 2026-11-11: ROC post p=5007 links No. 1(I) of 2026 to Gazette 2509/67 (9 Oct 2026), not clearly to this instrument (Gazette 2480/48, No. 01 of 2026); the 'Amended by' Status in G may need team review once the gazette texts can be read | Updated 2026-11-16: ROC post https://drc.gov.lk/en/?p=5007 (read in search snippet) states Gazette 2511/47 (21 Oct 2026, operation 22 Oct 2026) rescinds Regulation 9 of Regulations No. 1(I) of 2026 (Extraordinary Gazette 2509/67, 9 Oct 2026), so Status changed from Proposed to Amended; documents.gov.lk copies of 2509/67 and 2511/47 are not reachable by the tool (robots block) and were not found in search | Updated 2026-12-11: ROC listing https://drc.gov.lk/en/?cat=80 (search snippet) states the 9 Oct 2026 regulations were promulgated by Extraordinary Gazette No. 2509/67, so the number in C is confirmed from the government site; gazette text still unread"
+    ],
+    [
+      "Beneficial ownership",
+      "Companies (Beneficial Ownership) Regulations No. 1(II) of 2026 (s.527 Companies Act, read with ss.130A, 130C, 130D, 130H, 130I)",
+      "Extraordinary Gazette 2511/47",
+      "21 Oct 2026 (posted by ROC 22 Oct 2026)",
+      "Rescinds Regulation 9 of the earlier BO Regulations No. 1(I) of 2026 and introduces a revised penalty for late submission of the prescribed BO forms. Made by the Minister of Trade under s.527 read with ss.130A, 130C, 130D, 130H, 130I. Penalty amount and wording not yet read.",
+      "22 Oct 2026",
+      "In force",
+      "https://drc.gov.lk/en/?p=5001 ; https://drc.gov.lk/en/?cat=44 ; https://drc.gov.lk/en/?p=5007",
+      "Status set to Proposed only because content/gazette not verified. ROC page lists title only; PDF at drive.google.com/file/d/1v3jBw9yrmEX3U1g-dvD_q_jtAq5lL5hH/view. Official gazette number not found yet. Related: ROC notice 30 Sep 2026 extends BO submission deadline to 21 Oct 2026 (https://drc.gov.lk/en/?p=4955). Added 2026-10-19 | Updated 2026-10-22: ROC post https://drc.gov.lk/en/?p=5007 names this as 'previous gazette No. 2509/67 dated 09.10.2026'; gazette text still unread, documents.gov.lk link not found; later regulations in Gazette 2511/47 (21 Oct 2026) follow | Updated 2026-11-11: ROC post p=5007 gives the instrument name as Companies (Beneficial Ownership) Regulations, No. 1(I) of 2026 (Extraordinary Gazette 2509/67, 9 Oct 2026) and says Gazette 2511/47 rescinds its Regulation 9, so Status changed from Proposed to Amended; documents.gov.lk copy not reachable by the tool (robots block), gazette text still unread; date of operation not confirmed | Updated 2026-11-16: correction - ROC post https://drc.gov.lk/en/?p=5007 (search snippet read) names Gazette 2511/47 (21 Oct 2026, operation 22 Oct 2026) as Companies (Beneficial Ownership) Regulations, No. 1(II) of 2026; the earlier No. 1(I) is Gazette 2509/67 (9 Oct 2026, see the row above). Column B corrected from No. 1(I) to No. 1(II) and Status changed from 'Amended by ...' (a self-reference) to In force; revised penalty amount still unread (gazette PDF blocked) | Updated 2026-11-24: UNVERIFIED third-party lead on the revised penalty (a LinkedIn post by a company-law practitioner, https://www.linkedin.com/in/minidi-gamalath-a20a8b65/, shared by a Chamber of Practicing Company Secretaries member): Rs. 1,000 per week of delay for any prescribed BO form filed late (part week counts as a full week, no cap); certified copies of BO Forms 01-07 Rs. 2,300; a fee-based search of BO details. Not confirmed in the gazette text (PDF still unreachable), so do not quote to customers and no KB change | Updated 2026-12-08: second UNVERIFIED third-party source (wincore.lk, https://wincore.lk/blog/sri-lanka-tax-law-changes-2026 and https://wincore.lk/blog/roc-fees-sri-lanka-2026) matches the 24 Nov lead: late BO forms Rs 1,000 a week replaces the earlier doubling charge; certified copy of one form Rs 2,300 (was Rs 5,000) and a search of one form Rs 2,300, all from 22 Oct 2026 (it cites reg 4 and Schedule I). Still not read in the gazette (drc.gov.lk View/Download and documents.gov.lk PDFs not reachable), so do not quote to customers and no KB change. The drc.gov.lk page p=5007 (search snippet) again confirms only the gazette number, date, 22 Oct 2026 operation, Reg 9 rescinded and a revised late-submission penalty"
+    ],
+    [
+      "Beneficial ownership",
+      "ROC notice: final warning on outstanding BO information",
+      "No gazette number (notice only)",
+      "28 Oct 2026 (reported 31 Oct 2026)",
+      "Registrar General of Companies issued a final warning to companies that have not submitted BO information. The extended deadline of 21 Oct 2026 has passed. Continued non-compliance may lead to legal action, including a fine up to Rs. 1 million, imprisonment up to 10 years, or both. Existing companies submit via the DRC BO System (eROC login): BO5 authorised person declaration, then BO7 owner details, pay, get acknowledgement.",
+      "Immediate (deadline already expired 21 Oct 2026)",
+      "In force",
+      "https://drc.gov.lk/en/?p=5009 ; https://www.newswire.lk/2026/10/31/companies-warned-of-rs-1-million-fine-10-year-jail-term-over-ownership-disclosure-failures/ ; https://businessnews.lk/2026/10/31/companies-urged-to-submit-beneficial-ownership-information-immediately/",
+      "Official source not found yet: drc.gov.lk could not be read by the tool (robots block), so the notice text itself was not seen. News reports only; no change made to the knowledge base. Added 2026-10-31 | Updated 2026-11-04: official ROC notice link found (drc.gov.lk/en/?p=5009, title only, no PDF); body text still unread | Updated 2026-11-26: the department's own Facebook page (https://www.facebook.com/drc.gov/) shows a post 'FINAL NOTICE – Beneficial Ownership (BO) Information Submission' dated 28 Oct 2026 saying the extended 21 Oct 2026 deadline has expired, so the 28 Oct notice date is confirmed from the department's own page (search snippet only; not a drc.gov.lk page; full text not read)"
+    ],
+    [
+      "Beneficial ownership",
+      "ROC public notice: extra public service days for verifying pending BO5 / BO7 applications",
+      "No gazette number (notice only)",
+      "20 Nov 2026 (first news reports 20-21 Nov; notice issue date not seen)",
+      "Registrar General of Companies notice to directors and secretaries: extra public access on Tuesdays, Thursdays and Fridays, 9.00 a.m. to 2.00 p.m., only for verifying pending BO5 and BO7 applications, until 15 Dec 2026. Regular public days (Monday and Wednesday) continue.",
+      "Until 15 Dec 2026 (start date not stated)",
+      "In force",
+      "https://lankanewsweb.net/archives/305059/registrar-of-companies-opens-extra-service-days-for-beneficial-ownership-verification-until-december-15/ ; https://www.newswire.lk/2026/11/20/roc-announces-additional-service-days-for-pending-beneficial-ownership-verification/ ; https://businessnews.lk/2026/11/21/bo5-bo7-verification-extra-days/",
+      "Official source not found yet: drc.gov.lk could not be read by the tool (robots block) and no ROC post for this notice appeared in search. Single news outlet; notice text and exact issue date not seen. No change made to the knowledge base. Added 2026-11-21 | Updated 2026-11-22: two more news reports found (Newswire 20 Nov 2026, Business News 21 Nov 2026) repeating the same facts (Tue/Thu/Fri 9.00 a.m. to 2.00 p.m. until 15 Dec 2026, only for pending BO5/BO7 verification, alongside regular Mon/Wed days); earliest report is 20 Nov so D corrected; drc.gov.lk/documents.gov.lk searches again returned no official post, so still no KB change | Updated 2026-12-16: the 15 Dec 2026 end date has passed; searches found no extension notice (this does not prove none was issued)"
+    ],
+    [
+      "Beneficial ownership",
+      "News report: IMF data on BO submissions and ROC staffing (no new ROC instrument)",
+      "No gazette or notice number (news only)",
+      "7 Dec 2026 (Daily Mirror publication date; Gossip Lanka report same date)",
+      "Reports citing IMF data say only 35,054 companies had disclosed beneficial owners by the end-September deadline (about 200,000 companies in total), and that verification is slow because of ROC staff shortages (55 of 185 approved posts vacant per the 2024 Auditor General report) and a rush of filings near the deadline. The Registrar reportedly said company numbers grow by 150 to 200 a day while staffing has not kept up, which delays registration of documents. It repeats the 28 Oct 2026 warning of fines up to Rs. 1 million and up to 10 years in prison. No change to the law, forms, fees or deadlines.",
+      "No change (reports of existing rules)",
+      "In force",
+      "https://www.dailymirror.lk/breaking-news/Only-35-054-companies-disclosed-real-owners-by-deadline-as-staff-gaps-hit-Registrar/108-356624 ; https://english.gossiplankanews.com/2026/12/out-of-two-hundred-thousand-companies.html",
+      "Official source not found yet: the figures come from news reports of an IMF report and the Registrar's own statements; no ROC post, gazette or IMF text was read, so treat the numbers as unverified. Possible effect on incorporation and BO verification turnaround is the news reports' implication, not an official statement. No change made to the knowledge base. Added 2026-12-09 | Updated 2026-12-10: Daily Mirror article read in full, publication date 7 Dec 2026 confirmed (D corrected); it also says 80% of on-time filings were verified by end-October, about 7,000 were still unchecked then, and the Registrar has since recruited more staff"
+    ],
+    [
+      "Beneficial ownership",
+      "News report: Parliament exchange on ROC registration delays and BO checks (no new ROC instrument)",
+      "No gazette or notice number (news only)",
+      "11 Dec 2026 (debate; reported 13 Dec 2026)",
+      "An opposition MP told Parliament that BO checks can stall company registration for 3 to 5 months. The Trade Minister replied that the old ROC system and the new BO system could not at first run together, and that they can now, with help from the Army's IT section. The MP's figures: 280,663 companies registered by 8 Dec, 206,588 active. No change to law, forms, fees or deadlines.",
+      "No change (news only)",
+      "In force",
+      "https://economynext.com/company-registration-delays-ownership-checks-hurting-sri-lanka-business-ravi-292956/ ; https://lankanewsweb.net/archives/317464/corporate-transparency-drive-risks-becoming-business-paralysis/",
+      "Official source not found yet: news reports only; no Hansard or ROC text read, so the 3 to 5 month figure is an MP's claim and is unverified. No KB change. Added 2026-12-16"
+    ],
+    [
+      "ROC fees",
+      "Companies (Fees) Orders (earlier)",
+      "Gazette 2303/07",
+      "25 Oct 2022",
+      "Earlier fee schedule, amended by the 2026 orders.",
+      "-",
+      "Amended",
+      "https://documents.gov.lk/view/egz/2026/7/2496-03_E.pdf",
+      "Referred to inside the 2026 gazette"
+    ],
+    [
+      "ROC fees",
+      "Companies (Fees) Orders (amendment)",
+      "Gazette Extraordinary 2496/03",
+      "6 Jul 2026 (orders dated 23 Jun 2026)",
+      "Annual return Rs. 7,900 (excluding VAT). Most other documents Rs. 2,600. Name approval Rs. 2,600. File inspection, certified copies and inspection of the register of charges Rs. 1,300 each. Society annual return Rs. 1,300.",
+      "From the gazette",
+      "In force",
+      "https://documents.gov.lk/view/egz/2026/7/2496-03_E.pdf",
+      "Read from the gazette. Check Numera package prices and government fee assumptions"
+    ],
+    [
+      "Annual return (Form 15)",
+      "ROC practice (secondary source)",
+      "Companies Act No. 7 of 2007, ss.131-132 (annual return)",
+      "-",
+      "Filed on eROC, signed by a director and the company secretary, within 30 working days after the AGM. First return 18 months after incorporation, then every 12 months. Late filing fine up to Rs. 100,000 (company) and Rs. 50,000 (officer).",
+      "-",
+      "In force",
+      "https://www.parliament.lk/uploads/acts/gbills/english/3776.pdf ; https://documents.gov.lk/view/acts/2007/3/07-2007_E.pdf ; https://www.commenda.io/sri-lanka/annual-compliance",
+      "Commercial website, not the Act. Verify against the Companies Act and the ROC circular | Updated 2026-10-27: official Act (parliament.lk, ss.131-132 govern annual return) linked first; Act text could not be read in this run so the 30-working-day deadline is still unverified. Official source not found yet for the deadline wording | Updated 2026-11-10: official Act text read (parliament.lk 3776.pdf, s.131): return completed within 30 working days from the AGM and forwarded forthwith, signed by a director and the secretary; s.131(4) fine up to Rs. 100,000 (company) and Rs. 50,000 (each officer in default); s.131(3) not required in the year of incorporation; s.132 private company declaration and certificate sent with the return; s.133(2) first AGM within 18 months of incorporation. Deadline now confirmed from the Act. Status set from Reported to In force | Updated 2026-12-22: second official copy of the Act added (documents.gov.lk 07-2007_E.pdf); s.131(2) 30 working days from the AGM and s.131(3) no return in year of incorporation re-confirmed"
+    ],
+    [
+      "Business names",
+      "Registration of Business Names Act",
+      "No. 7 of 1987 (from the statute listing)",
+      "1987",
+      "Law for registering sole proprietor and partnership business names. No amendment found in this round.",
+      "-",
+      "In force",
+      "https://lawnet.gov.lk/?p=93336 ; https://www.commonlii.org/lk/legis/num_act/bna7o1987214/index.html",
+      "Not researched in depth | Updated 2026-11-26: government law site lawnet.gov.lk copy of the Business Names Act, No. 7 of 1987 added as first link (search snippet only, full text not read; the Act operates from a date the Minister appoints by gazette Order). Provincial business-names statutes also exist (for example Western Province Statute No. 05 of 2011, Gazette Extraordinary 1779/13), so the national ROC may not register every business name; no amendment checked"
+    ]
+  ]
+}

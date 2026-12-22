@@ -1,0 +1,257 @@
+{
+  "range": "Index!A1:G40",
+  "values": [
+    [
+      "Topic",
+      "Authority",
+      "Current governing instrument",
+      "Last update (date)",
+      "What to tell a customer (short)",
+      "Source link",
+      "Check status"
+    ],
+    [
+      "Income Tax (individuals, ITR)",
+      "IRD",
+      "Inland Revenue Act No. 24 of 2017, as amended by Act No. 11 of 2026; IRD notice SEC/PN/IT/2026/07 (29 Nov 2026): grace period for Y/A 2025/2026 returns to 14 Dec 2026 (now ended)",
+      "14 Dec 2026 (grace period ended; no further extension, news reports); 29 Nov 2026 (IRD notice SEC/PN/IT/2026/07); 3 Jun 2026 (certified); gazette supplement 5 Jun 2026; Budget 2027 proposal 12 Nov 2026 (not law)",
+      "DEADLINE PASSED: the return for Y/A 2025/2026 was due 30 Nov 2026; IRD's grace period (no penalties, default assessments or legal proceedings) ended on 14 Dec 2026. Tell customers who have not filed to file as soon as possible; late filing or payment can attract penalties and interest; do not promise a waiver or further extension. The IRD denied a rumoured extension to 31 Dec (news reports; official copy not found). | Individual return accepted without further assessment if tax paid is at least 120% of last year's tax, full tax paid, no refund claimed, affidavit given (from YA starting 1 Apr 2025). No return needed if only employment income under APIT and interest below Rs. 5,000. NOTE: IRD officials said in Oct 2026 (news) that all registered individuals must file, including nil-income and PAYE/APIT cases, which conflicts with 'no return needed'; ask the team before telling a customer they need not file. | PROPOSED ONLY (Budget 2027, not law): personal relief to rise from Rs. 1.8 million to Rs. 1.95 million a year with new rate bands from 1 Apr 2027. Do not quote as current. | NEWS ONLY: a reported Rs. 50,000 minimum non-filing fine is unconfirmed (only the Rs. 400,000 maximum is backed by the Act); the President's remark that the 36% rate may start at Rs. 500,000 a month later is not law.",
+      "https://www.ird.gov.lk/en/Lists/Latest%20News%20%20Notices/Attachments/829/SEC_PN_IT_2026-06_E.pdf ; https://www.ird.gov.lk/en/Lists/Latest%20News%20%20Notices/Attachments/828/IT_18112026_E.jpg ; https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/june/The_Inland_Revenue_Amending_Act_June_2026.pdf ; https://www.treasury.gov.lk/api/file/ea495202-fcb1-4c78-b34e-58389cb20738",
+      "Verified from KPMG + Parliament; read gazette text before advising | Updated 2026-11-14: Budget 2027 proposal noted (proposal only; governing instrument unchanged) | Updated 2026-11-25: IRD return-filing notice of 20 Nov 2026 noted (title only; image not read); no change to the governing instrument | Updated 2026-11-29: official IRD notice SEC/PN/IT/2026/07 (29 Nov 2026) read in full on ird.gov.lk: return grace period to 14 Dec 2026 added to C, D, E, F; Act itself unchanged | Updated 2026-12-04: filing-only scope of the grace period noted in E (third-party reports); no change to C, D, F | Updated 2026-12-13: IRD denial of a rumoured 31 Dec extension noted in D and E (news only; official copy not found yet; no change to C or F) | Updated 2026-12-17: grace period marked ENDED in C, D, E"
+    ],
+    [
+      "Capital Gains Tax",
+      "IRD",
+      "Inland Revenue Act, Act No. 11 of 2026",
+      "3 Jun 2026; Budget 2027 proposal 12 Nov 2026 (not law); IRD valuation-rules remarks reported 16-17 Nov 2026 (news only)",
+      "CGT on individuals and partnerships rose to 15% (from 10%); trusts, unit trusts or mutual funds and NGOs 30%, from 3 Jun 2026 (IRD notice SEC/PN/IT/2026/02, para 20). Pay and file within 30 days after the end of the month the gain arose. | PROPOSED ONLY (Budget 2027, not law yet): from 1 Apr 2027 the capital asset definition may widen to include crypto/virtual assets, some telecom and broadcasting licences, and valuable movable assets such as gems and jewellery above a threshold. | NEWS ONLY (16-17 Nov 2026): an IRD senior deputy commissioner said the IRD will issue official valuation rules for crypto, gems, licences and property once the amendment gives the Commissioner-General that power; no date or text yet. Do not quote any valuation method.",
+      "https://www.ird.gov.lk/en/Lists/Latest%20News%20%20Notices/Attachments/788/SEC_PN_IT_2026-02.pdf ; https://www.treasury.gov.lk/api/file/ea495202-fcb1-4c78-b34e-58389cb20738",
+      "Updated 2026-11-14: Budget 2027 proposal noted (proposal only) | Updated 2026-11-21: IRD valuation-rules remarks noted (news only; official source not found yet) | Updated 2026-12-10: trust rate conflict settled by IRD notice SEC/PN/IT/2026/02 (recorded in IRD tab 2026-12-01); official link added first"
+    ],
+    [
+      "TIN",
+      "IRD",
+      "Inland Revenue Act, Act No. 11 of 2026 (s.103(6)-(8)); IRD notice SEC/PN/IT/2026/06 (5 Nov 2026) on TIN certificate timing; Gazette Extraordinary No. 2518/27 (11 Dec 2026) on who must register for a TIN",
+      "11 Dec 2026 (Gazette 2518/27, TIN registration classes); 5 Nov 2026 (IRD notice); Act certified 3 Jun 2026; 5 Dec 2026 (Deputy Minister's remarks on limiting TIN registration and filing, news only); 7 Dec 2026 (Daily News report of the same remarks adds a PAYE/TIN statement, news only)",
+      "NEW (Gazette 2518/27, 11 Dec 2026; categories from news reports, gazette text not yet read): the rule that every resident aged 18+ must register for a TIN is replaced by 17 listed categories. Do not tell a customer either that everyone needs a TIN or that they do not; check their category with the team. Existing TINs stay; anyone who must file an income tax return, and companies (within 30 days), still must register. The TIN Certificate requirement for the eight specified transactions (bank account, vehicle registration/licence, land registration, business registration, share transfer, credit card, building plan approval) was due from 1 Nov 2026 but IRD deferred it to 1 Apr 2027 (notice of 5 Nov 2026). Do not say it applies from 1 Apr 2026 or 1 Nov 2026. List of the 8 activities is from news, not the notice. | NEWS ONLY (5 and 7 Dec 2026): Deputy Finance Minister's remarks on limiting TIN registration to income tax payers were spoken replies, not a notice.",
+      "https://www.treasury.gov.lk/api/file/52d6f0c5-a195-4b64-9ebf-893908a83ebd ; https://www.ird.gov.lk/en/Lists/Latest%20News%20%20Notices/Attachments/823/SEC_PN_IT_2026-06_E.pdf ; https://www.ird.gov.lk/en/publications/Acts_Income%20Tax_2017/IR_Act_No_11-2026_E.pdf",
+      "Verified from KPMG | Updated 2026-12-06: Deputy Minister's TIN/return-filing remarks (5 Dec 2026) noted in D and E (news only; official source not found yet; no change to C or F) | Updated 2026-12-09: Daily News report (7 Dec 2026) of the minister's PAYE/TIN reply noted in D and E (news only; no change to C or F) | Updated 2026-12-16: Gazette 2518/27 added to C, D, E, F (number/date/title confirmed on treasury.gov.lk; scanned text not read, team to verify categories)"
+    ],
+    [
+      "WHT / AIT",
+      "IRD",
+      "Inland Revenue Act, Act No. 11 of 2026; IRD monthly APIT/AIT/WHT reminder of 7 Dec 2026",
+      "7 Dec 2026 (IRD payment reminder); 3 Jun 2026 (Act certified)",
+      "WHT now covers many professions and any individual. Withholding agents must give WHT certificates free. Penalty up to Rs. 200,000 per year for non-compliance. APIT and AIT/WHT withheld in a month are due by the 15th of the next month (November 2026 deductions were due 15 Dec 2026, now passed).",
+      "https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/june/The_Inland_Revenue_Amending_Act_June_2026.pdf ; https://www.ird.gov.lk/en/Lists/Latest%20News%20%20Notices/Attachments/831/AIT_WHT_APIT_07122026_E.pdf",
+      "Verified from KPMG | Updated 2026-12-17: IRD reminder of 7 Dec 2026 read (ird.gov.lk); no rate or rule change"
+    ],
+    [
+      "VAT",
+      "IRD",
+      "VAT Act No. 14 of 2002, as amended by VAT (Amendment) Act No. 14 of 2026",
+      "16 Dec 2026 (IRD VAT payment/return reminder for Nov 2026, listed on ird.gov.lk); 30 Jun 2026 (enacted); IRD notice 3 Jul 2026; Budget 2027 proposals 12 Nov 2026 (not law); IRD VAT payment/return reminder 16 Nov 2026; news reports 3-4 Dec 2026 (IMF report on the postponed threshold cut; KPMG webinar remarks on RAMIS and input tax limits; news only)",
+      "Standard rate 18% since 1 Jan 2024. VAT on financial services is 20.5% for periods from 1 Jul 2026 (18% before). Registration thresholds continue (annual Rs. 60 million / quarterly Rs. 15 million per a secondary source). Other changes from 1 Jul 2026 (exemptions, input tax on project imports). | PROPOSED ONLY (Budget 2027, not law yet): VAT exemption for exercise books and printed books, 12-month (local) and 24-month (import) input VAT claim limits, legal recognition of e-invoices. No change to the 18% rate or thresholds seen in the sources read. | NOTE (official IRD VAT reminders, listed 16 Nov and 16 Dec 2026): both already refer to a 12-month (local purchases) and 24-month (imports) limit for claiming input tax, so do not tell customers these limits are only proposed. The 16 Dec notice says the return for the period must itself be furnished within those 12 or 24 months. The notices give no start date for that wording; ask the team before quoting details. October 2026 VAT payment was due 20 Nov 2026 and the return 30 Nov 2026. NOVEMBER 2026 (IRD notice listed 16 Dec 2026): VAT payment due 20 Dec 2026 (a Sunday) and the monthly VAT return due online by 31 Dec 2026; VAT on financial services for November is also due 20 Dec 2026. No change to rates or thresholds. | NEWS ONLY (3-4 Dec 2026): EconomyNext reports an IMF report saying the planned cut in the registration threshold from Rs. 60 million to Rs. 36 million is delayed to late 2027; the current thresholds still apply, so do not tell customers a cut is coming on a set date. Also NEWS ONLY (4 Dec 2026): a KPMG Sri Lanka tax head says RAMIS applied the English wording of s.22(6) (claim and VAT return in the same period) although the Sinhala text, which prevails if the texts differ, only needs the claim within 12 months (local) or 24 months (imports), and that the Budget 2027 proposes aligning the wording. This suggests the 12/24-month limits are existing law and the open point is whether the return must be filed in the same period; ask the team before quoting, and do not promise that lost claims will be restored.",
+      "https://www.parliament.lk/uploads/acts/gbills/english/6427.pdf ; https://kpmg.com/us/en/taxnewsflash/news/2026/07/tnf-sri-lanka-amendments-to-vat-act.html ; https://www.treasury.gov.lk/api/file/ea495202-fcb1-4c78-b34e-58389cb20738 ; https://www.ird.gov.lk/en/Lists/Latest%20News%20%20Notices/Attachments/826/VAT_03112026_26410_E.pdf ; https://www.ird.gov.lk/en/Lists/Latest%20News%20%20Notices/Attachments/833/VAT_07122026_26420_E.pdf",
+      "Updated 2026-10-27: financial services rate 20.5% confirmed from the Act text (parliament.lk). Domestic registration thresholds still need IRD confirmation | Updated 2026-11-10: official Act No. 14 of 2026 text (ird.gov.lk) read: it does not change the domestic registration threshold; IRD VAT page lists Rs. 15 million per quarter / Rs. 60 million per 12 months. Threshold now confirmed from government sources | Updated 2026-11-14: Budget 2027 proposals noted (proposal only) | Updated 2026-11-21: IRD VAT reminder of 16 Nov 2026 read (ird.gov.lk); its 12/24-month input tax wording conflicts with the 'proposed only' label above, team to confirm which applies | Updated 2026-12-04: IMF-report news on the postponed threshold cut (https://economynext.com/sri-lanka-delays-property-tax-to-build-75000-home-valuation-database-291987/) and KPMG webinar remarks on RAMIS input tax limits (https://lankanewsweb.net/archives/313111/faulty-tax-software-raises-questions-over-billions-in-business-claims/) noted; news only, no government source, no change to the governing instrument. The 21 Nov conflict note on the 12/24-month wording is still open | Updated 2026-12-19: IRD VAT reminder for Nov 2026 (listed 16 Dec 2026) read in full on ird.gov.lk: payment due 20 Dec, return due 31 Dec 2026; the 12/24-month wording repeats and now says the return must be furnished within those months (D, E, F updated; no change to C)"
+    ],
+    [
+      "SSCL",
+      "IRD",
+      "SSCL Act No. 25 of 2022, as amended by Act No. 10 of 2026",
+      "16 Dec 2026 (IRD SSCL payment reminder for Nov 2026, listed on ird.gov.lk); 9 Apr 2026 (certified); Budget 2027 proposal 12 Nov 2026 (not law)",
+      "From 1 Jul 2026 registration threshold is Rs. 9 million per quarter / Rs. 36 million per four quarters (was Rs. 15 million / Rs. 60 million). Register within 15 days. SSCL for November 2026 is due 20 Dec 2026 (a Sunday); late payment attracts penalties (IRD notice listed 16 Dec 2026; no change to rate or threshold). | PROPOSED ONLY (Budget 2027, 12 Nov 2026, not law yet): supply of bunker fuel to ships on international voyages may be expressly exempt from SSCL; no date stated (technical notes default for amendments reported as 1 Apr 2027). Do not quote as current.",
+      "https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/april/Social_Security_Contribution_Levy_(Amendment)_Act_No_10_of_2026.pdf ; https://www.treasury.gov.lk/api/file/ea495202-fcb1-4c78-b34e-58389cb20738 ; https://www.ird.gov.lk/en/Lists/Latest%20News%20%20Notices/Attachments/834/SSCL_07122026_26402_E.pdf",
+      "One secondary blog says SSCL threshold unchanged; KPMG and Tax Advisor say changed. Confirm with IRD notice | Updated 2026-11-15: Budget 2027 SSCL bunker fuel proposal noted (proposal only; official text for this item not found yet) | Updated 2026-12-19: IRD SSCL reminder for Nov 2026 (listed 16 Dec 2026) read on ird.gov.lk: due 20 Dec 2026; D, E, F updated; no change to C"
+    ],
+    [
+      "Companies Act / Beneficial Ownership",
+      "ROC",
+      "Companies Act No. 7 of 2007, as amended by Companies (Amendment) Act No. 12 of 2025",
+      "4 Aug 2025 (certified)",
+      "Beneficial owners (10% or more or effective control) must be disclosed. Bearer shares banned. Single-shareholder companies allowed. Name approval time extended from 10 to 20 working days.",
+      "https://lankalaw.net/2025/08/28/companies-amendment-act-no-12-of-2025/",
+      "Verified from lankalaw.net summary"
+    ],
+    [
+      "BO forms and deadlines",
+      "ROC",
+      "Companies (Beneficial Ownership) Regulations No. 1 of 2026 (Gazette 2480/48), as amended by Regulations No. 1(II) of 2026 (Extraordinary Gazette 2511/47, 21 Oct 2026); earlier Oct regulations Gazette 2509/67 (9 Oct 2026); ROC public notice on extra service days for BO5/BO7 verification (reported 21 Nov 2026, no instrument number)",
+      "11 Dec 2026 (Parliament exchange on registration delays, reported 13 Dec; news only, no change in the governing instrument); about 7 Dec 2026 (news reports of IMF data on BO submissions and ROC staffing); 21 Nov 2026 (ROC notice on extra BO5/BO7 verification service days, news report only); 28 Oct 2026 (ROC final warning, reported 31 Oct 2026); gazette 2511/47 dated 21 Oct 2026, operation 22 Oct 2026",
+      "Forms BO1 to BO7 with different deadlines (20 working days after share issue or transfer, with annual return, 30 days for authorised person etc.). ROC BO submission deadline 21 Oct 2026 has now passed; on 28 Oct 2026 ROC issued a final warning to non-filers (fine up to Rs. 1 million, up to 10 years prison, or both). Existing companies file BO5 then BO7 via the BO System with eROC login. From 22 Oct 2026 Regulation 9 is rescinded and a revised penalty for late BO form submission applies (amount not yet confirmed). Do not quote a penalty figure for late filing. | NEWS ONLY (21 Nov 2026): ROC reportedly opened extra public service days (Tue, Thu, Fri, 9.00 a.m. to 2.00 p.m.) until 15 Dec 2026 for verifying pending BO5 and BO7 applications. That date has passed and no extension was found, so do not tell customers the extra days are still open. | NEWS ONLY (about 7 Dec 2026): reports citing IMF data say only 35,054 companies had disclosed BO by the end-September deadline and the ROC is short of staff, which slows verification and registration; figures unverified. | NEWS ONLY (11 Dec 2026): in Parliament an MP said BO checks can delay registration by 3 to 5 months; the Trade Minister said the old ROC system and the BO system can now run together. No rule change. Do not promise customers a processing time.",
+      "https://drc.gov.lk/en/?p=5007 ; https://drc.gov.lk/en/?p=5001 ; https://www.documents.gov.lk/view/extra-gazettes/2026/3/2480-48_E.pdf ; https://lankanewsweb.net/archives/305059/registrar-of-companies-opens-extra-service-days-for-beneficial-ownership-verification-until-december-15/ ; https://www.dailymirror.lk/breaking-news/Only-35-054-companies-disclosed-real-owners-by-deadline-as-staff-gaps-hit-Registrar/108-356624 ; https://economynext.com/company-registration-delays-ownership-checks-hurting-sri-lanka-business-ravi-292956/",
+      "Updated 2026-10-19: Oct 2026 regulations unread (PDF on Drive); read 2480/48 and new text before advising | Updated 2026-11-21: ROC extra service days notice noted (news only; official source not found yet) | Updated 2026-12-09: IMF-data and ROC staffing news (Daily Mirror, Gossip Lanka) noted in D, E and F (news only; official source not found yet; no change to C) | Updated 2026-12-10: CHECK NEEDED - a third-party site says Gazette 2509/67 rescinded the 2480/48 regulations, so C may be out of date; unverified, team to read the 2509/67 PDF (https://drc.gov.lk/en/?p=5001) | Updated 2026-12-16: Parliament exchange of 11 Dec noted and end of the 15 Dec BO5/BO7 window recorded (news only; no change to C)"
+    ],
+    [
+      "ROC fees",
+      "ROC",
+      "Companies (Fees) Orders, Gazette Extraordinary 2496/03",
+      "6 Jul 2026 (orders dated 23 Jun 2026)",
+      "Annual return filing Rs. 7,900 (excl. VAT). Other documents Rs. 2,600. Name approval Rs. 2,600. Certified copies and inspections Rs. 1,300 each.",
+      "https://documents.gov.lk/view/egz/2026/7/2496-03_E.pdf",
+      "Read from the gazette itself; check against Numera package prices"
+    ],
+    [
+      "Minimum wage",
+      "Labour",
+      "National Minimum Wage of Workers Act No. 3 of 2016, as amended by Act No. 11 of 2025",
+      "23 Jul 2025 (certified)",
+      "From 1 Jan 2026: Rs. 30,000 per month, Rs. 1,200 per day. Apr to Dec 2025 it was Rs. 27,000 / Rs. 1,080. Budgetary Relief Allowance is now part of wages.",
+      "https://www.parliament.lk/uploads/acts/gbills/english/6388.pdf ; https://www.adaderana.lk/news/110786/speaker-certifies-national-minimum-wage-for-workers-amendment-bill",
+      "Verified from Ada Derana + De Saram | Updated 2026-11-10: certified Act text read on parliament.lk; figures confirmed unchanged"
+    ],
+    [
+      "EPF",
+      "Labour / Central Bank",
+      "Employees' Provident Fund Act No. 15 of 1958",
+      "10 Dec 2026 (Daily Morning report of an RTI reply that the EPF Division has no count of employers; news only, no change in the governing instrument); 1 Dec 2026 (news reports of a 30 Nov Parliament reply on EPF arrears recovery and an MP's rate proposal; no change in the governing instrument); 7 Nov 2026 (minister's remarks); EPF Department notice effective 1 Oct 2026; 3 Aug 2026 (Cabinet approved drafting an amendment)",
+      "No amendment law yet. Cabinet plans to revise the employer surcharge and help employees when employers delay contributions. A minister said on 7 Nov 2026 that a private-sector pension, medical insurance and housing benefits from the EPF are under discussion; these are ideas only, not decisions. Contribution rates unchanged (employee 8%, employer 12%). Name or NIC corrections for EPF members must use the EPF AMD Form (hard copy, with certified NIC and B Card copies) from 1 Oct 2026. | NEWS ONLY (1 Dec 2026): the Deputy Labour Minister told Parliament on 30 Nov that the Department is recovering Rs. 25.397 billion in EPF arrears through instalment plans and legal action (with the applicable surcharges), and that an MP's proposal to raise the rates to 10% (employee) and 15% (employer) could be discussed in future. It is not a decision and the rates are unchanged at 8% and 12%; do not tell customers rates are going up. | NEWS ONLY (10 Dec 2026): the Daily Morning reports that an RTI reply says the Labour Department's EPF Division has no recorded count of employers or of employers required to contribute. This changes no rule or rate; EPF stays 8% and 12%.",
+      "https://epf.lk/?p=4364 ; https://www.ft.lk/front-page/Cabinet-clears-drafting-of-Bill-to-amend-EPF-Act/44-795611 ; https://economynext.com/sri-lanka-discussing-private-sector-pension-housing-benefits-from-epf-minister-289266/ ; https://www.themorning.lk/articles/jtyPZU2enctIdvCc6ziD ; https://www.themorning.lk/articles/5xix3JkPHsnoz2Iy3ZeH",
+      "Only a Cabinet decision; no bill published yet | Updated 2026-11-11: AMD Form notice read on epf.lk; the 7 Nov pension/housing remarks are from news only, official source not found yet | Updated 2026-12-07: Parliament reply of 30 Nov 2026 on EPF arrears and the rate proposal noted from The Morning (1 Dec 2026); news only, official source not found yet; no change to C or the rates"
+    ],
+    [
+      "Employment Act (proposed)",
+      "Labour",
+      "Unified labour code planned (no Bill or Gazette number yet); draft labour standards and social protection provisions under public consultation by the Ministry of Labour (Oct 2026); first four draft chapters of a proposed Labour Standards Bill published on labourmin.gov.lk (listing dated 16 Oct 2026; Parliament briefing 18 Nov 2026); provincial public consultations started 22 Nov 2026 (Ministry of Labour news posts 87, 88, 89, 92 and 93; Kurunegala held 6 Dec 2026; views to be gathered from all provinces by February 2027); employer consultation in Colombo 15 Dec 2026 (news only); three Bills (Labour Standards, Occupational Health and Safety, Industrial Relations) reported on 7 Dec 2026 as due early 2027 (news only); earlier 2023 draft Employment Act not enacted",
+      "15 Dec 2026 (Ada Derana report of the Ministry's consultation with employers; news only, no change in status); 9 Dec 2026 (Ministry post 93: Kurunegala consultation held 6 Dec and views to be gathered from all provinces by February 2027; no change in status); 7 Dec 2026 (Daily Mirror report of the Deputy Minister telling Parliament that three Bills are due early 2027; news only, no change in status); 7 Dec 2026 (EconomyNext report of the Minister of Labour's statement in Parliament on amending 12 labour ordinances in 2027; news only, no change in status); 4 Dec 2026 (Ministry post announcing the Kurunegala consultation for 6 Dec; no change in status); 30 Nov 2026 (Ministry post on the Central Province consultation held in Kandy on 29 Nov; no change in status); 25 Nov 2026 (Ministry post inviting people to the Central Province consultation; no change in status); 23 Nov 2026 (Ministry post on the first provincial consultation, Matara, held 22 Nov; news reports of an 18 Nov 2026 Parliament briefing on the draft Labour Standards Bill chapters; no change in status); 18 Nov 2026 (news report of a presidential speech; unverified, no change in status); 17 Nov 2026 (Ministry post on disability proposals submitted 11 Nov; no change in status); 12 Nov 2026 (Budget Speech 2027 statement, no change in status); 28 Oct 2026 (consultation; Ministry post 29 Oct 2026)",
+      "Not law yet. The reform is still at consultation stage, so current Acts apply. Draft ideas (for example 84 working days maternity leave, 14 days annual leave, 5 days paternity leave, EPF/ETF for part-time staff) are proposals only and may change. Do not quote them as current entitlements. The Ministry's Oct 2026 call asked for written comments before 30 Nov 2026. The Budget Speech 2027 (12 Nov 2026) only repeats that a Cabinet-appointed committee is revising the labour laws; no bill, text or date. A Ministry post of 17 Nov 2026 says a parliamentary caucus asked the reform committee (on 11 Nov) to add disability protections such as a duty of reasonable accommodation; this is a submission only, not a draft provision. A news report of 18 Nov 2026 (World Socialist Web Site, a partisan outlet) says the government plans to present the new labour bill before the end of 2026; no official source confirms this and no bill is published, so do not promise customers a date. News reports of 23 Nov 2026 say Ministry officials briefed MPs on 18 Nov on the first four draft chapters of a Labour Standards Bill (working hours, leave, overtime, contracts, maternity and paternity leave, harassment, part-time workers), open for public views on labourmin.gov.lk; still a draft, so current rules apply. Ministry posts (23, 25 and 30 Nov, 4 and 9 Dec 2026) cover provincial consultations in Matara (22 Nov), Kandy (29 Nov) and Kurunegala (6 Dec); these are listening sessions, not changes to the law, and the Ministry expects to gather views from all provinces by February 2027, after which the drafts will be revised. NEWS ONLY (7 Dec 2026): EconomyNext reports the Minister of Labour told Parliament that a Cabinet-appointed expert committee has drafted amendments to 12 labour ordinances in four areas, aimed at 2027, and that a state-backed maternity insurance scheme and a care economy programme are planned for 2027. No Bill, text or dates were given and the official source is not found yet, so maternity leave rules and who pays for them have not changed; do not promise customers any new benefit. NEWS ONLY (7 Dec 2026): Daily Mirror reports the Deputy Minister told Parliament that the Labour Standards Bill, Occupational Health and Safety Bill and Industrial Relations Bill are expected early next year; no text or date is published, so do not promise customers a Bill date. NEWS ONLY (15 Dec 2026): Ada Derana reports the Ministry presented the preliminary proposals to employers and took their views; no rule changed.",
+      "https://labourmin.gov.lk/special-notices ; https://labourmin.gov.lk/en/news/75 ; https://economynext.com/sri-lanka-to-overhaul-labor-laws-with-unified-code-by-end-2026-minister-275734/ ; https://www.treasury.gov.lk/api/file/ea495202-fcb1-4c78-b34e-58389cb20738 ; https://labourmin.gov.lk/en/news/84 ; https://www.wsws.org/en/articles/2026/11/19/zehe-n19.html ; https://economynext.com/sri-lanka-opens-draft-labour-law-reforms-for-public-views-briefs-lawmakers-290992/ ; https://labourmin.gov.lk/news/87 ; https://labourmin.gov.lk/news/88 ; https://labourmin.gov.lk/news/89 ; https://labourmin.gov.lk/news/92 ; https://economynext.com/sri-lanka-to-address-labour-issues-in-2027-minister-292197/ ; https://labourmin.gov.lk/news/93 ; https://www.dailymirror.lk/breaking-news/New-labour-laws-to-be-introduced-next-year/108-356659 ; https://adaderana.lk/news/253394 ; https://labourmin.gov.lk/news/98",
+      "Current 2026 status not confirmed | Updated 2026-11-17: disability caucus proposals noted (proposal only; no change in status) | Updated 2026-11-21: WSWS report (18 Nov) of a planned bill before end 2026 noted (news only; official source not found yet; no change in status) | Updated 2026-11-23: Parliament briefing of 18 Nov on the Labour Standards Bill draft chapters noted (news reports only; ministry listing of the draft chapters on labourmin.gov.lk is an official source for the chapters, not for the briefing; no change in status) | Updated 2026-11-26: Ministry of Labour news posts on the provincial consultations (Matara, held 22 Nov; Central Province invitation, 25 Nov) read on labourmin.gov.lk; no change in status | Updated 2026-12-02: Ministry of Labour news post 89 (30 Nov 2026; Central Province consultation held in Kandy on 29 Nov) read on labourmin.gov.lk; no change in status | Updated 2026-12-04: Ministry of Labour news post 92 (4 Dec 2026; Kurunegala consultation due 6 Dec) read on labourmin.gov.lk; no change in status | Updated 2026-12-07: EconomyNext report (7 Dec 2026) of the Minister's statement in Parliament on 12 ordinances and a 2027 maternity insurance plan noted (news only; official source not found yet; no change in status) | Updated 2026-12-09: Ministry of Labour news post 93 (9 Dec 2026) read in full on labourmin.gov.lk and Daily Mirror report (7 Dec 2026) of the three-Bill statement noted (news only; official source not found yet); no change in status | Updated 2026-12-16: Ada Derana report (15 Dec 2026) of the employer consultation noted (news only; official source not found yet); no change in status | Updated 2026-12-18: Ministry of Labour news post 98 (16 Dec 2026) read in full on labourmin.gov.lk: it is the official source for the 15 Dec employer and legal-community programme (link added to F, so the 'news only' note for 15 Dec in E now has an official source); it gives no text, rates or dates; no change in status"
+    ],
+    [
+      "Gratuity",
+      "Labour",
+      "Payment of Gratuity Act No. 12 of 1983 (amended by Acts No. 41 of 1990 and No. 62 of 1992)",
+      "1983 (Act); no amendment found, last checked 19 Dec 2026",
+      "Gratuity is due only where the workman has 5 completed years of service and the employer has had 15 or more workmen in the prior 12 months. Monthly-rated workmen get half a month's wage per completed year (last rate drawn); other workmen 14 days' wage per year. Payable within 30 days after service ends; late payment adds a surcharge of 10% to 30% depending on the delay (s.5(4)). The draft Employment Act would drop the 5-year and 15-employee conditions, but it is only a draft: do not quote it. A Minister's statement of 7 Dec 2026 (news only) concerns State institutions' own unpaid gratuity dues and changes no rule; the Deputy Minister said gratuity will not be touched in the reforms (news only).",
+      "https://labourdept.gov.lk/downloads/labour_code/55.pdf ; https://lawnet.gov.lk/?p=91306 ; https://www.srilankalaw.lk/revised-statutes/volume-vi/876-payment-of-gratuity-act.html",
+      "Added 2026-12-20: gap fill; replaces the placeholder 'not researched yet' row. Facts copied from the Labour tab Gratuity row (Act text read on labourdept.gov.lk; surcharge steps checked on lawnet.gov.lk). ETF, TEWA, Maternity, Wages Boards and Shop and Office already have their own Index rows"
+    ],
+    [
+      "TEWA",
+      "Labour",
+      "Termination of Employment of Workmen (Special Provisions) Act No. 45 of 1971, as amended by Act No. 23 of 2022",
+      "16 Sep 2022 (certified)",
+      "Penalties for non-compliance with termination orders are higher (up to Rs. 20,000 plus Rs. 500 per day). Employers who appeal must deposit cash security. Do not quote termination compensation figures from this row. Core rule (Act No. 45 of 1971, s.2(1)): where the Act applies, no non-disciplinary termination without the worker's written consent or the Commissioner's prior written approval. It does not apply to employers averaging under 15 workers over the preceding 6 months, or to workers with under 180 days' service in their first year (s.3(1)).",
+      "https://documents.gov.lk/view/acts/2022/9/23-2022_E.pdf ; https://labourdept.gov.lk/downloads/labour_code/12.pdf",
+      "Read from the 2022 Act; 2021 amendment read (see Labour tab) | Updated 2026-12-16: principal Act read in the labourdept.gov.lk Labour Code copy (amendments up to 2008)"
+    ],
+    [
+      "Maternity leave",
+      "Labour",
+      "Maternity Benefits Ordinance, as amended by Act No. 15 of 2018; for shop and office staff, Shop and Office Employees Act (Chapter 129) s.18B, as amended by Act No. 14 of 2018",
+      "18 Jun 2018 (certified)",
+      "Two rules. Shop and office staff: leave before the birth (paid up to 14 days) plus 70 days from the birth for a live birth (28 days otherwise), normally up to 84 days. Workers under the Maternity Benefits Ordinance: live birth 12 weeks (2 before, 10 after), no live birth 6 weeks; notify employer within 1 week of confinement; cannot claim from two employers for one confinement.",
+      "https://www.documents.gov.lk/view/acts/2018/6/15-2018_E.pdf ; https://www.lawnet.gov.lk/wp-content/uploads/2019/12/14-2018_E.pdf",
+      "Read from the Acts; shop and office pre-birth leave read from an older consolidated copy | Updated 2026-12-10: shop and office rule added"
+    ],
+    [
+      "Wages Boards (trade minimum wages)",
+      "Labour",
+      "Wages Boards Ordinance (Chapter 136), as amended by Act No. 14 of 2019; 2026 trade decisions: Garment Manufacturing (Gazette Extraordinary 2488/15, 13 May 2026, effective 1 Jan 2026), Security Service (Gazette Extraordinary 2486/09, 28 Apr 2026, effective 1 Apr 2026), Textile Manufacturing (2487/13, 5 May 2026, effective 28 Apr 2026) and Janitorial Service (2487/14, 5 May 2026, effective 28 Apr 2026); Coconut Growing (2484/02, 15 Apr 2026) is a proposal only",
+      "13 May 2026 (latest read)",
+      "Some trades have their own Wages Board minimums on top of the national minimum (Rs. 30,000 a month from 1 Jan 2026). Security guards: Rs. 30,000 a month in year 1 (Rs. 30,775 supervisory), from 1 Apr 2026. Garment trade: Grade IV unskilled Rs. 30,000 in year 1, from 1 Jan 2026. Textile trade: unskilled Rs. 30,000 in year 1, from 28 Apr 2026. Janitorial trade: cleaners Rs. 1,500 and supervisors Rs. 1,700 per ordinary working day, from 28 Apr 2026. Coconut Growing trade: only a proposed variation was found (Rs. 1,350 per day time work; objections closed 30 Apr 2026); do not quote it as in force until a final notification is found. Check the customer's trade before quoting. Garment Grade V learner rate (Rs. 20,000) is below the national minimum, so ask the team before quoting it.",
+      "https://documents.gov.lk/view/egz/2026/4/2486-09_E.pdf ; https://documents.gov.lk/view/egz/2026/5/2488-15_E.pdf ; https://documents.gov.lk/view/egz/2026/5/2487-13_E.pdf ; https://documents.gov.lk/view/egz/2026/5/2487-14_E.pdf ; https://documents.gov.lk/view/egz/2026/4/2484-02_E.pdf",
+      "Added 2026-11-08: Security and Garment gazettes read | Updated 2026-11-09: Textile and Janitorial gazettes read; Coconut Growing 2484/02 not read | Updated 2026-11-10: Coconut Growing 2484/02 read; it is a proposal (section 28), no final decision found"
+    ],
+    [
+      "ETF",
+      "Labour / ETF Board",
+      "Employees' Trust Fund Act No. 46 of 1980 (amended by Nos. 3 of 1982, 47 of 1988, 18 of 1993); ETF Board notice on electronic-only payment for employers with 15 or more employees; ETF Board holiday notice for 24 Dec 2026",
+      "22 Dec 2026 (ETF Board notice of closure on 24 Dec 2026; publication date not shown); 29 Oct 1980 (Act); electronic-only from July 2026 contributions (due 31 Aug 2026)",
+      "Employer pays 3% of each employee's total monthly earnings by the last day of the following month; the employee pays nothing and it cannot be deducted from pay. Late payment surcharge runs from 5% to 50% depending on how late (s.27); a late or incorrect return costs 1% a month (s.37A). Employers with 15 or more employees must pay and file returns electronically only. The ETF Board is closed on 24 Dec 2026 (holiday for the Board): no office or public services that day (notice on etfb.lk; it does not mention electronic payments or deadlines).",
+      "https://labourdept.gov.lk/downloads/labour_code/51.pdf ; https://etfb.lk/wp-content/uploads/2026/04/NOTICE-Mandatory-Electronic-Payment-All-Language.pdf ; https://etfb.lk/",
+      "Added 2026-11-09: Act read on labourdept.gov.lk; e-payment notice from an earlier round | Updated 2026-12-22: ETF Board holiday notice (closure on 24 Dec 2026) read on etfb.lk home page; publication date not shown; no change to the Act, rate or deadlines"
+    ],
+    [
+      "Manpower / agency labour (proposed)",
+      "Labour / Trade Ministry",
+      "No Bill or Gazette; a minister says legislation is being drafted; Ministry of Labour special notice 'Draft Chapters on Manpower Supply Agencies and Outsourcing' (listed 20 Nov 2026), content not read; Ministry Secretary's remarks of 17 Dec 2026 on regulating outsourcing and manpower arrangements (news only, no instrument)",
+      "18 Dec 2026 (Daily Morning report of the Ministry Secretary's remarks on outsourcing and manpower arrangements; news only); 20 Nov 2026 (Ministry of Labour special notice listed; content not read); 10 Nov 2026 (news); minister's statement 7 Nov 2026",
+      "Not law. A minister said on 7 Nov 2026 that the government is drafting legislation to abolish the manpower labour system. No text or timetable yet. A union leader says current law already restricts it and wants enforcement (unverified). The Ministry of Labour's Special Notices page lists 'Draft Chapters on Manpower Supply Agencies and Outsourcing' (20 Nov 2026), which is draft text for the labour law reforms, not a ban, circular or enforcement notice; its content has not been read, so what it proposes is unknown. Do not tell customers that manpower or agency arrangements are banned or changing. | NEWS ONLY (18 Dec 2026): the Ministry Secretary reportedly said the reforms will look at closing gaps in outsourcing and manpower arrangements, and that where a contractor cannot be traced or fails to pay EPF and ETF, the organisation using the workers at its premises should also check that the contributions were paid (he said provisions already exist). No text, date or Bill. Existing rules are unchanged: EPF 8% employee and 12% employer, ETF 3%.",
+      "https://labourmin.gov.lk/special-notices ; https://adaderana.lk/news/251211 ; https://www.themorning.lk/articles/bH97j4EBjcfGd3ppc5lG ; https://www.themorning.lk/articles/7YYBpf4PkDoV2AjoJBJo",
+      "Added 2026-11-09: news report only; official source not found yet | Updated 2026-11-11: The Morning (10 Nov 2026) union comment added; still no official source | Updated 2026-11-23: Ministry of Labour special notice of 20 Nov 2026 found on labourmin.gov.lk (listing only; document not opened); no change in status | Updated 2026-12-14: Special Notices page (last updated 13 Dec 2026) shows the 20 Nov entry titled 'Draft Chapters on Manpower Supply Agencies and Outsourcing'; content still not read; no change in status | Updated 2026-12-22: Daily Morning report (18 Dec 2026) of the Ministry Secretary's remarks noted in C, D, E, F (news only; official source for the remarks not found yet); no change in status"
+    ],
+    [
+      "Shop and Office (women's night work)",
+      "Labour",
+      "Shop and Office Employees (Regulation of Employment and Remuneration) Act (Chapter 129): Regulation under s.66, Gazette Extraordinary 2473/25, amending regulation 3 of the 1954 Regulations; Act No. 28 of 2024 (IT/KPO/BPO and back-office night work)",
+      "30 Jan 2026 (gazette; signed 12 Dec 2025)",
+      "A regulation gazetted on 30 Jan 2026 changes the night-shift wording for women in shop and office jobs. The employer must look after the healthcare, safety and welfare of the women concerned, including accommodation until 6 a.m. or transport home when a shift ends between 6 p.m. and 6 a.m. The full list of covered jobs was not read, so do not say which roles qualify; ask the team.",
+      "https://www.documents.gov.lk/view/extra-gazettes/2026/1/2473-25_E.pdf ; https://documents.gov.lk/view/acts/2024/5/28-2024_E.pdf",
+      "Read from the gazette itself; regulation 3 full text and commencement not checked | Added 2026-11-13"
+    ],
+    [
+      "Employment of Women, Young Persons and Children",
+      "Labour",
+      "Employment of Women, Young Persons and Children Act No. 47 of 1956, as amended by Act No. 21 of 2026",
+      "8 Sep 2026 (certified); gazette supplement 11 Sep 2026",
+      "Maximum fines under sections 7(3), 13(2) and 20A(3) went up from Rs. 10,000 to Rs. 100,000, for offences committed after the Act came into operation. Do not describe which offences these cover until the principal Act is read.",
+      "https://www.parliament.lk/uploads/acts/gbills/english/6434.pdf ; https://www.parliament.lk/en/business-of-parliament/act-details/G6434",
+      "Read from the Act itself; principal Act not read | Added 2026-11-13"
+    ],
+    [
+      "Plantation wages (Budget proposal)",
+      "Labour / Finance",
+      "No Bill or Gazette; Budget Speech 2027 proposal",
+      "14 Dec 2026 (2027 Budget passed third reading, news report); 16 Nov 2026 (court hearing report); 12 Nov 2026 (Budget Speech)",
+      "The Budget Speech 2027 says the Rs. 200 a day plantation worker incentive is to continue in 2027. Parliament passed the 2027 Budget at third reading on 14 Dec 2026 (news report). The report does not mention the incentive and payment details were not checked, so do not tell customers it is being paid or quote other plantation wage figures from this row. On 16 Nov 2026 the Attorney General told the Supreme Court that a new Wages Board is expected to be appointed to address estate workers' daily wage (news report only; no wage figure, date or gazette).",
+      "https://www.treasury.gov.lk/api/file/ea495202-fcb1-4c78-b34e-58389cb20738 ; https://adaderana.lk/news/251758 ; https://adaderana.lk/news/253323",
+      "Added 2026-11-15: government source, Sinhala text partly garbled, only part of the speech read | Updated 2026-11-17: Wages Board statement noted (news report only; official source not found yet) | Updated 2026-12-16: Budget third reading noted (news only)"
+    ],
+    [
+      "Foreign workers (proposed)",
+      "Labour",
+      "No Bill or Gazette; draft Inward Labour Migration Policy",
+      "13 Nov 2026 (Ministry post); 11 Dec 2026 (draft policy document listed on Ministry Special Notices; content not read)",
+      "Not law. The Ministry of Labour says a policy to regulate recruitment of foreign workers is in its final stage, with Cabinet approval expected at the start of 2027. Current rules are unchanged. The Ministry listed the draft policy document on its Special Notices page on 11 Dec 2026; its contents have not been read.",
+      "https://labourmin.gov.lk/en/news/83 ; https://labourmin.gov.lk/special-notices",
+      "Added 2026-11-15: Ministry post read in full | Updated 2026-12-14: draft policy document listed on Ministry Special Notices (11 Dec 2026); content not read"
+    ],
+    [
+      "Shop and Office (hours, overtime, leave)",
+      "Labour",
+      "Shop and Office Employees (Regulation of Employment and Remuneration) Act No. 19 of 1954 (Chapter 129), as amended (including Act No. 14 of 2018 and Act No. 28 of 2024), and the Shop and Office Employees Regulations, 1954 (made under s.66)",
+      "1954 (Act and Regulations); no change found; checked 20 Nov 2026",
+      "Normal hours: at most 8 a day and 45 a week, not counting meal or rest intervals (s.3(1)). Overtime: paid for each hour at not less than 1.5 times the hourly rate (reg. 7), at most 12 overtime hours a week (reg. 6); hourly rate = one-eighth of the daily rate, and for monthly pay one-eighth of the monthly rate divided by 30 (reg. 8). Work on a declared public holiday (with the Commissioner's sanction): double rate or a holiday in lieu (s.7(2)); work on a Full Moon Poya day: at least 1.5 times the daily rate (s.7B). Leave: 14 days annual leave a year (first year 14, 10, 7 or 4 days by joining date) and 7 days casual leave (s.6); one whole and one half weekly holiday with full pay if 28+ hours worked (s.5). The 9-hour daily cap including overtime applies only to women and males under 18 (reg. 2(1)). Covers shop and office staff only; Wages Board trades have their own overtime rules. Do not quote the overtime base (which allowances count) or the weekly-holiday work rate until the team confirms.",
+      "https://www.niosh.gov.lk/images/pdfs/downloads/acts_and_cerculars/shop_and_office_employees_2.pdf ; https://labourdept.gov.lk/salary-wages-leave/ ; https://labourdept.gov.lk/downloads/labour_code/19.pdf",
+      "Added 2026-11-20: Act and Regulations read from official .gov.lk copies (the NIOSH copy's amendment notes stop at 1978, so later changes may not show); reg. 9(2) overtime base not yet reconciled with Act No. 11 of 2025 (BRA now part of wages); weekly-holiday work rate and Wages Board overtime rules not covered | KB FAQ on working hours corrected from 9 to 8 hours a day"
+    ],
+    [
+      "Property tax (proposed)",
+      "Treasury / IRD",
+      "No Bill, Act or gazette; news reports of an IMF report say the decision on a property tax is delayed",
+      "3-4 Dec 2026 (news report dates)",
+      "Not law. Reports say the decision on introducing a property tax (earlier planned for the first half of 2027) is pushed to the second half of 2027 while a property valuation database is built; the database is to be shared with the IRD by June 2027. Do not tell customers a property tax exists or quote any rate or date.",
+      "https://economynext.com/sri-lanka-delays-property-tax-to-build-75000-home-valuation-database-291987/ ; https://www.newswire.lk/2026/12/03/property-tax-delayed-again-imf-reveals-latest-government-position/",
+      "News only; official source not found yet | Added 2026-12-04"
+    ],
+    [
+      "e-Services / RAMIS portal",
+      "IRD",
+      "IRD system maintenance announcement published 19 Dec 2026 (portal and e-Services down 19 Dec 7 pm to 20 Dec 3 am, critical security maintenance); IRD e-Services page notice on the 'Verify IRD Information' page (TIN viewing facility temporarily unavailable); earlier maintenance announcements of 12 Nov, 13 Nov, 9 Dec, 10 Dec and 12 Dec 2026",
+      "19 Dec 2026 (IRD maintenance announcement); 5 Dec 2026 (IRD e-Services page read); first reported by third-party sites on 2 Dec 2026",
+      "MAINTENANCE: IRD Portal and e-Services are not available from 19 Dec 2026 7:00 pm to 20 Dec 2026 3:00 am (SL time), so returns and online (OTPP) payments cannot be made then. November 2026 VAT, VAT on financial services and SSCL payments are due 20 Dec 2026 (a Sunday), so pay online before 7:00 pm on 19 Dec or after 3:00 am on 20 Dec. The income tax return grace period ended 14 Dec 2026 (see Income Tax row). | Return filing is done on RAMIS (eservices.ird.gov.lk). On 5 Dec 2026 the 'Verify Registration (TIN viewing)' check on the IRD Verify IRD Information page was shown as temporarily unavailable (no reason or return date given); only 'Verify Certificate' was offered. So a customer may not be able to look up a TIN by NIC online right now. Third-party guides suggest using the TIN certificate the IRD emailed, or calling the IRD hotline 1944. Do not promise a date when the check will return. The TIN certificate requirement for the eight specified transactions is deferred to 1 Apr 2027 (see TIN row), so this is a convenience problem, not a legal deadline.",
+      "https://www.ird.gov.lk/EN/SitePages/AlertsandAnnouncements.aspx?menuid=1418 ; https://eservices.ird.gov.lk/Registration/VerifyIRDInformation/Index",
+      "Page text read on eservices.ird.gov.lk 2026-12-05; cause and return date not known | Added 2026-12-05 | Updated 2026-12-10: maintenance announcement read on ird.gov.lk | Updated 2026-12-12: 12 Dec announcement (down 12 Dec 9 pm to 13 Dec 7 am) read on ird.gov.lk | Updated 2026-12-19: 19 Dec announcement (down 19 Dec 7 pm to 20 Dec 3 am) read on ird.gov.lk; C, D, E updated"
+    ],
+    [
+      "Betting & Gaming Levy (BGL)",
+      "IRD",
+      "No instrument number stated: IRD routine monthly notice to bookmaker and gaming businesses (file BGL_07122026_E.pdf, attachment 830)",
+      "7 Dec 2026 (IRD notice listing)",
+      "Levy is 18% of gross collection of a bookmaker or gaming business, payable monthly where gross collection exceeds Rs. 1 million a month; the November 2026 levy was due 7 Dec 2026 (pay at Bank of Ceylon; late payment attracts penalties). Not a usual Numera service; no change to the rate or rules.",
+      "https://www.ird.gov.lk/en/Lists/Latest%20News%20%20Notices/Attachments/830/BGL_07122026_E.pdf",
+      "Read from the IRD notice (ird.gov.lk) | Added 2026-12-09"
+    ],
+    [
+      "Ministry of Labour special notices",
+      "Labour",
+      "No instrument number: Ministry of Labour special notices 'Draft National Occupational Safety and Health (OSH) Policy for Publication and Stakeholder Consultation' (listed 21 Dec 2026) and 'Draft Policy on Inward Labour Migration' (listed 11 Dec 2026); contents of both not read",
+      "21 Dec 2026 (OSH draft policy listing on labourmin.gov.lk Special Notices); 11 Dec 2026 (Draft Policy on Inward Labour Migration listing)",
+      "Not law. The Ministry of Labour listed a 'Draft National Occupational Safety and Health (OSH) Policy' for stakeholder consultation on 21 Dec 2026, and a 'Draft Policy on Inward Labour Migration' on 11 Dec 2026 (see the Foreign workers row). The document links are not readable, so the contents are unknown. Do not tell customers any labour rule or workplace safety duty has changed because of either.",
+      "https://labourmin.gov.lk/special-notices",
+      "Added 2026-12-12: listing only; official document content NOT read | Updated 2026-12-14: Special Notices page (last updated 13 Dec 2026) now shows the title 'Draft Policy on Inward Labour Migration'; content still not read | Updated 2026-12-21: OSH draft policy listing (21 Dec 2026) read on labourmin.gov.lk and added to C, D, E; content not read; status unchanged"
+    ]
+  ]
+}
