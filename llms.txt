@@ -1,15 +1,23 @@
 # Numera 360
 
-> Numera 360 Private Limited is a bookkeeping, financial reporting and virtual CFO firm based in Homagama, Sri Lanka. It serves startups, SMEs and growing enterprises in Sri Lanka, the GCC, the UK, the US and Australia.
+> Numera 360 Private Limited is a finance services firm based in Homagama, Sri Lanka. It provides bookkeeping, financial reporting, virtual CFO, tax and VAT, payroll and HR compliance, ERP advisory, and company, TIN, VAT and trademark registration to businesses in Sri Lanka, the GCC, the UK, the US and Australia.
 
-## Services
-- [Services overview](https://www.numera360.com/services.html): cloud bookkeeping (Xero, QuickBooks, Zoho, SAP, Odoo), financial reporting, virtual CFO, tax and VAT/GST, payroll and HR, ERP and advisory.
+## Services (each section of https://www.numera360.com/services.html)
+- [Bookkeeping](https://www.numera360.com/services.html#bookkeeping): cloud bookkeeping in Xero, QuickBooks, Zoho, SAP and Odoo; bank reconciliations; receivables and payables.
+- [Financial reporting](https://www.numera360.com/services.html#reporting): monthly management accounts, SLFRS/IFRS statements, forecasts, investor packs.
+- [Virtual CFO](https://www.numera360.com/services.html#vcfo): budgeting, forecasting, pricing and margin analysis, fundraising readiness.
+- [Tax and VAT](https://www.numera360.com/services.html#tax): income tax returns, Inland Revenue (IRD) filings, VAT/GST and APIT, cross-border advice.
+- [Payroll and HR](https://www.numera360.com/services.html#payroll): monthly payroll, EPF, ETF, PAYE/APIT, contracts and HR policies.
+- [ERP and process design](https://www.numera360.com/services.html#erp): ERP selection and setup (Odoo, SAP Business One, NetSuite, Zoho), audit readiness.
+- [Business and company registration](https://www.numera360.com/services.html#registrations): private limited company and business registration, TIN and VAT registration, Beneficial Ownership (BO) filing with the Registrar of Companies, logo and trademark registration.
 
 ## Free tools
 - [Global Tax Calculator](https://www.numera360.com/tax-calculator.html): VAT/GST, sales tax and income tax estimates for 16+ countries.
 - [Invoice Generator](https://www.numera360.com/invoice-generator.html): create, print or save invoices as PDF. No signup.
 
 ## Company
-- [About Numera 360](https://www.numera360.com/about.html)
-- [Contact](https://www.numera360.com/contact.html): hello@numera360.com, +94 71 707 1829, +94 71 774 8364
+- [About Numera 360](https://www.numera360.com/about.html): ACCA, CA and CIMA qualified accountants.
+- [Contact](https://www.numera360.com/contact.html): hello@numera360.com, +94 71 707 1829, +94 71 774 8364, 011 275 1144
 - Address: 502/09, Co-operative Road, Panagoda, Homagama, Sri Lanka
+- Instagram: https://www.instagram.com/numera_360/
+- Facebook: https://www.facebook.com/Numera360/
