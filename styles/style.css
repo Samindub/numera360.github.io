@@ -410,3 +410,16 @@ section{padding:80px 0}
 .tpl-slvat{position:relative}
 .tpl-slvat .sl-notice{margin-top:14px;font-size:10.5px;color:#666;text-align:center;font-style:italic}
 @media print{.tpl-slvat{padding:24px}}
+
+/* At a glance + FAQ (SEO/GEO content blocks) */
+.glance{padding:48px 0 8px}
+.glance .container{max-width:900px}
+.glance h2{margin-bottom:12px}
+.glance p{color:var(--muted);font-size:17px;line-height:1.7}
+.faq-list{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq-list details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px}
+.faq-list summary{cursor:pointer;font-weight:600;color:var(--navy);list-style:none}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";float:right;color:var(--gold);font-size:22px;line-height:1}
+.faq-list details[open] summary::after{content:"\2212"}
+.faq-list p{margin:12px 0 0;color:var(--muted);line-height:1.7}
