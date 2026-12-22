@@ -43,3 +43,12 @@
   b.addEventListener('click',function(){var o=dd.classList.toggle('open');b.setAttribute('aria-expanded',o)});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'){dd.classList.remove('open');b.setAttribute('aria-expanded','false')}});
 })();
+/* gentle reveal on scroll (once, respects reduced motion) */
+(function(){
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var els=document.querySelectorAll('.hub-card,.tool,.rs-head,.svc-row,.home-deadlines');
+  if(!els.length)return;
+  document.documentElement.classList.add('js-reveal');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el,i){el.style.setProperty('--d',(i%3)*70+'ms');el.classList.add('rv');io.observe(el)});
+})();

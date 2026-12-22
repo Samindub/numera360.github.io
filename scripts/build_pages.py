@@ -11,7 +11,7 @@ FOOTER=re.search(r'<footer class="site-footer">.*?</footer>',about,re.S).group(0
 SCRIPTS='<script src="script.js"></script>\n<script src="connect.js" defer></script>'
 def nav(h,active):
     h=h.replace(' class="active"','')
-    return h.replace('<a href="tax-hub.html">Tax hub</a>',f'<a href="tax-hub.html" class="active">Tax hub</a>')
+    return h.replace('<a href="resources.html">Resources</a>',f'<a href="resources.html" class="active">Resources</a>')
 def page(fn,title,desc,body,ld='',extra_js='',h1_ok=True):
     url=f'https://www.numera360.com/{fn}'
     s=f'''<!DOCTYPE html>
@@ -51,28 +51,26 @@ def page(fn,title,desc,body,ld='',extra_js='',h1_ok=True):
 '''
     open(fn,'w',encoding='utf-8').write(s)
 def bc(name,fn):
-    return f'<nav class="breadcrumb" aria-label="Breadcrumb"><div class="container"><ol><li><a href="index.html">Home</a></li><li class="sep">/</li><li><a href="tax-hub.html">Tax hub</a></li><li class="sep">/</li><li aria-current="page">{E(name)}</li></ol></div></nav>'
+    return f'<nav class="breadcrumb" aria-label="Breadcrumb"><div class="container"><ol><li><a href="index.html">Home</a></li><li class="sep">/</li><li><a href="resources.html">Resources</a></li><li class="sep">/</li><li aria-current="page">{E(name)}</li></ol></div></nav>'
 def bcld(name,fn):
-    return '<script type="application/ld+json">'+json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.numera360.com/"},{"@type":"ListItem","position":2,"name":"Tax hub","item":"https://www.numera360.com/tax-hub.html"},{"@type":"ListItem","position":3,"name":name,"item":"https://www.numera360.com/"+fn}]})+'</script>'
+    return '<script type="application/ld+json">'+json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.numera360.com/"},{"@type":"ListItem","position":2,"name":"Resources","item":"https://www.numera360.com/resources.html"},{"@type":"ListItem","position":3,"name":name,"item":"https://www.numera360.com/"+fn}]})+'</script>'
 DISC='<p class="disclaimer">This page is a general summary for information only. It is not tax or legal advice. Check the linked IRD, ROC or Gazette source before you act, or <a href="contact.html#quote">ask Numera 360</a>.</p>'
 
 # ---------------- HUB ----------------
-cards=[('tax-calculator.html','Income tax and VAT calculator','Sri Lanka income tax for 2024/25 to 2026/27 and VAT, plus 15 other countries.'),
-('payroll-calculators.html','Salary, APIT, EPF and gratuity','Monthly APIT and net pay, employer EPF and ETF cost, and gratuity.'),
-('invoice-generator.html','Invoice and quotation','Create a Sri Lanka VAT tax invoice, a simple invoice or a quotation. Print or save as PDF.'),
-('tax-calendar.html','Tax calendar','APIT, WHT, VAT, SSCL, EPF, ETF and income tax due dates, with the next ones highlighted.'),
-('tax-payment-helper.html','Payment code helper','Pick a tax and a month to get the tax type code, payment period code and due date for your IRD paying-in slip.'),
-('how-to-pay-tax.html','How to pay tax','Where and how to pay IRD taxes online or at the bank.'),
-('tax-faq.html','Sri Lanka tax FAQ','Short answers on VAT, SSCL, TIN, APIT, EPF, ETF, gratuity and BO forms.'),
-('tax-updates.html','Gazettes and notices','Acts, gazettes and notices from IRD, ROC and the Labour Department, with sources.')]
-body=f'''<section class="page-hero"><div class="container"><h1>Sri Lanka tax tools and updates</h1><p>Free tools and plain-English updates from Numera 360, accountants in Homagama, Sri Lanka.</p></div></section>
-{bc('Tax hub','tax-hub.html')}
-<section><div class="container"><div class="hub-grid">
-'''+''.join(f'<a class="hub-card" href="{h}"><h2>{t}</h2><p>{d}</p><span class="go">Open</span></a>' for h,t,d in cards)+f'''
-</div>{DISC}</div></section>
-<section class="cta-band"><div class="container cta-inner"><div><h2>Need this done for you?</h2><p>Numera 360 handles income tax, VAT, SSCL, payroll filings and company registration in Sri Lanka.</p></div><div class="cta-actions"><a href="contact.html#quote" class="btn">Request a quotation</a></div></div></section>'''
-page('tax-hub.html','Sri Lanka Tax Hub: Tools, Calendar & Updates | Numera 360','Free Sri Lanka tax tools: calculators, tax calendar, payment code helper, invoice and quotation generator, and gazette and notice updates.',body,bcld('Tax hub','tax-hub.html').replace(',{"@type": "ListItem", "position": 3','')) if False else None
-page('tax-hub.html','Sri Lanka Tax Hub: Tools, Calendar & Updates | Numera 360','Free Sri Lanka tax tools: calculators, tax calendar, payment code helper, invoice and quotation generator, and gazette and notice updates.',body.replace(bc('Tax hub','tax-hub.html'),'<nav class="breadcrumb" aria-label="Breadcrumb"><div class="container"><ol><li><a href="index.html">Home</a></li><li class="sep">/</li><li aria-current="page">Tax hub</li></ol></div></nav>'))
+CATS=[('Calculators','Work out the numbers',[('tax-calculator.html','Income tax and VAT calculator','Sri Lanka income tax for 2024/25 to 2026/27 and VAT, plus 15 other countries.'),('payroll-calculators.html','Salary, APIT, EPF and gratuity','Monthly APIT and net pay, employer EPF and ETF cost, and gratuity.')]),
+('Documents','Create and print',[('invoice-generator.html','Invoice and quotation generator','Make a Sri Lanka VAT tax invoice, a simple invoice or a quotation. Print or save as PDF.')]),
+('Pay and file','Never miss a deadline',[('tax-calendar.html','Tax calendar and reminders','Every APIT, WHT, VAT, SSCL, EPF, ETF and income tax date. Add them to your phone calendar.'),('tax-payment-helper.html','Payment code helper','Pick a tax and month to get the tax type code, period code and due date for your paying-in slip.'),('how-to-pay-tax.html','How to pay tax','Where and how to pay IRD taxes online or at the bank.')]),
+('Learn','Stay up to date',[('tax-faq.html','Sri Lanka tax FAQ','Short answers on VAT, SSCL, TIN, APIT, EPF, ETF, gratuity and BO forms.'),('tax-updates.html','Gazettes and notices','Acts, gazettes and notices from IRD, ROC and the Labour Department, with sources.')])]
+secs=''
+for i,(nm,sub,items) in enumerate(CATS):
+    secs+=f'<section class="rs-cat"{" style=\"background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)\"" if i%2 else ""}><div class="container"><div class="rs-head"><h2>{nm}</h2><p>{sub}</p></div><div class="hub-grid">'+''.join(f'<a class="hub-card reveal" href="{h}"><h3>{t}</h3><p>{d}</p><span class="go">Open</span></a>' for h,t,d in items)+'</div></div></section>'
+body=f'''<section class="page-hero"><div class="container"><h1>Free resources for Sri Lankan businesses</h1><p>Calculators, invoice and quotation maker, tax deadlines, payment codes and plain-English updates from Numera 360, accountants in Homagama.</p></div></section>
+<nav class="breadcrumb" aria-label="Breadcrumb"><div class="container"><ol><li><a href="index.html">Home</a></li><li class="sep">/</li><li aria-current="page">Resources</li></ol></div></nav>
+'''+secs+f'''
+<section><div class="container">{DISC}</div></section>
+<section class="cta-band"><div class="container cta-inner"><div><h2>Want deadline reminders on WhatsApp?</h2><p>Message us once and we will remind you before APIT, VAT, SSCL, EPF and ETF dates. Or let Numera 360 handle the filings.</p></div><div class="cta-actions"><a href="https://wa.me/94717071829?text=Please%20remind%20me%20of%20Sri%20Lanka%20tax%20deadlines" class="btn" target="_blank" rel="noopener">Get reminders</a><a href="contact.html#quote" class="btn btn-ghost">Request a quotation</a></div></div></section>'''
+ld=json.dumps({"@context":"https://schema.org","@type":"CollectionPage","name":"Free resources for Sri Lankan businesses","url":"https://www.numera360.com/resources.html","hasPart":[{"@type":"WebPage","name":t,"url":"https://www.numera360.com/"+h} for _,_,it in CATS for h,t,d in it]})
+page('resources.html','Free Sri Lanka Tax & Business Resources | Numera 360','Free Sri Lanka calculators, invoice and quotation generator, tax calendar, IRD payment code helper, tax FAQ and gazette updates from Numera 360.',body,'<script type="application/ld+json">'+ld+'</script>')
 
 # ---------------- UPDATES ----------------
 items=json.load(open('data/updates.json',encoding='utf-8'))

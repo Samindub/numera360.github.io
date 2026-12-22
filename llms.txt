@@ -12,7 +12,7 @@
 - [Business and company registration](https://www.numera360.com/services.html#registrations): private limited company and business registration, TIN and VAT registration, Beneficial Ownership (BO) filing with the Registrar of Companies, logo and trademark registration.
 
 ## Sri Lanka tax resources
-- [Tax hub](https://www.numera360.com/tax-hub.html): index of free tools and updates.
+- [Resources](https://www.numera360.com/resources.html): index of free tools and updates.
 - [Tax calendar](https://www.numera360.com/tax-calendar.html): due dates for APIT, WHT, VAT, SSCL, EPF, ETF and income tax.
 - [Sri Lanka tax FAQ](https://www.numera360.com/tax-faq.html): answers on VAT 18%, SSCL, TIN, APIT, income tax rates and deadlines, EPF 8% and 12%, ETF 3%, gratuity, capital gains tax, BO forms.
 - [Payment code helper](https://www.numera360.com/tax-payment-helper.html): tax type code, payment period code and due date for APIT, WHT, VAT, VAT on financial services and SSCL paying-in slips.
