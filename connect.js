@@ -37,3 +37,9 @@
     else window.location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Quotation request from '+val('name'))+'&body='+encodeURIComponent(text);
   });
 })();
+(function(){
+  var dd=document.querySelector('.nav-dd');if(!dd)return;
+  var b=dd.querySelector('.dd-btn');
+  b.addEventListener('click',function(){var o=dd.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){dd.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+})();

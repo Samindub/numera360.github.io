@@ -26,6 +26,7 @@
 <link rel="stylesheet" href="styles/style.css" />
 <link rel="stylesheet" href="styles/connect.css" />
 <link rel="stylesheet" href="styles/home.css" />
+<link rel="stylesheet" href="styles/tax.css" />
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "AccountingService", "@id": "https://www.numera360.com/#organization", "name": "Numera 360 Private Limited", "alternateName": "Numera 360", "url": "https://www.numera360.com/", "logo": "https://www.numera360.com/images/logo.png", "image": "https://www.numera360.com/images/og-image.png", "description": "Sri Lanka-based finance services firm providing cloud bookkeeping, financial reporting, virtual CFO support, tax and VAT/GST, payroll and HR, and ERP advisory to businesses in Sri Lanka, the GCC, the UK, the US and beyond.", "email": "hello@numera360.com", "telephone": ["+94717071829", "+94717748364"], "address": {"@type": "PostalAddress", "streetAddress": "502/09, Co-operative Road, Panagoda", "addressLocality": "Homagama", "addressCountry": "LK"}, "areaServed": ["Sri Lanka", "Gulf Cooperation Council (GCC)", "United Kingdom", "United States", "Australia"], "knowsAbout": ["Bookkeeping", "Financial reporting", "Virtual CFO services", "Tax and VAT/GST compliance", "Payroll", "ERP implementation", "Company registration in Sri Lanka", "TIN and VAT registration", "Beneficial Ownership filing", "Trademark registration"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Finance services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Bookkeeping", "url": "https://www.numera360.com/services.html#bookkeeping"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Financial Reporting", "url": "https://www.numera360.com/services.html#reporting"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Virtual CFO", "url": "https://www.numera360.com/services.html#vcfo"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tax & VAT", "url": "https://www.numera360.com/services.html#tax"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Business & Company Registration", "url": "https://www.numera360.com/services.html#registrations"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Payroll & HR", "url": "https://www.numera360.com/services.html#payroll"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "ERP & Advisory", "url": "https://www.numera360.com/services.html#erp"}}]}, "contactPoint": [{"@type": "ContactPoint", "contactType": "customer service", "telephone": "+94717071829", "email": "hello@numera360.com", "availableLanguage": ["English", "Sinhala"]}], "sameAs": ["https://www.facebook.com/Numera360/", "https://www.instagram.com/numera_360/", "https://www.tiktok.com/@numera.360.privat", "https://www.linkedin.com/company/110906048/"]}
 </script>
@@ -50,7 +51,20 @@
       <a href="index.html" class="active">Home</a>
       <a href="services.html">Services</a>
       <a href="about.html">About</a>
-      <a href="tax-hub.html">Tax hub</a>
+      <div class="nav-dd">
+        <a href="tax-hub.html">Tax hub</a>
+        <button type="button" class="dd-btn" aria-label="Show tax tools menu" aria-expanded="false"><svg viewBox="0 0 12 8" width="10" height="7" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+        <div class="dd-menu">
+          <a href="tax-calculator.html">Tax calculator</a>
+          <a href="payroll-calculators.html">Salary, APIT, EPF and gratuity</a>
+          <a href="invoice-generator.html">Invoice and quotation</a>
+          <a href="tax-calendar.html">Tax calendar</a>
+          <a href="tax-payment-helper.html">Payment code helper</a>
+          <a href="how-to-pay-tax.html">How to pay tax</a>
+          <a href="tax-faq.html">Sri Lanka tax FAQ</a>
+          <a href="tax-updates.html">Gazettes and notices</a>
+        </div>
+      </div>
       <a href="contact.html">Contact</a>
       <a href="contact.html#quote" class="nav-cta">Get a quote</a>
     </nav>
@@ -175,23 +189,52 @@
   </div>
 </section>
 
-<!-- FREE TOOLS -->
-<section class="tools-home">
+<!-- SRI LANKA TAX TOOLS -->
+<section class="tools-home" id="tax-tools">
   <div class="container">
-    <h2>Free tools for finance teams</h2>
-    <p class="tools-lead">No signup. Open them and use them.</p>
+    <h2>Sri Lanka tax tools</h2>
+    <p class="tools-lead">Free, no signup. Deadlines, payment codes, payroll and invoices for Sri Lankan businesses.</p>
+    <div class="home-deadlines">
+      <h3>Next tax deadlines</h3>
+      <ul class="upcoming" id="upcoming" data-limit="5" aria-live="polite"></ul>
+      <p class="dl-more"><a href="tax-calendar.html">Full tax calendar</a> or <a href="tax-faq.html">Sri Lanka tax FAQ</a></p>
+    </div>
     <div class="tools-grid">
       <a class="tool" href="tax-calculator.html">
         <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="14" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="34" cy="34" r="6" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M38 10L10 38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-        <h3>Global tax calculator</h3>
+        <h3>Income tax and VAT calculator</h3>
         <p>Sri Lanka income tax (2024/25 to 2026/27) and VAT, plus 15 other countries.</p>
         <span class="tool-go">Open the calculator</span>
+      </a>
+      <a class="tool" href="payroll-calculators.html">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="14" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="34" cy="34" r="6" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M38 10L10 38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>Salary, APIT, EPF and gratuity</h3>
+        <p>Monthly APIT, net pay, employer EPF and ETF cost, and gratuity.</p>
+        <span class="tool-go">Calculate payroll</span>
       </a>
       <a class="tool" href="invoice-generator.html">
         <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 6v8h8M18 24h14M18 31h14M18 38h8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
         <h3>Invoice and quotation generator</h3>
         <p>Create a Sri Lanka VAT tax invoice, a simple invoice or a quotation. Print or save as PDF.</p>
         <span class="tool-go">Create a document</span>
+      </a>
+      <a class="tool" href="tax-payment-helper.html">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="12" width="34" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M14 22h8M14 28h20M28 22h6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>IRD payment code helper</h3>
+        <p>Tax type code, payment period code and due date for APIT, WHT, VAT and SSCL.</p>
+        <span class="tool-go">Get the codes</span>
+      </a>
+      <a class="tool" href="tax-calendar.html">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="30" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M7 19h34M16 6v8M32 6v8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>Tax calendar</h3>
+        <p>Every monthly and yearly deadline: APIT, VAT, SSCL, EPF, ETF, income tax.</p>
+        <span class="tool-go">See all deadlines</span>
+      </a>
+      <a class="tool" href="how-to-pay-tax.html">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 6v8h8M18 24h14M18 31h14M18 38h8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>How to pay tax</h3>
+        <p>Pay IRD taxes online through OTPP or at the bank.</p>
+        <span class="tool-go">Read the guide</span>
       </a>
     </div>
   </div>
@@ -254,8 +297,13 @@
     <div class="footer-col">
       <h4>Tools</h4>
       <ul>
-        <li><a href="tax-calculator.html">Tax Calculator</a></li>
-        <li><a href="invoice-generator.html">Invoice Generator</a></li>
+        <li><a href="tax-hub.html">Tax hub</a></li>
+        <li><a href="tax-calculator.html">Tax calculator</a></li>
+        <li><a href="payroll-calculators.html">Salary and APIT</a></li>
+        <li><a href="invoice-generator.html">Invoice and quotation</a></li>
+        <li><a href="tax-calendar.html">Tax calendar</a></li>
+        <li><a href="tax-payment-helper.html">Payment code helper</a></li>
+        <li><a href="tax-faq.html">Tax FAQ</a></li>
         <li><a href="services.html#bookkeeping">Bookkeeping</a></li>
         <li><a href="services.html#vcfo">Virtual CFO</a></li>
       </ul>
@@ -274,5 +322,6 @@
 <script src="script.js"></script>
 <script src="connect.js" defer></script>
 <script src="home.js"></script>
+<script src="tax-calendar.js" defer></script>
 </body>
 </html>
