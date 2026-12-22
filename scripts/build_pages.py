@@ -40,7 +40,9 @@ def page(fn,title,desc,body,ld='',extra_js='',h1_ok=True):
 </head>
 <body class="inner">
 {nav(HEADER,fn)}
+<main id="main">
 {body}
+</main>
 {FOOTER}
 {SCRIPTS}
 {extra_js}
@@ -55,10 +57,13 @@ def bcld(name,fn):
 DISC='<p class="disclaimer">This page is a general summary for information only. It is not tax or legal advice. Check the linked IRD, ROC or Gazette source before you act, or <a href="contact.html#quote">ask Numera 360</a>.</p>'
 
 # ---------------- HUB ----------------
-cards=[('tax-calculator.html','Tax calculator','Sri Lanka income tax (2024/25 to 2026/27) and VAT, plus 15 other countries.'),
-('invoice-generator.html','Invoices and quotations','Create a Sri Lanka VAT tax invoice, a simple invoice or a quotation. Print or save as PDF.'),
+cards=[('tax-calculator.html','Income tax and VAT calculator','Sri Lanka income tax for 2024/25 to 2026/27 and VAT, plus 15 other countries.'),
+('payroll-calculators.html','Salary, APIT, EPF and gratuity','Monthly APIT and net pay, employer EPF and ETF cost, and gratuity.'),
+('invoice-generator.html','Invoice and quotation','Create a Sri Lanka VAT tax invoice, a simple invoice or a quotation. Print or save as PDF.'),
 ('tax-calendar.html','Tax calendar','APIT, WHT, VAT, SSCL, EPF, ETF and income tax due dates, with the next ones highlighted.'),
-('how-to-pay-tax.html','How to pay tax','Where and how to pay IRD taxes, with tax type codes and period code examples.'),
+('tax-payment-helper.html','Payment code helper','Pick a tax and a month to get the tax type code, payment period code and due date for your IRD paying-in slip.'),
+('how-to-pay-tax.html','How to pay tax','Where and how to pay IRD taxes online or at the bank.'),
+('tax-faq.html','Sri Lanka tax FAQ','Short answers on VAT, SSCL, TIN, APIT, EPF, ETF, gratuity and BO forms.'),
 ('tax-updates.html','Gazettes and notices','Acts, gazettes and notices from IRD, ROC and the Labour Department, with sources.')]
 body=f'''<section class="page-hero"><div class="container"><h1>Sri Lanka tax tools and updates</h1><p>Free tools and plain-English updates from Numera 360, accountants in Homagama, Sri Lanka.</p></div></section>
 {bc('Tax hub','tax-hub.html')}
@@ -66,8 +71,8 @@ body=f'''<section class="page-hero"><div class="container"><h1>Sri Lanka tax too
 '''+''.join(f'<a class="hub-card" href="{h}"><h2>{t}</h2><p>{d}</p><span class="go">Open</span></a>' for h,t,d in cards)+f'''
 </div>{DISC}</div></section>
 <section class="cta-band"><div class="container cta-inner"><div><h2>Need this done for you?</h2><p>Numera 360 handles income tax, VAT, SSCL, payroll filings and company registration in Sri Lanka.</p></div><div class="cta-actions"><a href="contact.html#quote" class="btn">Request a quotation</a></div></div></section>'''
-page('tax-hub.html','Sri Lanka Tax Hub: Calculator, Calendar, How to Pay Tax & Gazettes | Numera 360','Free Sri Lanka tax tools: income tax and VAT calculator, tax calendar, how to pay IRD taxes, invoice and quotation generator, and gazette and notice updates.',body,bcld('Tax hub','tax-hub.html').replace(',{"@type": "ListItem", "position": 3','')) if False else None
-page('tax-hub.html','Sri Lanka Tax Hub: Calculator, Calendar, How to Pay Tax & Gazettes | Numera 360','Free Sri Lanka tax tools: income tax and VAT calculator, tax calendar, how to pay IRD taxes, invoice and quotation generator, and gazette and notice updates.',body.replace(bc('Tax hub','tax-hub.html'),'<nav class="breadcrumb" aria-label="Breadcrumb"><div class="container"><ol><li><a href="index.html">Home</a></li><li class="sep">/</li><li aria-current="page">Tax hub</li></ol></div></nav>'))
+page('tax-hub.html','Sri Lanka Tax Hub: Tools, Calendar & Updates | Numera 360','Free Sri Lanka tax tools: calculators, tax calendar, payment code helper, invoice and quotation generator, and gazette and notice updates.',body,bcld('Tax hub','tax-hub.html').replace(',{"@type": "ListItem", "position": 3','')) if False else None
+page('tax-hub.html','Sri Lanka Tax Hub: Tools, Calendar & Updates | Numera 360','Free Sri Lanka tax tools: calculators, tax calendar, payment code helper, invoice and quotation generator, and gazette and notice updates.',body.replace(bc('Tax hub','tax-hub.html'),'<nav class="breadcrumb" aria-label="Breadcrumb"><div class="container"><ol><li><a href="index.html">Home</a></li><li class="sep">/</li><li aria-current="page">Tax hub</li></ol></div></nav>'))
 
 # ---------------- UPDATES ----------------
 items=json.load(open('data/updates.json',encoding='utf-8'))
@@ -120,7 +125,7 @@ body=f'''<section class="page-hero"><div class="container"><h1>Sri Lanka tax gaz
 {reg}
 </div></section>
 <section class="cta-band"><div class="container cta-inner"><div><h2>Not sure what applies to your business?</h2><p>Tell us what you do and we will confirm the rules, deadlines and filings that apply.</p></div><div class="cta-actions"><a href="contact.html#quote" class="btn">Ask Numera 360</a></div></div></section>'''
-page('tax-updates.html','Sri Lanka Tax Gazettes & Notices 2026: IRD, ROC, Labour Updates | Numera 360','Acts, gazettes and notices from the Inland Revenue Department, Registrar of Companies and Labour Department: income tax, VAT, SSCL, TIN, BO forms, EPF, ETF and minimum wage.',body,bcld('Gazettes and notices','tax-updates.html'),'<script src="tax-updates.js" defer></script>')
+page('tax-updates.html','Sri Lanka Tax Gazettes & Notices | Numera 360','Acts, gazettes and notices from IRD, the Registrar of Companies and the Labour Department: income tax, VAT, SSCL, TIN, BO forms, EPF, ETF.',body,bcld('Gazettes and notices','tax-updates.html'),'<script src="tax-updates.js" defer></script>')
 
 # ---------------- CALENDAR ----------------
 rules=[
@@ -148,6 +153,8 @@ body=f'''<section class="page-hero"><div class="container"><h1>Sri Lanka tax cal
 <p class="meta">Calculated from today's date. If a date falls on a weekend or public holiday, pay before it. IRD has told taxpayers to pay online or early when a due date is a Sunday.</p>
 <ul class="upcoming" id="upcoming"><li>Loading the next due dates…</li></ul>
 <noscript><p>Turn on JavaScript to see the next due dates, or use the tables below.</p></noscript>
+<p><a class="btn" href="sri-lanka-tax-deadlines.ics" download>Add all deadlines to your calendar (.ics)</a></p>
+<p class="meta">Works with Google Calendar, Apple Calendar and Outlook. Each deadline repeats and reminds you 2 days before. Prefer WhatsApp? <a href="https://wa.me/94717071829?text=Please%20remind%20me%20of%20Sri%20Lanka%20tax%20deadlines" target="_blank" rel="noopener">Ask Numera 360 to remind you</a>.</p>
 </div></section>
 <section style="background:#fff;border-top:1px solid var(--line)"><div class="container">
 <h2>Every month</h2>
@@ -160,7 +167,7 @@ body=f'''<section class="page-hero"><div class="container"><h1>Sri Lanka tax cal
 <p><a href="how-to-pay-tax.html" class="btn-send" style="display:inline-block;width:auto">How to pay these taxes</a></p>
 </div></section>
 <section class="cta-band"><div class="container cta-inner"><div><h2>Never miss a filing date</h2><p>Numera 360 prepares and files VAT, SSCL, APIT, EPF and ETF returns on time, every month.</p></div><div class="cta-actions"><a href="contact.html#quote" class="btn">Request a quotation</a></div></div></section>'''
-page('tax-calendar.html','Sri Lanka Tax Calendar 2026/27: APIT, WHT, VAT, SSCL, EPF, ETF Due Dates | Numera 360','Sri Lanka tax due dates: APIT and WHT on the 15th, VAT and SSCL on the 20th, VAT returns, EPF, ETF, income tax instalments, balance tax and returns. With the next deadlines.',body,bcld('Tax calendar','tax-calendar.html'),'<script src="tax-calendar.js" defer></script>')
+page('tax-calendar.html','Sri Lanka Tax Calendar 2026/27 | Numera 360','Sri Lanka tax due dates: APIT and WHT on the 15th, VAT and SSCL on the 20th, EPF, ETF, income tax instalments and returns, with the next deadlines.',body,bcld('Tax calendar','tax-calendar.html'),'<script src="tax-calendar.js" defer></script>')
 
 # ---------------- HOW TO PAY ----------------
 codes=[("VAT","70"),("VAT on financial services","75"),("SSCL","32"),("AIT/WHT on interest","43"),("AIT/WHT on fees and other payments","44"),("APIT","03")]
@@ -196,5 +203,104 @@ body=f'''<section class="page-hero"><div class="container"><h1>How to pay tax in
 {DISC}
 </div></section>
 <section class="cta-band"><div class="container cta-inner"><div><h2>Want us to handle the payments and filings?</h2><p>Numera 360 files and pays VAT, SSCL, APIT and income tax for businesses in Sri Lanka.</p></div><div class="cta-actions"><a href="contact.html#quote" class="btn">Request a quotation</a></div></div></section>'''
-page('how-to-pay-tax.html','How to Pay Tax in Sri Lanka: IRD Tax Type & Period Codes, OTPP, DIN | Numera 360','How to pay IRD taxes in Sri Lanka: online through OTPP or at the bank, with tax type codes for VAT, SSCL, APIT and WHT, period code examples and due date rules.',body,bcld('How to pay tax','how-to-pay-tax.html')+'\n'+faqld)
+page('how-to-pay-tax.html','How to Pay Tax in Sri Lanka (IRD Codes) | Numera 360','How to pay IRD taxes in Sri Lanka online (OTPP) or at the bank, with tax type codes, period codes and the DIN for VAT, SSCL, APIT and WHT.',body,bcld('How to pay tax','how-to-pay-tax.html')+'\n'+faqld+'\n<script type="application/ld+json">'+json.dumps({"@context":"https://schema.org","@type":"HowTo","name":"How to pay IRD taxes in Sri Lanka","step":[{"@type":"HowToStep","name":"Find the codes","text":"Use the payment code helper to get the tax type code, payment period code and payment category S.","url":"https://www.numera360.com/tax-payment-helper.html"},{"@type":"HowToStep","name":"Get a DIN","text":"Generate a Document Identification Number in IRD e-Services or call 011 213 4780 if you pay at a bank."},{"@type":"HowToStep","name":"Pay","text":"Pay online through the Online Tax Payment Platform or at the bank named for your tax, on or before the due date."}]})+'</script>')
 print('built')
+
+
+# ================= PAYMENT HELPER =================
+body=f"""<section class="page-hero"><div class="container"><h1>IRD payment code helper</h1><p>Pick the tax and the month. Get the tax type code, payment period code, due date and the fields to fill on the paying-in slip or in the online payment platform.</p></div></section>
+{bc('Payment code helper','tax-payment-helper.html')}
+<section class="ph"><div class="container ph-grid">
+<form id="ph-form" class="dg-form" onsubmit="return false">
+  <fieldset><legend>What are you paying?</legend>
+    <label for="ph-tax">Tax</label>
+    <select id="ph-tax">
+      <option value="apit">APIT (tax withheld from salaries)</option>
+      <option value="wht-int">AIT/WHT on interest</option>
+      <option value="wht-fee">AIT/WHT on fees and other payments</option>
+      <option value="vat">VAT</option>
+      <option value="vatfs">VAT on financial services</option>
+      <option value="sscl">SSCL</option>
+    </select>
+    <div class="row2"><div><label for="ph-m">Tax period month</label><select id="ph-m"></select></div><div><label for="ph-y">Year</label><select id="ph-y"></select></div></div>
+    <p class="hint">Choose the month the tax relates to. Tax for November is paid in December.</p>
+  </fieldset>
+</form>
+<div id="ph-out" class="ph-out" aria-live="polite"></div>
+</div></section>
+<section style="background:#fff;border-top:1px solid var(--line)"><div class="container narrow">
+<h2>Filling the paying-in slip</h2>
+<ol class="steps-list">
+<li><h3>Get a DIN</h3><p>If you pay at a bank branch, generate a Document Identification Number in IRD e-Services, or call 011 213 4780. Write it in the Payment Voucher Number field on the slip.</p></li>
+<li><h3>Enter the codes above</h3><p>Tax type code, payment period code and payment category S, then your TIN and the amount.</p></li>
+<li><h3>Or pay online</h3><p>In the Online Tax Payment Platform (OTPP), enter your TIN, the taxable period, the tax type and the payment type, then search IRD details. IRD returns the voucher values for you.</p></li>
+</ol>
+<h2>Income tax payments</h2>
+<p>Income tax uses these tax type codes: corporate income tax 02, individual income tax 05, partnership income tax 09. The payment period code depends on the instalment or the final payment, so copy it from the IRD notice. For example, IRD used 25260 for the final payment for the 2025/26 year of assessment.</p>
+{DISC}
+<p class="meta">Codes follow the pattern in IRD notices for 2025 and 2026. IRD can change a code, so check the current IRD notice before you pay.</p>
+</div></section>
+<section class="cta-band"><div class="container cta-inner"><div><h2>Skip the paperwork</h2><p>Numera 360 prepares the filings and payments for VAT, SSCL, APIT and income tax.</p></div><div class="cta-actions"><a href="contact.html#quote" class="btn">Request a quotation</a></div></div></section>"""
+wa=json.dumps({"@context":"https://schema.org","@type":"WebApplication","name":"IRD payment code helper","url":"https://www.numera360.com/tax-payment-helper.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"LKR"},"provider":{"@id":"https://www.numera360.com/#organization"}})
+page('tax-payment-helper.html','IRD Payment Code Helper: Tax Type & Period Codes | Numera 360','Get the Sri Lanka IRD tax type code, payment period code and due date for APIT, WHT, VAT, VAT on financial services and SSCL payments.',body,bcld('Payment code helper','tax-payment-helper.html')+'<script type="application/ld+json">'+wa+'</script>','<script src="payment-helper.js" defer></script>')
+
+# ================= PAYROLL CALCULATORS =================
+body=f"""<section class="page-hero"><div class="container"><h1>Sri Lanka salary, APIT, EPF and gratuity calculators</h1><p>Work out monthly APIT and take-home pay, the employer cost of EPF and ETF, and gratuity.</p></div></section>
+{bc('Salary, APIT, EPF and gratuity','payroll-calculators.html')}
+<section class="ph"><div class="container">
+<div class="tabs" role="tablist"><button role="tab" class="chip on" data-t="pay" aria-selected="true">Salary and APIT</button><button role="tab" class="chip" data-t="grat" aria-selected="false">Gratuity</button></div>
+<div class="ph-grid">
+<form id="pc-form" class="dg-form" onsubmit="return false">
+ <div data-p="pay">
+  <fieldset><legend>Monthly pay</legend>
+    <label for="p-year">Year of assessment</label><select id="p-year"><option value="2026/27">2026/27</option><option value="2025/26">2025/26</option><option value="2024/25">2024/25</option></select>
+    <label for="p-basic">Total monthly earnings (LKR)</label><input id="p-basic" type="number" min="0" step="any" placeholder="e.g. 250000" />
+    <label for="p-other">Other deductions (loans, advances)</label><input id="p-other" type="number" min="0" step="any" value="0" />
+    <p class="hint">Earnings include basic pay, allowances and other taxable pay for the month. This assumes a resident employee and the same pay every month.</p>
+  </fieldset>
+ </div>
+ <div data-p="grat" hidden>
+  <fieldset><legend>Gratuity</legend>
+    <label for="g-type">Pay type</label><select id="g-type"><option value="m">Monthly-rated</option><option value="d">Daily or other rate</option></select>
+    <label for="g-wage" id="g-wl">Last drawn monthly wage (LKR)</label><input id="g-wage" type="number" min="0" step="any" />
+    <label for="g-years">Completed years of service</label><input id="g-years" type="number" min="0" step="1" />
+    <label for="g-emp">Workmen employed in the last 12 months</label><input id="g-emp" type="number" min="0" step="1" value="15" />
+  </fieldset>
+ </div>
+</form>
+<div id="pc-out" class="ph-out" aria-live="polite"></div>
+</div>
+{DISC}
+</div></section>
+<section class="cta-band"><div class="container cta-inner"><div><h2>Need payroll done properly?</h2><p>Numera 360 runs monthly payroll with EPF, ETF and APIT filings.</p></div><div class="cta-actions"><a href="contact.html#quote" class="btn">Request a quotation</a></div></div></section>"""
+wa=json.dumps({"@context":"https://schema.org","@type":"WebApplication","name":"Sri Lanka salary, APIT, EPF and gratuity calculator","url":"https://www.numera360.com/payroll-calculators.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"LKR"},"provider":{"@id":"https://www.numera360.com/#organization"}})
+page('payroll-calculators.html','Sri Lanka APIT, EPF, ETF & Gratuity Calculator | Numera 360','Free Sri Lanka salary calculator: monthly APIT, EPF 8% and 12%, ETF 3%, net pay and gratuity for monthly-rated and daily-rated workers.',body,bcld('Salary, APIT, EPF and gratuity','payroll-calculators.html')+'<script type="application/ld+json">'+wa+'</script>','<script src="payroll-calc.js" defer></script>')
+
+# ================= TAX FAQ =================
+FQ=[
+("What is the VAT rate in Sri Lanka?","The standard VAT rate is 18% (since 1 January 2024). VAT on financial services is 20.5% for periods from 1 July 2026."),
+("When are VAT payments and returns due in Sri Lanka?","For monthly filers, VAT is paid by the 20th of the following month and the return is filed online by the last day of the following month. For example, November VAT is paid by 20 December and the return is filed by 31 December."),
+("When are APIT, AIT and WHT due?","APIT, AIT and WHT withheld in a month are due by the 15th of the following month."),
+("What are the Sri Lanka income tax rates for individuals?","For 2025/26 and 2026/27, the first Rs. 1,800,000 of income a year (Rs. 150,000 a month) is tax-free. Then 6% on the next Rs. 1,000,000, 18% on the next Rs. 500,000, 24% on the next Rs. 500,000, 30% on the next Rs. 500,000, and 36% on the balance. The 2027 Budget proposes changes, but they are not law until Parliament passes them."),
+("When is the income tax return due?","The return for a year of assessment (1 April to 31 March) is due on 30 November after it ends. The return for 2025/26 was due on 30 November 2026. The IRD grace period to 14 December 2026 has ended."),
+("What are the income tax payment dates?","Quarterly instalments are due on 15 August, 15 November, 15 February and 15 May. The balance for the year is due by 30 September after the year of assessment ends."),
+("What are the EPF and ETF rates and due dates?","The employer pays 12% and the employee 8% of total monthly earnings to the EPF, due by the last working day of the following month. The employer pays 3% to the ETF by the last day of the following month, and the employee pays nothing."),
+("What is the minimum wage in Sri Lanka?","From 1 January 2026 the national minimum wage is Rs. 30,000 a month or Rs. 1,200 a day. Some trades have higher Wages Board minimums."),
+("Who gets gratuity and how is it calculated?","Gratuity is payable when the worker has completed 5 years of service and the employer had 15 or more workmen in the previous 12 months. Monthly-rated workers get half a month's last drawn wage for each completed year. Other workers get 14 days' wage for each year. It is payable within 30 days after service ends."),
+("What is the capital gains tax rate?","From 3 June 2026 capital gains tax is 15% for individuals and partnerships, and 30% for trusts, unit trusts, mutual funds and NGOs. Pay and file within 30 days after the end of the month the gain arose."),
+("Who must register for a TIN now?","Gazette Extraordinary No. 2518/27 of 11 December 2026 replaced the rule that every resident aged 18 or over must register, with a list of categories. People who must file an income tax return, and companies, still must register. Check your situation with the IRD or an accountant."),
+("What is the SSCL registration threshold?","From 1 July 2026 the SSCL registration threshold is Rs. 9 million a quarter or Rs. 36 million over four quarters. Register within 15 days. SSCL is paid by the 20th of the following month."),
+("What are Beneficial Ownership (BO) forms?","Companies must disclose beneficial owners who hold 10% or more or have effective control, using forms BO1 to BO7 filed with the Registrar of Companies. The ROC BO submission deadline of 21 October 2026 has passed."),
+("How much does the Registrar of Companies charge for the annual return?","The annual return filing fee is Rs. 7,900 excluding VAT, under the Companies (Fees) Orders gazetted on 6 July 2026."),
+("How do I pay tax to the IRD?","Pay through the Online Tax Payment Platform (OTPP), or at a bank branch with a DIN from IRD e-Services. See the payment code helper for the tax type and payment period codes."),
+]
+fq=''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q,a in FQ)
+fld=json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in FQ]})
+body=f"""<section class="page-hero"><div class="container"><h1>Sri Lanka tax FAQ</h1><p>Short answers on VAT, SSCL, TIN, APIT, income tax, EPF, ETF, gratuity and BO forms. Checked on 22 December 2026.</p></div></section>
+{bc('Sri Lanka tax FAQ','tax-faq.html')}
+<section><div class="container narrow"><div class="faq-list">{fq}</div>
+{DISC}
+<p><a href="tax-updates.html">See the gazettes and notices behind these answers</a>, or use the <a href="tax-calendar.html">tax calendar</a>.</p></div></section>
+<section class="cta-band"><div class="container cta-inner"><div><h2>Have a question that is not here?</h2><p>Ask Numera 360. We answer tax, VAT, payroll and registration questions for Sri Lankan businesses.</p></div><div class="cta-actions"><a href="contact.html#quote" class="btn">Ask Numera 360</a></div></div></section>"""
+page('tax-faq.html','Sri Lanka Tax FAQ: VAT, APIT, EPF, ETF, TIN | Numera 360','Answers on Sri Lanka VAT, APIT, income tax rates, return and payment deadlines, EPF, ETF, gratuity, capital gains tax, TIN and BO forms.',body,bcld('Sri Lanka tax FAQ','tax-faq.html')+'<script type="application/ld+json">'+fld+'</script>')
+print('more built')

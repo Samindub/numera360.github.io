@@ -14,12 +14,17 @@
 ## Sri Lanka tax resources
 - [Tax hub](https://www.numera360.com/tax-hub.html): index of free tools and updates.
 - [Tax calendar](https://www.numera360.com/tax-calendar.html): due dates for APIT, WHT, VAT, SSCL, EPF, ETF and income tax.
+- [Sri Lanka tax FAQ](https://www.numera360.com/tax-faq.html): answers on VAT 18%, SSCL, TIN, APIT, income tax rates and deadlines, EPF 8% and 12%, ETF 3%, gratuity, capital gains tax, BO forms.
+- [Payment code helper](https://www.numera360.com/tax-payment-helper.html): tax type code, payment period code and due date for APIT, WHT, VAT, VAT on financial services and SSCL paying-in slips.
+- [Deadline reminders](https://www.numera360.com/sri-lanka-tax-deadlines.ics): calendar file with every recurring Sri Lanka tax deadline.
 - [How to pay tax](https://www.numera360.com/how-to-pay-tax.html): paying IRD taxes online or at a bank, tax type codes and period code examples.
 - [Gazettes and notices](https://www.numera360.com/tax-updates.html): Acts, gazettes and notices from IRD, ROC and the Labour Department, with sources.
 
 ## Free tools
 - [Tax Calculator](https://www.numera360.com/tax-calculator.html): Sri Lanka income tax for 2024/25 to 2026/27 and VAT, plus 15 other countries.
 - [Invoice and Quotation Generator](https://www.numera360.com/invoice-generator.html): Sri Lanka VAT tax invoice, invoice and quotation. Print or save as PDF. No signup.
+
+- [Salary, APIT, EPF and gratuity calculator](https://www.numera360.com/payroll-calculators.html): monthly APIT, net pay, employer EPF 12% and ETF 3% cost, gratuity.
 
 ## Company
 - [About Numera 360](https://www.numera360.com/about.html): ACCA, CA and CIMA qualified accountants.

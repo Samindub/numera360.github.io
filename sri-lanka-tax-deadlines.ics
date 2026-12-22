@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Numera 360//Sri Lanka tax deadlines//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Sri Lanka tax deadlines (Numera 360)
+BEGIN:VEVENT
+UID:sl-tax-0@numera360.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+RRULE:FREQ=MONTHLY;BYMONTHDAY=15
+SUMMARY:APIT, AIT and WHT due
+DESCRIPTION:Pay APIT, AIT and WHT withheld last month to the IRD. Check dates at numera360.com/tax-calendar.html. A due date on a weekend or holiday means pay earlier.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:APIT, AIT and WHT due
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-tax-1@numera360.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+RRULE:FREQ=MONTHLY;BYMONTHDAY=20
+SUMMARY:VAT, VAT on financial services and SSCL payment due
+DESCRIPTION:Pay last month VAT, VAT on financial services and SSCL. Check dates at numera360.com/tax-calendar.html. A due date on a weekend or holiday means pay earlier.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VAT, VAT on financial services and SSCL payment due
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-tax-2@numera360.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270131
+RRULE:FREQ=MONTHLY;BYMONTHDAY=-1
+SUMMARY:VAT return and ETF due
+DESCRIPTION:File the VAT return and pay ETF (3% employer) for last month. Check dates at numera360.com/tax-calendar.html. A due date on a weekend or holiday means pay earlier.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VAT return and ETF due
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-tax-3@numera360.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+RRULE:FREQ=MONTHLY;BYDAY=MO,TU,WE,TH,FR;BYSETPOS=-1
+SUMMARY:EPF due
+DESCRIPTION:Pay EPF (8% employee and 12% employer) for last month by the last working day. Check dates at numera360.com/tax-calendar.html. A due date on a weekend or holiday means pay earlier.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EPF due
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-tax-4@numera360.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270815
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=15
+SUMMARY:Income tax instalment due (Aug)
+DESCRIPTION:Quarterly income tax instalment. Check dates at numera360.com/tax-calendar.html. A due date on a weekend or holiday means pay earlier.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Income tax instalment due (Aug)
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-tax-5@numera360.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271115
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=15
+SUMMARY:Income tax instalment due (Nov)
+DESCRIPTION:Quarterly income tax instalment. Check dates at numera360.com/tax-calendar.html. A due date on a weekend or holiday means pay earlier.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Income tax instalment due (Nov)
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-tax-6@numera360.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270215
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=15
+SUMMARY:Income tax instalment due (Feb)
+DESCRIPTION:Quarterly income tax instalment. Check dates at numera360.com/tax-calendar.html. A due date on a weekend or holiday means pay earlier.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Income tax instalment due (Feb)
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-tax-7@numera360.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270515
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=15
+SUMMARY:Income tax instalment due (May)
+DESCRIPTION:Quarterly income tax instalment. Check dates at numera360.com/tax-calendar.html. A due date on a weekend or holiday means pay earlier.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Income tax instalment due (May)
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-tax-8@numera360.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270930
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=30
+SUMMARY:Balance income tax due
+DESCRIPTION:Final income tax payment for the year of assessment ended 31 March. Check dates at numera360.com/tax-calendar.html. A due date on a weekend or holiday means pay earlier.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Balance income tax due
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-tax-9@numera360.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271130
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=30
+SUMMARY:Income tax return due
+DESCRIPTION:File the income tax return for the year of assessment ended 31 March. Check dates at numera360.com/tax-calendar.html. A due date on a weekend or holiday means pay earlier.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Income tax return due
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

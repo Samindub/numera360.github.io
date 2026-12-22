@@ -21,3 +21,16 @@ body.inner .contact-form .chk input{width:auto}
 body.inner .btn-send.btn-wa{background:#128c4a;color:#fff}body.inner .btn-send.btn-wa:hover{background:#0f7a40}
 body.inner .btn-send.btn-mail{background:#fff;color:#0a2540;border:1.5px solid #0a2540}body.inner .btn-send.btn-mail:hover{background:#eef2f7}
 body.inner .send-row .btn-send{width:100%;margin:0}
+/* Tax hub dropdown */
+.nav-dd{position:relative;display:flex;align-items:center}
+.dd-btn{background:none;border:0;color:var(--navy);cursor:pointer;padding:10px 8px 10px 0;margin-left:-8px;display:flex;align-items:center}
+.dd-menu{display:none;position:absolute;top:100%;left:0;min-width:270px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 40px rgba(10,37,64,.14);border-radius:6px;padding:8px;z-index:70}
+.dd-menu a{display:block;padding:10px 12px!important;border-radius:4px;white-space:nowrap}
+.nav-dd:hover .dd-menu,.nav-dd:focus-within .dd-menu,.nav-dd.open .dd-menu{display:block}
+@media(max-width:900px){
+  .nav-dd{display:block}.dd-btn{display:none}
+  .dd-menu{display:block;position:static;border:0;box-shadow:none;padding:0 0 0 14px;min-width:0}
+  .dd-menu a{font-size:14px!important;font-weight:400!important}
+}
+.skip{position:absolute;left:-999px;top:8px;background:#0a2540;color:#fff;padding:10px 14px;z-index:100;border-radius:4px}
+.skip:focus{left:8px;color:#fff}

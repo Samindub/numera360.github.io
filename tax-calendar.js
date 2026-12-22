@@ -26,7 +26,7 @@
   });
   // month index fix: 7=Aug,10=Nov,1=Feb,4=May,8=Sep,10=Nov (Nov return)
   list=list.filter(function(x){return x.d>=today}).sort(function(a,b){return a.d-b.d||a.n.localeCompare(b.n)});
-  var seen={};list=list.filter(function(x){var key=x.d.getTime()+x.n;if(seen[key])return false;seen[key]=1;return true}).slice(0,10);
+  var seen={};list=list.filter(function(x){var key=x.d.getTime()+x.n;if(seen[key])return false;seen[key]=1;return true}).slice(0,+(out.getAttribute('data-limit')||10));
   out.innerHTML=list.map(function(x){
     var diff=Math.round((x.d-today)/864e5),w=diff===0?'Today':diff===1?'Tomorrow':'In '+diff+' days';
     var wk=(x.d.getDay()===0||x.d.getDay()===6)?'<div class="wk">Falls on a '+DAY[x.d.getDay()]+', so pay before this date</div>':'';
