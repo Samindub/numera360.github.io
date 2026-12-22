@@ -20,7 +20,11 @@
 <meta name="twitter:image" content="https://www.numera360.com/images/og-image.png" />
 <link rel="icon" type="image/png" href="images/logo.png" />
 <link rel="apple-touch-icon" href="images/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap" />
 <link rel="stylesheet" href="styles/style.css" />
+<link rel="stylesheet" href="styles/home.css" />
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "AccountingService", "@id": "https://www.numera360.com/#organization", "name": "Numera 360 Private Limited", "alternateName": "Numera 360", "url": "https://www.numera360.com/", "logo": "https://www.numera360.com/images/logo.png", "image": "https://www.numera360.com/images/og-image.png", "description": "Sri Lanka-based finance services firm providing cloud bookkeeping, financial reporting, virtual CFO support, tax and VAT/GST, payroll and HR, and ERP advisory to businesses in Sri Lanka, the GCC, the UK, the US and beyond.", "email": "hello@numera360.com", "telephone": ["+94717071829", "+94717748364"], "address": {"@type": "PostalAddress", "streetAddress": "502/09, Co-operative Road, Panagoda", "addressLocality": "Homagama", "addressCountry": "LK"}, "areaServed": ["Sri Lanka", "Gulf Cooperation Council (GCC)", "United Kingdom", "United States", "Australia"], "knowsAbout": ["Bookkeeping", "Financial reporting", "Virtual CFO services", "Tax and VAT/GST compliance", "Payroll", "ERP implementation"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Finance services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Bookkeeping", "url": "https://www.numera360.com/services.html#bookkeeping"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Financial Reporting", "url": "https://www.numera360.com/services.html#reporting"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Virtual CFO", "url": "https://www.numera360.com/services.html#vcfo"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tax & VAT", "url": "https://www.numera360.com/services.html#tax"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Payroll & HR", "url": "https://www.numera360.com/services.html#payroll"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "ERP & Advisory", "url": "https://www.numera360.com/services.html#erp"}}]}, "contactPoint": [{"@type": "ContactPoint", "contactType": "customer service", "telephone": "+94717071829", "email": "hello@numera360.com", "availableLanguage": "English"}], "sameAs": ["https://www.facebook.com/Numera360/", "https://www.instagram.com/numera_360/"]}
 </script>
@@ -31,9 +35,7 @@
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does Numera 360 do?", "acceptedAnswer": {"@type": "Answer", "text": "Numera 360 Private Limited is a finance services firm based in Homagama, Sri Lanka. It provides cloud bookkeeping, financial reporting, virtual CFO support, tax and VAT/GST compliance, payroll and HR support, and ERP advisory for startups, SMEs and growing enterprises in Sri Lanka, the GCC, the UK, the US and beyond."}}, {"@type": "Question", "name": "What is a virtual CFO?", "acceptedAnswer": {"@type": "Answer", "text": "A virtual (fractional) CFO provides senior finance leadership such as budgeting, forecasting, cash-flow management and strategy on an outsourced basis, so a business gets CFO-level guidance without hiring a full-time CFO."}}, {"@type": "Question", "name": "Which accounting software does Numera 360 work with?", "acceptedAnswer": {"@type": "Answer", "text": "Numera 360 works with cloud accounting and ERP platforms including Xero, QuickBooks, Zoho, SAP and Odoo."}}, {"@type": "Question", "name": "Which countries does Numera 360 serve?", "acceptedAnswer": {"@type": "Answer", "text": "Numera 360 supports businesses in Sri Lanka, the GCC, the UK, the US and Australia, with multi-country tax, VAT/GST and payroll compliance support."}}, {"@type": "Question", "name": "Does Numera 360 offer fixed-fee packages?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Numera 360 offers transparent fixed-fee packages so there are no surprise bills. Contact the team for a quote based on your business."}}, {"@type": "Question", "name": "Are the tax calculator and invoice generator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Global Tax Calculator and the Invoice Generator are free to use and need no signup. The tax calculator gives estimates only and is not a substitute for professional tax advice."}}, {"@type": "Question", "name": "How do I get started?", "acceptedAnswer": {"@type": "Answer", "text": "Book a free 30-minute discovery call through the contact page. The team reviews your current setup and explains where Numera 360 can help."}}]}
 </script>
 </head>
-<body>
-<div class="brand-bar" aria-hidden="true"></div>
-
+<body class="home">
 <header class="site-header">
   <div class="container header-inner">
     <a class="logo" href="index.html" aria-label="Numera 360 home">
@@ -55,116 +57,150 @@
   </div>
 </header>
 
+<main id="top">
 <!-- HERO -->
-<section class="hero">
-  <div class="container">
-    <div class="hero-grid">
-      <div>
-        <span class="eyebrow">Global Finance Partner</span>
-        <h1>Numbers that <em>tell your story</em> — clearly, accurately, globally.</h1>
-        <p class="lead">From day-to-day bookkeeping to board-ready financial reporting and virtual CFO support, Numera 360 helps businesses across Sri Lanka, the GCC, UK, US and beyond stay compliant, confident and growth-ready.</p>
-        <div class="hero-actions">
-          <a href="services.html" class="btn btn-gold">Explore Services</a>
-          <a href="contact.html" class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.4)">Talk to an Expert</a>
-        </div>
+<section class="hero-home">
+  <div class="container wrap">
+    <div class="hero-copy">
+      <h1>See your business in 360°.</h1>
+      <p class="lead">From day-to-day bookkeeping to board-ready reporting and virtual CFO support, Numera 360 keeps your numbers accurate, compliant and ready for decisions. We work with businesses in Sri Lanka, the GCC, the UK, the US and Australia.</p>
+      <div class="actions">
+        <a href="contact.html" class="btn-solid">Book a free 30-minute call</a>
+        <a href="tax-calculator.html" class="btn-text">Try the tax calculator</a>
       </div>
-      <aside class="hero-card" aria-label="What we deliver">
-        <h3>What we deliver</h3>
-        <ul>
-          <li>Cloud bookkeeping (Xero, QuickBooks, Zoho, SAP)</li>
-          <li>Monthly management & investor reporting</li>
-          <li>Virtual CFO & finance leadership on-demand</li>
-          <li>Multi-country tax, VAT/GST & payroll compliance</li>
-          <li>ERP setup, audit support and process design</li>
-        </ul>
-      </aside>
+    </div>
+    <div class="dial" id="dial">
+      <svg viewBox="-40 0 720 640" role="tablist" aria-label="Numera 360 services" focusable="false">
+  <defs>
+    <linearGradient id="goldRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1d896"/><stop offset=".5" stop-color="#b8902f"/><stop offset="1" stop-color="#7a4d2e"/>
+    </linearGradient>
+  </defs>
+  <circle cx="320" cy="320" r="213.0" fill="none" stroke="#d9e1ea" stroke-width="1"/>
+  <circle cx="320" cy="320" r="157.0" fill="none" stroke="#d9e1ea" stroke-width="1"/>
+    <g class="seg" role="tab" tabindex="0" aria-selected="true" data-name="Bookkeeping" data-desc="Accurate, cloud-based bookkeeping with real-time dashboards and reconciliation." data-href="services.html#bookkeeping">
+      <path d="M326.5 135.1A185 185 0 0 1 476.9 222.0" fill="none" stroke-width="50"/>
+      <text x="433.0" y="124.3" dy="0.35em" text-anchor="start">Bookkeeping</text>
+    </g>
+    <g class="seg" role="tab" tabindex="-1" aria-selected="false" data-name="Financial reporting" data-desc="Monthly management accounts, IFRS-compliant statements and investor packs." data-href="services.html#reporting">
+      <path d="M483.3 233.1A185 185 0 0 1 483.3 406.9" fill="none" stroke-width="50"/>
+      <text x="546.0" y="320.0" dy="0.35em" text-anchor="start">Financial reporting</text>
+    </g>
+    <g class="seg" role="tab" tabindex="-1" aria-selected="false" data-name="Virtual CFO" data-desc="Fractional finance leadership: budgeting, forecasting, cash flow and strategy." data-href="services.html#vcfo">
+      <path d="M476.9 418.0A185 185 0 0 1 326.5 504.9" fill="none" stroke-width="50"/>
+      <text x="433.0" y="515.7" dy="0.35em" text-anchor="start">Virtual CFO</text>
+    </g>
+    <g class="seg" role="tab" tabindex="-1" aria-selected="false" data-name="Tax &amp; VAT" data-desc="Direct and indirect tax planning, filings and global compliance support." data-href="services.html#tax">
+      <path d="M313.5 504.9A185 185 0 0 1 163.1 418.0" fill="none" stroke-width="50"/>
+      <text x="207.0" y="515.7" dy="0.35em" text-anchor="end">Tax &amp; VAT</text>
+    </g>
+    <g class="seg" role="tab" tabindex="-1" aria-selected="false" data-name="Payroll &amp; HR" data-desc="End-to-end payroll, EPF/ETF/PAYE, statutory filings and HR support." data-href="services.html#payroll">
+      <path d="M156.7 406.9A185 185 0 0 1 156.7 233.1" fill="none" stroke-width="50"/>
+      <text x="94.0" y="320.0" dy="0.35em" text-anchor="end">Payroll &amp; HR</text>
+    </g>
+    <g class="seg" role="tab" tabindex="-1" aria-selected="false" data-name="ERP &amp; advisory" data-desc="ERP selection, implementation, process design and audit readiness." data-href="services.html#erp">
+      <path d="M163.1 222.0A185 185 0 0 1 313.5 135.1" fill="none" stroke-width="50"/>
+      <text x="207.0" y="124.3" dy="0.35em" text-anchor="end">ERP &amp; advisory</text>
+    </g>
+</svg>
+      <div class="dial-core" aria-hidden="true"><img src="images/logo.png" alt="" width="96" height="98" /></div>
+      <div class="dial-caption" aria-live="polite">
+        <strong id="dial-name">Bookkeeping</strong>
+        <p id="dial-desc">Accurate, cloud-based bookkeeping with real-time dashboards and reconciliation.</p>
+        <a id="dial-link" href="services.html#bookkeeping">See what is included</a>
+      </div>
     </div>
   </div>
 </section>
 
-
-<!-- AT A GLANCE (plain-language summary for search and AI answers) -->
-<section class="glance">
+<!-- PROOF -->
+<section class="proof" aria-label="Numera 360 in numbers">
   <div class="container">
+    <dl class="proof-grid">
+      <div><dt>Projects delivered</dt><dd>1,000+</dd></div>
+      <div><dt>Clients worldwide</dt><dd>750+</dd></div>
+      <div><dt>Countries served</dt><dd>25+</dd></div>
+      <div><dt>Client satisfaction</dt><dd>100%</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- AT A GLANCE -->
+<section class="glance-home">
+  <div class="container split">
     <h2>Numera 360 at a glance</h2>
     <p><strong>Numera 360 Private Limited</strong> is a bookkeeping, financial reporting and virtual CFO firm based in Homagama, Sri Lanka. It serves startups, SMEs and growing enterprises in Sri Lanka, the GCC, the UK, the US and Australia. Services include cloud bookkeeping (Xero, QuickBooks, Zoho, SAP, Odoo), monthly management reporting, virtual CFO support, tax, VAT/GST and payroll compliance, and ERP advisory, delivered by qualified accountants (ACCA, CA, CIMA) on transparent fixed-fee packages.</p>
   </div>
 </section>
 
-<!-- STATS -->
-<section class="stats">
-  <div class="container stats-grid">
-    <div class="stat"><div class="stat-number" data-target="1000">1,000</div><div class="stat-label">+ Projects Delivered</div></div>
-    <div class="stat"><div class="stat-number" data-target="750">750</div><div class="stat-label">+ Clients Worldwide</div></div>
-    <div class="stat"><div class="stat-number" data-target="25">25</div><div class="stat-label">+ Countries Served</div></div>
-    <div class="stat"><div class="stat-number" data-target="100">100</div><div class="stat-label">% Satisfaction</div></div>
-  </div>
-</section>
-
-<!-- SERVICES OVERVIEW -->
-<section>
+<!-- SERVICES -->
+<section class="services-home" id="services">
   <div class="container">
-    <header class="section-head">
-      <span class="eyebrow">Our Services</span>
-      <h2>Finance, compliance & advisory under one roof</h2>
-      <p>Premium services tailored to startups, SMEs and growing enterprises — delivered by qualified accountants and finance professionals.</p>
-    </header>
-    <div class="svc-grid">
-      <article class="svc-card"><div class="svc-icon">📒</div><h3>Bookkeeping</h3><p>Accurate, cloud-based bookkeeping with real-time dashboards and reconciliation.</p><a href="services.html#bookkeeping" class="more">Learn more</a></article>
-      <article class="svc-card"><div class="svc-icon">📊</div><h3>Financial Reporting</h3><p>Monthly management accounts, IFRS-compliant statements and investor packs.</p><a href="services.html#reporting" class="more">Learn more</a></article>
-      <article class="svc-card"><div class="svc-icon">💼</div><h3>Virtual CFO</h3><p>Fractional finance leadership — budgeting, forecasting, cash flow and strategy.</p><a href="services.html#vcfo" class="more">Learn more</a></article>
-      <article class="svc-card"><div class="svc-icon">🧾</div><h3>Tax & VAT</h3><p>Direct & indirect tax planning, filings and global compliance support.</p><a href="services.html#tax" class="more">Learn more</a></article>
-      <article class="svc-card"><div class="svc-icon">👥</div><h3>Payroll & HR</h3><p>End-to-end payroll, EPF/ETF/PAYE, statutory filings and HR support.</p><a href="services.html#payroll" class="more">Learn more</a></article>
-      <article class="svc-card"><div class="svc-icon">⚙️</div><h3>ERP & Advisory</h3><p>ERP selection, implementation, process design and audit readiness.</p><a href="services.html#erp" class="more">Learn more</a></article>
-    </div>
+    <h2>Finance, compliance and advisory under one roof</h2>
+    <ul class="svc-list">
+      <li class="svc-row"><h3><a href="services.html#bookkeeping">Bookkeeping</a></h3><p>Accurate, cloud-based bookkeeping with real-time dashboards and reconciliation.</p><span class="svc-go" aria-hidden="true">Details</span></li>
+      <li class="svc-row"><h3><a href="services.html#reporting">Financial reporting</a></h3><p>Monthly management accounts, IFRS-compliant statements and investor packs.</p><span class="svc-go" aria-hidden="true">Details</span></li>
+      <li class="svc-row"><h3><a href="services.html#vcfo">Virtual CFO</a></h3><p>Fractional finance leadership: budgeting, forecasting, cash flow and strategy.</p><span class="svc-go" aria-hidden="true">Details</span></li>
+      <li class="svc-row"><h3><a href="services.html#tax">Tax &amp; VAT</a></h3><p>Direct and indirect tax planning, filings and global compliance support.</p><span class="svc-go" aria-hidden="true">Details</span></li>
+      <li class="svc-row"><h3><a href="services.html#payroll">Payroll &amp; HR</a></h3><p>End-to-end payroll, EPF/ETF/PAYE, statutory filings and HR support.</p><span class="svc-go" aria-hidden="true">Details</span></li>
+      <li class="svc-row"><h3><a href="services.html#erp">ERP &amp; advisory</a></h3><p>ERP selection, implementation, process design and audit readiness.</p><span class="svc-go" aria-hidden="true">Details</span></li>
+      <li class="svc-row"><h3><a href="contact.html">Registrations</a></h3><p>Business and company registration, TIN and VAT registration, and logo and trademark registration.</p><span class="svc-go" aria-hidden="true">Details</span></li>
+    </ul>
   </div>
 </section>
 
-<!-- FEATURE: Why us -->
-<section class="feature">
-  <div class="container feature-grid">
-    <div class="feature-art">
-      <div class="badge">N360</div>
-      <div class="floating float-1"><span class="dot"></span> Cash-flow forecast ready</div>
-      <div class="floating float-2"><span class="dot"></span> Compliance: on track</div>
-    </div>
-    <div>
-      <span class="eyebrow">Why Numera 360</span>
-      <h2>Premium finance expertise without the in-house overhead.</h2>
-      <p>You get a dedicated finance team — bookkeepers, accountants, tax specialists, and a virtual CFO — coordinated for your business, at a fraction of the cost of building it in-house.</p>
-      <ul class="bullets">
-        <li>Qualified accountants (ACCA, CA, CIMA) with multi-industry experience</li>
-        <li>Transparent fixed-fee packages — no surprise bills</li>
-        <li>Cloud-first toolset: Xero, QuickBooks, Zoho, SAP, Odoo</li>
-        <li>Multi-country compliance — Sri Lanka, GCC, UK, US, AU & more</li>
-      </ul>
-      <a href="about.html" class="btn">More about us</a>
-    </div>
-  </div>
-</section>
-
-<!-- TOOLS BAND -->
-<section style="background:#fff">
+<!-- HOW IT WORKS -->
+<section class="steps-home">
   <div class="container">
-    <header class="section-head">
-      <span class="eyebrow">Free Tools</span>
-      <h2>Built for finance teams — free to use</h2>
-      <p>Practical, no-signup tools to estimate your taxes and create professional invoices in seconds.</p>
-    </header>
-    <div class="svc-grid" style="grid-template-columns:repeat(2,1fr)">
-      <article class="svc-card"><div class="svc-icon">🌍</div><h3>Global Tax Calculator</h3><p>VAT/GST, sales tax and progressive income tax across 16+ countries with up-to-date 2025/26 rates and reliefs.</p><a href="tax-calculator.html" class="more">Open calculator</a></article>
-      <article class="svc-card"><div class="svc-icon">🧾</div><h3>Invoice Generator</h3><p>Build branded invoices with 4 premium templates (Modern, Classic, Minimal, Branded). Print or save as PDF instantly.</p><a href="invoice-generator.html" class="more">Create invoice</a></article>
+    <h2>How we start</h2>
+    <ol class="steps">
+      <li><h3>Talk</h3><p>Book a free 30-minute discovery call. We review your current setup and show you where Numera 360 can add value.</p></li>
+      <li><h3>Agree</h3><p>You get a clear fixed-fee package, so there are no surprise bills.</p></li>
+      <li><h3>Hand over</h3><p>Bookkeepers, accountants, tax specialists and a virtual CFO work as one team on your numbers.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section class="assure">
+  <div class="container">
+    <h2>Premium finance expertise without the in-house overhead.</h2>
+    <p class="assure-lead">You get a dedicated finance team coordinated for your business, at a fraction of the cost of building it in-house.</p>
+    <dl class="assure-grid">
+      <div><dt>Qualified accountants</dt><dd>ACCA<br/>CA<br/>CIMA</dd></div>
+      <div><dt>Software we work in</dt><dd>Xero<br/>QuickBooks<br/>Zoho<br/>SAP<br/>Odoo</dd></div>
+      <div><dt>Where we support you</dt><dd>Sri Lanka<br/>GCC<br/>UK<br/>US<br/>Australia</dd></div>
+    </dl>
+    <a href="about.html" class="btn-solid btn-light">About Numera 360</a>
+  </div>
+</section>
+
+<!-- FREE TOOLS -->
+<section class="tools-home">
+  <div class="container">
+    <h2>Free tools for finance teams</h2>
+    <p class="tools-lead">No signup. Open them and use them.</p>
+    <div class="tools-grid">
+      <a class="tool" href="tax-calculator.html">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="14" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="34" cy="34" r="6" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M38 10L10 38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>Global tax calculator</h3>
+        <p>VAT/GST, sales tax and income tax estimates for 16+ countries, using 2025/26 rates and reliefs.</p>
+        <span class="tool-go">Open the calculator</span>
+      </a>
+      <a class="tool" href="invoice-generator.html">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 6v8h8M18 24h14M18 31h14M18 38h8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>Invoice generator</h3>
+        <p>Build branded invoices from four templates (Modern, Classic, Minimal, Branded). Print them or save as PDF.</p>
+        <span class="tool-go">Create an invoice</span>
+      </a>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section class="faq-section">
+<section class="faq-home">
   <div class="container">
-    <header class="section-head">
-      <span class="eyebrow">FAQ</span>
-      <h2>Frequently asked questions</h2>
-    </header>
+    <h2>Frequently asked questions</h2>
     <div class="faq-list">
       <details><summary>What does Numera 360 do?</summary><p>Numera 360 Private Limited is a finance services firm based in Homagama, Sri Lanka. It provides cloud bookkeeping, financial reporting, virtual CFO support, tax and VAT/GST compliance, payroll and HR support, and ERP advisory for startups, SMEs and growing enterprises in Sri Lanka, the GCC, the UK, the US and beyond.</p></details>
       <details><summary>What is a virtual CFO?</summary><p>A virtual (fractional) CFO provides senior finance leadership such as budgeting, forecasting, cash-flow management and strategy on an outsourced basis, so a business gets CFO-level guidance without hiring a full-time CFO.</p></details>
@@ -178,18 +214,17 @@
 </section>
 
 <!-- CTA -->
-<section class="cta-band">
-  <div class="container cta-inner">
-    <div>
-      <h2>Ready to upgrade your finance function?</h2>
-      <p>Book a free 30-minute discovery call. We'll review your current setup and show you exactly where Numera 360 can add value.</p>
-    </div>
-    <div class="cta-actions">
-      <a href="contact.html" class="btn btn-gold">Book Discovery Call</a>
-      <a href="services.html" class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.4)">Browse Services</a>
+<section class="cta-home">
+  <div class="container">
+    <h2>Ready to upgrade your finance function?</h2>
+    <p>Book a free 30-minute discovery call. We will review your current setup and show you where Numera 360 can add value.</p>
+    <div class="actions">
+      <a href="contact.html" class="btn-solid">Book a discovery call</a>
+      <a href="tel:+94717071829" class="btn-text">Or call 071 707 1829</a>
     </div>
   </div>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer class="site-footer">
@@ -225,6 +260,7 @@
       <h4>Get in touch</h4>
       <p>📞 <a href="tel:+94717071829">+94 71 707 1829</a></p>
       <p>📞 <a href="tel:+94717748364">+94 71 774 8364</a></p>
+      <p>☎ <a href="tel:+94112751144">011 275 1144</a></p>
       <p>✉ <a href="mailto:hello@numera360.com">hello@numera360.com</a></p>
       <p>📍 502/09, Co-operative Road,<br/>Panagoda, Homagama, Sri Lanka</p>
     </div>
@@ -232,5 +268,6 @@
   <div class="copyright"><div class="container">© <span id="year"></span> Numera 360 Private Limited. All rights reserved.</div></div>
 </footer>
 <script src="script.js"></script>
+<script src="home.js"></script>
 </body>
 </html>
