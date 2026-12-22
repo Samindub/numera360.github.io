@@ -19,6 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap" />
 <link rel="stylesheet" href="styles/style.css" />
+<link rel="stylesheet" href="styles/connect.css" />
 <link rel="stylesheet" href="styles/inner.css" />
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ContactPage","name":"Contact Numera 360","url":"https://www.numera360.com/contact.html"}
@@ -37,7 +38,7 @@
       <a href="tax-calculator.html">Tax Calculator</a>
       <a href="invoice-generator.html">Invoice</a>
       <a href="contact.html" class="active">Contact</a>
-      <a href="contact.html" class="nav-cta">Get a Quote</a>
+      <a href="contact.html#quote" class="nav-cta">Get a quote</a>
     </nav>
   </div>
 </header>
@@ -45,7 +46,7 @@
 <section class="page-hero">
   <div class="container">
     <h1>Let's talk numbers.</h1>
-    <p>Send us a message or book a free 30-minute discovery call — we typically reply within one business day.</p>
+    <p>Request a quotation, message us on WhatsApp, or book a free 30-minute call. We reply within one working day.</p>
   </div>
 </section>
 
@@ -55,41 +56,54 @@
   <div class="container contact-grid">
     <div class="contact-info">
       <div class="info-card"><div><strong>Visit us</strong><span>502/09, Co-operative Road, Panagoda, Homagama, Sri Lanka</span></div></div>
-      <div class="info-card"><div><strong>Call</strong><a href="tel:+94717071829">+94 71 707 1829</a><br/><a href="tel:+94717748364">+94 71 774 8364</a></div></div>
+      <div class="info-card"><div><strong>Call</strong><a href="tel:+94717071829">+94 71 707 1829</a><br/><a href="tel:+94717748364">+94 71 774 8364</a><br/><a href="tel:+94112751144">011 275 1144</a></div></div>
+      <div class="info-card"><div><strong>WhatsApp</strong><a href="https://wa.me/94717071829" target="_blank" rel="noopener">071 707 1829</a></div></div>
+      <div class="info-card"><div><strong>Follow us</strong><a href="https://www.facebook.com/Numera360/" target="_blank" rel="noopener">Facebook</a> &nbsp; <a href="https://www.instagram.com/numera_360/" target="_blank" rel="noopener">Instagram</a></div></div>
       <div class="info-card"><div><strong>Email</strong><a href="mailto:hello@numera360.com">hello@numera360.com</a></div></div>
       <div class="info-card"><div><strong>Hours</strong><span>Monday to Friday, 9:00 AM to 6:00 PM (GMT+5:30)</span></div></div>
       <div class="map-embed">
         <iframe title="Numera 360 office location" src="https://www.google.com/maps?q=Numera+360+Private+Limited&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
-    <form class="contact-form" action="mailto:hello@numera360.com" method="post" enctype="text/plain">
-      <h2 style="font-size:24px;margin-bottom:6px">Send a message</h2>
-      <p style="color:var(--muted);margin-bottom:24px;font-size:14.5px">Tell us a bit about your business — we'll come back with next steps.</p>
-      <div class="row2" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
-        <div><label for="cf-name">Name</label><input id="cf-name" name="name" required /></div>
-        <div><label for="cf-email">Email</label><input id="cf-email" type="email" name="email" required /></div>
+    <form class="contact-form" id="quote" novalidate>
+      <h2>Request a quotation</h2>
+      <p class="form-note">Tell us what you need. Send it on WhatsApp for the fastest reply, or by email.</p>
+      <div class="row2">
+        <div><label for="q-name">Name</label><input id="q-name" name="name" autocomplete="name" required /></div>
+        <div><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" placeholder="07X XXX XXXX" /></div>
       </div>
-      <label for="cf-company">Company</label><input id="cf-company" name="company" />
-      <label for="cf-service">Service of interest</label>
-      <select id="cf-service" name="service">
-        <option>Bookkeeping</option><option>Financial Reporting</option><option>Virtual CFO</option>
-        <option>Tax & VAT</option><option>Payroll & HR</option><option>ERP & Advisory</option><option>Other</option>
-      </select>
-      <label for="cf-message">Message</label><textarea id="cf-message" name="message" required></textarea>
-      <button type="submit" class="btn-send" style="width:100%;justify-content:center">Send message</button>
+      <div class="row2">
+        <div><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email" /></div>
+        <div><label for="q-company">Company</label><input id="q-company" name="company" autocomplete="organization" /></div>
+      </div>
+      <fieldset class="svc-pick"><legend>Services you need</legend><label class="chk"><input type="checkbox" name="service" value="Bookkeeping" /> Bookkeeping</label><label class="chk"><input type="checkbox" name="service" value="Financial reporting" /> Financial reporting</label><label class="chk"><input type="checkbox" name="service" value="Virtual CFO" /> Virtual CFO</label><label class="chk"><input type="checkbox" name="service" value="Tax &amp; VAT" /> Tax &amp; VAT</label><label class="chk"><input type="checkbox" name="service" value="Payroll &amp; HR" /> Payroll &amp; HR</label><label class="chk"><input type="checkbox" name="service" value="ERP &amp; advisory" /> ERP &amp; advisory</label><label class="chk"><input type="checkbox" name="service" value="Company / business registration" /> Company / business registration</label><label class="chk"><input type="checkbox" name="service" value="Trademark registration" /> Trademark registration</label><label class="chk"><input type="checkbox" name="service" value="Other" /> Other</label></fieldset>
+      <label for="q-message">Details</label>
+      <textarea id="q-message" name="message" placeholder="Business type, number of employees, what you need help with"></textarea>
+      <p class="form-error" id="q-error" role="alert" hidden></p>
+      <div class="send-row">
+        <button type="button" class="btn-send btn-wa" data-send="whatsapp">Send on WhatsApp</button>
+        <button type="button" class="btn-send btn-mail" data-send="email">Send by email</button>
+      </div>
     </form>
   </div>
 </section>
 
 <footer class="site-footer">
   <div class="container footer-grid">
-    <div><div class="footer-brand"><img src="images/logo.png" alt="" /><strong>Numera 360</strong></div><p style="font-size:14.5px;max-width:320px">Premium bookkeeping, reporting and virtual finance services for businesses worldwide.</p></div>
+    <div><div class="footer-brand"><img src="images/logo.png" alt="" /><strong>Numera 360</strong></div><p style="font-size:14.5px;max-width:320px">Premium bookkeeping, reporting and virtual finance services for businesses worldwide.</p>
+      <div class="socials">
+        <a href="https://www.facebook.com/Numera360/" target="_blank" rel="noopener" aria-label="Numera 360 on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/></svg></a>
+        <a href="https://www.instagram.com/numera_360/" target="_blank" rel="noopener" aria-label="Numera 360 on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.7" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.8" cy="7.2" r="1.1" fill="currentColor"/></svg></a>
+        <a href="https://wa.me/94717071829" target="_blank" rel="noopener" aria-label="Chat with Numera 360 on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm0 1.7a7.3 7.3 0 1 1-3.7 13.6l-.3-.2-2.4.6.6-2.3-.2-.3A7.3 7.3 0 0 1 12 4.7zm-2.6 3.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.2 2.4.9 2.9.7 3.4.7s1.7-.7 1.9-1.4c.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3l-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.8-.7-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg></a>
+        <a href="mailto:hello@numera360.com" aria-label="Email Numera 360"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+      </div></div>
     <div class="footer-col"><h4>Company</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul></div>
     <div class="footer-col"><h4>Tools</h4><ul><li><a href="tax-calculator.html">Tax Calculator</a></li><li><a href="invoice-generator.html">Invoice Generator</a></li></ul></div>
-    <div class="footer-col footer-contact"><h4>Get in touch</h4><p>📞 <a href="tel:+94717071829">+94 71 707 1829</a></p><p>✉ <a href="mailto:hello@numera360.com">hello@numera360.com</a></p></div>
+    <div class="footer-col footer-contact"><h4>Get in touch</h4><p>💬 <a href="https://wa.me/94717071829" target="_blank" rel="noopener">WhatsApp 071 707 1829</a></p><p>📞 <a href="tel:+94717071829">+94 71 707 1829</a></p><p>✉ <a href="mailto:hello@numera360.com">hello@numera360.com</a></p></div>
   </div>
   <div class="copyright"><div class="container">© <span id="year"></span> Numera 360 Private Limited.</div></div>
 </footer>
 <script src="script.js"></script>
+<script src="connect.js" defer></script>
 </body>
 </html>
