@@ -34,3 +34,12 @@ body.inner .send-row .btn-send{width:100%;margin:0}
 }
 .skip{position:absolute;left:-999px;top:8px;background:#0a2540;color:#fff;padding:10px 14px;z-index:100;border-radius:4px}
 .skip:focus{left:8px;color:#fff}
+.dd-h{display:block;font:700 12px "Bricolage Grotesque",sans-serif;letter-spacing:.04em;color:#8a6a1f;padding:10px 12px 2px}
+.dd-menu .dd-all{font-weight:700!important;border-bottom:1px solid var(--line);border-radius:0!important;margin-bottom:2px}
+.js-reveal .rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease var(--d,0ms),transform .5s ease var(--d,0ms)}
+.js-reveal .rv.in{opacity:1;transform:none}
+.hub-card,.tool{transition:border-color .2s,box-shadow .2s,transform .2s}
+.hub-card:hover,.tool:hover{box-shadow:0 10px 28px rgba(10,37,64,.1);transform:translateY(-2px)}
+.upcoming .soon{animation:soonpulse 2.4s ease-in-out infinite}
+@keyframes soonpulse{50%{opacity:.55}}
+@media(prefers-reduced-motion:reduce){.upcoming .soon{animation:none}.hub-card:hover,.tool:hover{transform:none}}
