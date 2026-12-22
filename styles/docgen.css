@@ -1,0 +1,42 @@
+.dg{padding:48px 0}
+.dg-grid{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:32px;align-items:start}
+.dg-form fieldset{border:1px solid var(--line);background:#fff;border-radius:4px;padding:18px 20px 20px;margin:0 0 16px}
+.dg-form legend{font:700 17px "Bricolage Grotesque",sans-serif;color:#0a2540;padding:0 8px}
+.dg-form label{display:block;font:600 14px "Bricolage Grotesque",sans-serif;color:#0a2540;margin:12px 0 4px}
+.dg-form input:not([type=checkbox]):not([type=radio]),.dg-form select,.dg-form textarea{width:100%;font:inherit;font-size:16px;padding:9px 10px;border:1px solid #c9d3de;border-radius:4px;background:#fff}
+.dg-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.dg-form .row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.dg-form .chk{display:flex;gap:8px;align-items:center;font:400 15px "Source Serif 4",serif;margin-top:12px}
+.seg3{display:grid;gap:6px}.seg3 label{display:flex;gap:8px;align-items:center;margin:0;font:600 15px "Bricolage Grotesque",sans-serif;padding:8px 10px;border:1px solid #c9d3de;border-radius:4px;cursor:pointer}
+.seg3 label:has(input:checked){border-color:#0a2540;background:#eef2f7}
+.item{display:grid;grid-template-columns:1fr 64px 96px 28px;gap:8px;align-items:end;margin-bottom:10px}
+.item label{margin:0 0 2px;font-size:12px}
+.item .rm{height:38px;border:0;background:none;color:#b3261e;font-size:20px;cursor:pointer}
+.btn-add{font:600 14px "Bricolage Grotesque",sans-serif;border:1.5px dashed #0a2540;background:none;color:#0a2540;padding:8px 14px;border-radius:4px;cursor:pointer}
+.hint{font-size:14px;color:#4a5a6c;margin:10px 0 0}
+.dg-side{position:sticky;top:84px}
+.dg-actions{display:flex;gap:10px;margin-bottom:14px}.dg-actions .btn-send{margin:0;width:auto;padding:12px 20px}
+.paper{background:#fff;border:1px solid var(--line);box-shadow:0 6px 24px rgba(10,37,64,.08);padding:36px 38px;font:14px/1.5 "Source Serif 4",Georgia,serif;color:#0c1a2a;min-height:560px}
+.paper h2{font:700 26px "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin:0;color:#0a2540}
+.paper .top{display:flex;justify-content:space-between;gap:20px;border-bottom:3px solid #c9a352;padding-bottom:14px;margin-bottom:16px}
+.paper .top img{max-height:56px;max-width:160px;margin-bottom:6px}
+.paper .sup{font-size:13px;white-space:pre-line}.paper .sup strong{font:700 16px "Bricolage Grotesque",sans-serif;color:#0a2540}
+.paper .meta2{text-align:right;font-size:13px}
+.paper .parties{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:16px;font-size:13px;white-space:pre-line}
+.paper .parties h4{margin:0 0 2px;font:700 12px "Bricolage Grotesque",sans-serif;color:#4a5a6c}
+.paper table{width:100%;border-collapse:collapse;font-size:13px}
+.paper th{font:700 12px "Bricolage Grotesque",sans-serif;text-align:left;background:#0a2540;color:#fff;padding:7px 8px}
+.paper td{padding:7px 8px;border-bottom:1px solid #e4e0d6;vertical-align:top}
+.paper .r{text-align:right}
+.paper .tot{margin:12px 0 0 auto;width:min(280px,100%);font-size:13px}
+.paper .tot div{display:flex;justify-content:space-between;padding:3px 0}
+.paper .tot .g{font:700 16px "Bricolage Grotesque",sans-serif;border-top:2px solid #0a2540;margin-top:4px;padding-top:6px;color:#0a2540}
+.paper .foot{margin-top:18px;font-size:12.5px;white-space:pre-line}
+.paper .sig{display:flex;justify-content:space-between;margin-top:36px;font-size:12px;color:#4a5a6c}.paper .sig span{border-top:1px solid #8896a6;padding-top:4px;min-width:150px;text-align:center}
+@media(max-width:960px){.dg-grid{grid-template-columns:1fr}.dg-side{position:static}.paper{padding:22px 16px}.item{grid-template-columns:1fr 56px 84px 24px}}
+@media print{
+  body.inner>*:not(.dg),.dg-form,.dg-actions,.hint,.page-hero,.breadcrumb,.wa-float,.site-header,.site-footer{display:none!important}
+  .dg{padding:0}.dg .container{max-width:none;padding:0}.dg-grid{display:block}.dg-side{position:static}
+  .paper{border:0;box-shadow:none;padding:0;min-height:0}
+  @page{size:A4;margin:14mm}
+}
+.dg-form .row3{grid-template-columns:1fr 1.2fr 1.2fr}
