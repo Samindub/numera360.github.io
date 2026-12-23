@@ -37,3 +37,5 @@ for auth,f in [('IRD','sheet-ird.json'),('ROC','sheet-roc.json'),('Labour','shee
         items.append(dict(auth=auth,topic=topic,inst=clean(inst) or inst,num=clean(num) if num not in('-','Not stated') else '',date=date,says=clean(says),eff=eff if eff!='-' else '',cls=cls,lab=lab,kind=kind,src=links(src)))
 json.dump(items,open(D+'updates.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 print(len(items),'items')
+import os, runpy
+runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'clean_urls.py'))
