@@ -302,3 +302,5 @@ body=f"""<section class="page-hero"><div class="container"><h1>Sri Lanka tax FAQ
 <section class="cta-band"><div class="container cta-inner"><div><h2>Have a question that is not here?</h2><p>Ask Numera 360. We answer tax, VAT, payroll and registration questions for Sri Lankan businesses.</p></div><div class="cta-actions"><a href="contact.html#quote" class="btn">Ask Numera 360</a></div></div></section>"""
 page('tax-faq.html','Sri Lanka Tax FAQ: VAT, APIT, EPF, ETF, TIN | Numera 360','Answers on Sri Lanka VAT, APIT, income tax rates, return and payment deadlines, EPF, ETF, gratuity, capital gains tax, TIN and BO forms.',body,bcld('Sri Lanka tax FAQ','tax-faq.html')+'<script type="application/ld+json">'+fld+'</script>')
 print('more built')
+import os, runpy
+runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'clean_urls.py'))

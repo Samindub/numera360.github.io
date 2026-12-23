@@ -455,8 +455,9 @@ L=[f'# Numera 360',f'',f'> {SHORT_DESC}','','Tagline: '+TAG+'. Based in Homagama
 '- International clients (remote): bookkeeping, accounting support, financial reporting, management reporting, business advisory, financial data organisation, business process support, and Tax Advisory Support.',
 '- Not offered: international tax return preparation or filing, and company incorporation outside Sri Lanka.','','## Services']
 for c in CATS: L.append(f'- [{c["name"]}]({SITE}/{c["slug"]}.html): {c["short"]}')
-L+=[f'- [Global Accounting & Business Support]({SITE}/global-support.html): remote support for businesses across international markets, including clients connected with the United States, Australia, the United Arab Emirates and Russia.',f'- [Industries We Support]({SITE}/industries.html): construction, export and trade, manufacturing, distribution, packaging, food and beverage, agriculture, professional services, retail and other service businesses.','','## About',f'- [About Numera 360]({SITE}/about.html): leadership, professional network, service delivery model.',f'- [Contact and quotation]({SITE}/contact.html): WhatsApp +94 71 707 1829, hello@numera360.com.','','## Insights']
+L+=[f'- [Global Accounting & Business Support]({SITE}/global-support.html): remote support for businesses across international markets, including clients connected with the United States, Australia, the United Arab Emirates and Russia.',f'- [Industries We Support]({SITE}/industries.html): construction, export and trade, manufacturing, distribution, packaging, food and beverage, agriculture, professional services, retail and other service businesses.',f'- [All services]({SITE}/services.html): overview of the service areas.','','## About',f'- [About Numera 360]({SITE}/about.html): leadership, professional network, service delivery model.',f'- [Contact and quotation]({SITE}/contact.html): WhatsApp +94 71 707 1829, hello@numera360.com.','','## Insights']
 for a in ARTICLES: L.append(f'- [{a["title"]}]({SITE}/{a["slug"]}.html)')
+L.append(f'- [All insights]({SITE}/insights.html)')
 L+=['','## Free tools for Sri Lankan businesses',f'- [Resources]({SITE}/resources.html): index of free tools and updates.',f'- [Income tax and VAT calculator]({SITE}/tax-calculator.html)',f'- [Salary, APIT, EPF and gratuity calculator]({SITE}/payroll-calculators.html)',f'- [Invoice and quotation generator]({SITE}/invoice-generator.html)',f'- [Tax calendar]({SITE}/tax-calendar.html)',f'- [Payment code helper]({SITE}/tax-payment-helper.html)',f'- [How to pay tax]({SITE}/how-to-pay-tax.html)',f'- [Sri Lanka tax FAQ]({SITE}/tax-faq.html)',f'- [Gazettes and notices]({SITE}/tax-updates.html)','','## Social','- LinkedIn: https://www.linkedin.com/company/110906048/','- Facebook: https://www.facebook.com/Numera360/','- Instagram: https://www.instagram.com/numera_360/','- TikTok: https://www.tiktok.com/@numera.360.privat']
 open('llms.txt','w').write('\n'.join(L)+'\n')
 open('_headers','w').write('''/*
@@ -472,3 +473,5 @@ open('_headers','w').write('''/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 ''')
 print('site built',len(core),'urls')
+import os, runpy
+runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'clean_urls.py'))
