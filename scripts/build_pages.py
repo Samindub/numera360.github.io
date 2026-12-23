@@ -240,7 +240,7 @@ body=f"""<section class="page-hero"><div class="container"><h1>IRD payment code 
 </div></section>
 <section class="cta-band"><div class="container cta-inner"><div><h2>Skip the paperwork</h2><p>Numera 360 prepares the filings and payments for VAT, SSCL, APIT and income tax.</p></div><div class="cta-actions"><a href="contact.html#quote" class="btn">Request a quotation</a></div></div></section>"""
 wa=json.dumps({"@context":"https://schema.org","@type":"WebApplication","name":"IRD payment code helper","url":"https://www.numera360.com/tax-payment-helper.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"LKR"},"provider":{"@id":"https://www.numera360.com/#organization"}})
-page('tax-payment-helper.html','IRD Payment Code Helper: Tax Type & Period Codes | Numera 360','Get the Sri Lanka IRD tax type code, payment period code and due date for APIT, WHT, VAT, VAT on financial services and SSCL payments.',body,bcld('Payment code helper','tax-payment-helper.html')+'<script type="application/ld+json">'+wa+'</script>','<script src="payment-helper.js" defer></script>')
+page('tax-payment-helper.html','IRD Payment Code Helper: Tax & Period Codes | Numera 360','Get the Sri Lanka IRD tax type code, payment period code and due date for APIT, WHT, VAT, VAT on financial services and SSCL payments.',body,bcld('Payment code helper','tax-payment-helper.html')+'<script type="application/ld+json">'+wa+'</script>','<script src="payment-helper.js" defer></script>')
 
 # ================= PAYROLL CALCULATORS =================
 body=f"""<section class="page-hero"><div class="container"><h1>Sri Lanka salary, APIT, EPF and gratuity calculators</h1><p>Work out monthly APIT and take-home pay, the employer cost of EPF and ETF, and gratuity.</p></div></section>
@@ -272,7 +272,7 @@ body=f"""<section class="page-hero"><div class="container"><h1>Sri Lanka salary,
 </div></section>
 <section class="cta-band"><div class="container cta-inner"><div><h2>Need payroll done properly?</h2><p>Numera 360 runs monthly payroll with EPF, ETF and APIT filings.</p></div><div class="cta-actions"><a href="contact.html#quote" class="btn">Request a quotation</a></div></div></section>"""
 wa=json.dumps({"@context":"https://schema.org","@type":"WebApplication","name":"Sri Lanka salary, APIT, EPF and gratuity calculator","url":"https://www.numera360.com/payroll-calculators.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"LKR"},"provider":{"@id":"https://www.numera360.com/#organization"}})
-page('payroll-calculators.html','Sri Lanka APIT, EPF, ETF & Gratuity Calculator | Numera 360','Free Sri Lanka salary calculator: monthly APIT, EPF 8% and 12%, ETF 3%, net pay and gratuity for monthly-rated and daily-rated workers.',body,bcld('Salary, APIT, EPF and gratuity','payroll-calculators.html')+'<script type="application/ld+json">'+wa+'</script>','<script src="payroll-calc.js" defer></script>')
+page('payroll-calculators.html','APIT, EPF, ETF & Gratuity Calculator Sri Lanka | Numera 360','Free Sri Lanka salary calculator: monthly APIT, EPF 8% and 12%, ETF 3%, net pay and gratuity for monthly-rated and daily-rated workers.',body,bcld('Salary, APIT, EPF and gratuity','payroll-calculators.html')+'<script type="application/ld+json">'+wa+'</script>','<script src="payroll-calc.js" defer></script>')
 
 # ================= TAX FAQ =================
 FQ=[

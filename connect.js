@@ -13,12 +13,13 @@
   var err=document.getElementById('q-error');
   function val(n){return (f.elements[n].value||'').trim()}
   function build(){
-    var s=[].slice.call(f.querySelectorAll('input[name=service]:checked')).map(function(x){return x.value});
     var L=['Hi Numera 360, I would like a quotation.','','Name: '+val('name')];
     if(val('company'))L.push('Company: '+val('company'));
     if(val('phone'))L.push('Phone: '+val('phone'));
     if(val('email'))L.push('Email: '+val('email'));
-    if(s.length)L.push('Services: '+s.join(', '));
+    if(val('country'))L.push('Country: '+val('country'));
+    if(val('industry'))L.push('Industry: '+val('industry'));
+    if(val('service'))L.push('Required service: '+val('service'));
     if(val('message'))L.push('','Details: '+val('message'));
     return L.join('\n');
   }
@@ -38,17 +39,17 @@
   });
 })();
 (function(){
-  var dd=document.querySelector('.nav-dd');if(!dd)return;
-  var b=dd.querySelector('.dd-btn');
-  b.addEventListener('click',function(){var o=dd.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'){dd.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+  var dds=document.querySelectorAll('.nav-dd');if(!dds.length)return;
+  dds.forEach(function(dd){var b=dd.querySelector('.dd-btn');
+    b.addEventListener('click',function(){var o=dd.classList.toggle('open');b.setAttribute('aria-expanded',o)});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){dds.forEach(function(dd){dd.classList.remove('open');dd.querySelector('.dd-btn').setAttribute('aria-expanded','false')})}});
 })();
 /* gentle reveal on scroll (once, respects reduced motion) */
 (function(){
   if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var els=document.querySelectorAll('.hub-card,.tool,.rs-head,.svc-row,.home-deadlines');
+  var els=document.querySelectorAll('.hub-card,.tool,.rs-head,.svc-row,.home-deadlines,.cat-card,.art-card,.why-card,.ind-tile,.svc-block,.list-card,.expert-card,.markets,.flow');
   if(!els.length)return;
   document.documentElement.classList.add('js-reveal');
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
-  els.forEach(function(el,i){el.style.setProperty('--d',(i%3)*70+'ms');el.classList.add('rv');io.observe(el)});
+  els.forEach(function(el,i){el.style.setProperty('--d',(i%3)*70+'ms');el.classList.add('rv');if(el.classList.contains('flow'))[].forEach.call(el.children,function(li,k){li.style.setProperty('--k',k)});io.observe(el)});
 })();
