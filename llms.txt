@@ -1,36 +1,52 @@
 # Numera 360
 
-> Numera 360 Private Limited is a finance services firm based in Homagama, Sri Lanka. It provides bookkeeping, financial reporting, virtual CFO, tax and VAT, payroll and HR compliance, ERP advisory, and company, TIN, VAT and trademark registration to businesses in Sri Lanka, the GCC, the UK, the US and Australia.
+> Numera 360 Private Limited is a professional accounting, financial management and business support provider delivering bookkeeping, financial reporting, tax support, payroll, company incorporation and business advisory services to local and international businesses.
 
-## Services (each section of https://www.numera360.com/services.html)
-- [Bookkeeping](https://www.numera360.com/services.html#bookkeeping): cloud bookkeeping in Xero, QuickBooks, Zoho, SAP and Odoo; bank reconciliations; receivables and payables.
-- [Financial reporting](https://www.numera360.com/services.html#reporting): monthly management accounts, SLFRS/IFRS statements, forecasts, investor packs.
-- [Virtual CFO](https://www.numera360.com/services.html#vcfo): budgeting, forecasting, pricing and margin analysis, fundraising readiness.
-- [Tax and VAT](https://www.numera360.com/services.html#tax): income tax returns, Inland Revenue (IRD) filings, VAT/GST and APIT, cross-border advice.
-- [Payroll and HR](https://www.numera360.com/services.html#payroll): monthly payroll, EPF, ETF, PAYE/APIT, contracts and HR policies.
-- [ERP and process design](https://www.numera360.com/services.html#erp): ERP selection and setup (Odoo, SAP Business One, NetSuite, Zoho), audit readiness.
-- [Business and company registration](https://www.numera360.com/services.html#registrations): private limited company and business registration, TIN and VAT registration, Beneficial Ownership (BO) filing with the Registrar of Companies, logo and trademark registration.
+Tagline: See Your Business in 360°. Based in Homagama, Sri Lanka. Incorporated in 2025. Directors have 15+ years of professional experience each.
 
-## Sri Lanka tax resources
+## What is available where
+- Sri Lanka: tax registration, preparation and filing (VAT, SVAT, income tax, withholding tax, PAYE/APIT), company incorporation and company secretarial services, payroll with EPF and ETF support.
+- International clients (remote): bookkeeping, accounting support, financial reporting, management reporting, business advisory, financial data organisation, business process support, and Tax Advisory Support.
+- Not offered: international tax return preparation or filing, and company incorporation outside Sri Lanka.
+
+## Services
+- [Accounting & Bookkeeping](https://www.numera360.com/accounting-bookkeeping.html): Professional bookkeeping, accounting support, financial record management, reconciliations and management reporting.
+- [Taxation & Tax Advisory](https://www.numera360.com/tax-advisory.html): Tax-related services, tax advice and compliance support, including VAT, SVAT, income tax, withholding tax and payroll-related obligations.
+- [Sri Lanka Company Incorporation & Company Secretarial Services](https://www.numera360.com/company-incorporation-sri-lanka.html): Company registration and company secretarial services. The current incorporation service is for Sri Lanka.
+- [HR & Payroll Services](https://www.numera360.com/hr-payroll.html): Payroll processing, salary administration, EPF and ETF support and HR administration.
+- [Business Advisory & Financial Support](https://www.numera360.com/business-advisory.html): Business financial support, management reporting, performance analysis and business process support.
+- [Global Accounting & Business Support](https://www.numera360.com/global-support.html): remote support for businesses across international markets, including clients connected with the United States, Australia, the United Arab Emirates and Russia.
+- [Industries We Support](https://www.numera360.com/industries.html): construction, export and trade, manufacturing, distribution, packaging, food and beverage, agriculture, professional services, retail and other service businesses.
+
+## About
+- [About Numera 360](https://www.numera360.com/about.html): leadership, professional network, service delivery model.
+- [Contact and quotation](https://www.numera360.com/contact.html): WhatsApp +94 71 707 1829, hello@numera360.com.
+
+## Insights
+- [Why Established Businesses Outsource Their Accounting Functions](https://www.numera360.com/why-established-businesses-outsource-accounting.html)
+- [The Importance of Accurate Bookkeeping for Business Growth](https://www.numera360.com/accurate-bookkeeping-for-business-growth.html)
+- [How Management Accounts Help Business Owners Make Better Decisions](https://www.numera360.com/how-management-accounts-help-business-owners.html)
+- [Benefits of Outsourcing Payroll and HR Administration](https://www.numera360.com/benefits-of-outsourcing-payroll-and-hr-administration.html)
+- [How Businesses Can Improve Financial Reporting](https://www.numera360.com/how-businesses-can-improve-financial-reporting.html)
+- [Understanding the Importance of Financial Record Management](https://www.numera360.com/understanding-financial-record-management.html)
+- [Why Confidentiality Matters in Accounting Outsourcing](https://www.numera360.com/why-confidentiality-matters-in-accounting-outsourcing.html)
+- [How to Prepare a Business for an Audit](https://www.numera360.com/how-to-prepare-a-business-for-an-audit.html)
+- [Key Financial Reports Every Business Owner Should Understand](https://www.numera360.com/key-financial-reports-every-business-owner-should-understand.html)
+- [How Professional Accounting Support Helps Businesses Focus on Growth](https://www.numera360.com/how-professional-accounting-support-helps-businesses-focus-on-growth.html)
+
+## Free tools for Sri Lankan businesses
 - [Resources](https://www.numera360.com/resources.html): index of free tools and updates.
-- [Tax calendar](https://www.numera360.com/tax-calendar.html): due dates for APIT, WHT, VAT, SSCL, EPF, ETF and income tax.
-- [Sri Lanka tax FAQ](https://www.numera360.com/tax-faq.html): answers on VAT 18%, SSCL, TIN, APIT, income tax rates and deadlines, EPF 8% and 12%, ETF 3%, gratuity, capital gains tax, BO forms.
-- [Payment code helper](https://www.numera360.com/tax-payment-helper.html): tax type code, payment period code and due date for APIT, WHT, VAT, VAT on financial services and SSCL paying-in slips.
-- [Deadline reminders](https://www.numera360.com/sri-lanka-tax-deadlines.ics): calendar file with every recurring Sri Lanka tax deadline.
-- [How to pay tax](https://www.numera360.com/how-to-pay-tax.html): paying IRD taxes online or at a bank, tax type codes and period code examples.
-- [Gazettes and notices](https://www.numera360.com/tax-updates.html): Acts, gazettes and notices from IRD, ROC and the Labour Department, with sources.
+- [Income tax and VAT calculator](https://www.numera360.com/tax-calculator.html)
+- [Salary, APIT, EPF and gratuity calculator](https://www.numera360.com/payroll-calculators.html)
+- [Invoice and quotation generator](https://www.numera360.com/invoice-generator.html)
+- [Tax calendar](https://www.numera360.com/tax-calendar.html)
+- [Payment code helper](https://www.numera360.com/tax-payment-helper.html)
+- [How to pay tax](https://www.numera360.com/how-to-pay-tax.html)
+- [Sri Lanka tax FAQ](https://www.numera360.com/tax-faq.html)
+- [Gazettes and notices](https://www.numera360.com/tax-updates.html)
 
-## Free tools
-- [Tax Calculator](https://www.numera360.com/tax-calculator.html): Sri Lanka income tax for 2024/25 to 2026/27 and VAT, plus 15 other countries.
-- [Invoice and Quotation Generator](https://www.numera360.com/invoice-generator.html): Sri Lanka VAT tax invoice, invoice and quotation. Print or save as PDF. No signup.
-
-- [Salary, APIT, EPF and gratuity calculator](https://www.numera360.com/payroll-calculators.html): monthly APIT, net pay, employer EPF 12% and ETF 3% cost, gratuity.
-
-## Company
-- [About Numera 360](https://www.numera360.com/about.html): ACCA, CA and CIMA qualified accountants.
-- [Contact](https://www.numera360.com/contact.html): hello@numera360.com, +94 71 707 1829, +94 71 774 8364, 011 275 1144
-- Address: 502/09, Co-operative Road, Panagoda, Homagama, Sri Lanka
-- Instagram: https://www.instagram.com/numera_360/
-- Facebook: https://www.facebook.com/Numera360/
-- TikTok: https://www.tiktok.com/@numera.360.privat
+## Social
 - LinkedIn: https://www.linkedin.com/company/110906048/
+- Facebook: https://www.facebook.com/Numera360/
+- Instagram: https://www.instagram.com/numera_360/
+- TikTok: https://www.tiktok.com/@numera.360.privat
