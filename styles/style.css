@@ -423,3 +423,10 @@ section{padding:80px 0}
 .faq-list summary::after{content:"+";float:right;color:var(--gold);font-size:22px;line-height:1}
 .faq-list details[open] summary::after{content:"\2212"}
 .faq-list p{margin:12px 0 0;color:var(--muted);line-height:1.7}
+/* calculators must shrink with the screen */
+.tc-bar>*,.tc-grid>*,.tc-row>*,.tc-card,.tc-field{min-width:0}
+.tc-field select,.tc-field input,.tc-field .currency-pill{width:100%;max-width:100%}
+@media(max-width:1100px){.tc-grid{grid-template-columns:1fr}}
+/* phones: show the full name beside the logo and keep hero buttons clear of the text */
+@media(max-width:719px){.logo span{display:inline}}
+.page-hero .hero-act{margin-top:22px}

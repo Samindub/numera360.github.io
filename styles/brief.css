@@ -117,3 +117,4 @@ body.home .global-home p{color:rgba(255,255,255,.88)}
 .global-home .markets li{font-family:"Bricolage Grotesque",sans-serif}
 @media(max-width:700px){.seg text{font-size:21px}body.home .hero-copy h1{font-size:2rem}}
 @media(max-width:600px){.dial-in .seg text{display:none}}
+body.inner .page-hero .hero-act{margin-top:22px}

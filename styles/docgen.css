@@ -40,3 +40,5 @@
   @page{size:A4;margin:14mm}
 }
 .dg-form .row3{grid-template-columns:1fr 1.2fr 1.2fr}
+.dg-form .row2>*,.dg-form .row3>*{min-width:0}
+@media(max-width:560px){.dg-form .row3{grid-template-columns:1fr 1fr}.dg-form .row3>*:first-child{grid-column:1/-1}}

@@ -43,3 +43,18 @@ body.inner .send-row .btn-send{width:100%;margin:0}
 .upcoming .soon{animation:soonpulse 2.4s ease-in-out infinite}
 @keyframes soonpulse{50%{opacity:.55}}
 @media(prefers-reduced-motion:reduce){.upcoming .soon{animation:none}.hub-card:hover,.tool:hover{transform:none}}
+
+/* Phone and tablet menu: sections open on tap, and the list scrolls inside the screen */
+@media(max-width:900px){
+  .site-nav{max-height:calc(100vh - 72px);max-height:calc(100dvh - 72px);overflow-y:auto;overscroll-behavior:contain;flex-wrap:nowrap;padding-bottom:88px}
+  .site-nav>*{flex-shrink:0}
+  .nav-dd{display:flex;flex-wrap:wrap;align-items:center}
+  .nav-dd>a{flex:1;width:auto!important}
+  .dd-btn{display:flex;justify-content:center;width:56px;height:48px;margin:0;padding:0}
+  .dd-btn svg{width:16px;height:11px;transition:transform .2s}
+  .nav-dd.open .dd-btn svg{transform:rotate(180deg)}
+  .dd-menu,.nav-dd:hover .dd-menu,.nav-dd:focus-within .dd-menu{display:none;flex-basis:100%}
+  .nav-dd.open .dd-menu{display:block}
+}
+/* form groups must be allowed to shrink on narrow screens */
+.dg-form,.dg-form fieldset,.dg-form .seg3{min-width:0;max-width:100%}
