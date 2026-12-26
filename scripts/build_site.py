@@ -483,3 +483,5 @@ def _patch(f,old,new):
 _patch('sitemap.xml','</urlset>',f'  <url><loc>{SITE}/uae</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>\n')
 _patch('llms.txt','\n\n## About',f'\n- [UAE Accounting & Bookkeeping Support]({SITE}/uae): remote bookkeeping and financial reporting for businesses in the United Arab Emirates. Tax return filing and company incorporation are not included.')
 _patch('global-support.html','<p class="small">Client names and details are kept confidential.</p>','<p><a href="uae.html">Accounting support for UAE businesses</a></p>\n')
+_patch('sitemap.xml','</urlset>',f'  <url><loc>{SITE}/uae-tax-updates</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>\\n')
+_patch('llms.txt','\\n\\n## About',f'\\n- [UAE Business Laws and Notices]({SITE}/uae-tax-updates): UAE corporate tax, VAT, e-invoicing, customs and labour rules with sources.')

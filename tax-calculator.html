@@ -70,7 +70,7 @@
 <section class="page-hero" style="padding:60px 0 70px">
   <div class="container">
     <h1>Global Tax Calculator</h1>
-    <p>Estimate VAT/GST/sales tax and progressive income tax across 16+ countries — updated for the 2025/26 tax year.</p>
+    <p>Estimate VAT/GST/sales tax and progressive income tax across 16 countries, by tax year. Checked 26 December 2026.</p>
   </div>
 </section>
 
@@ -163,7 +163,7 @@
         <a href="mailto:hello@numera360.com" aria-label="Email Numera 360"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
       </div></div>
     <div class="footer-col"><h4>Company</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="global-support.html">Global support</a></li><li><a href="industries.html">Industries</a></li><li><a href="insights.html">Insights</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-    <div class="footer-col"><h4>Resources</h4><ul><li><a href="resources.html">Resources</a></li><li><a href="tax-calculator.html">Tax calculator</a></li><li><a href="payroll-calculators.html">Salary and APIT</a></li><li><a href="invoice-generator.html">Invoice &amp; quotation</a></li><li><a href="tax-calendar.html">Tax calendar</a></li><li><a href="tax-payment-helper.html">Payment code helper</a></li><li><a href="how-to-pay-tax.html">How to pay tax</a></li><li><a href="tax-faq.html">Tax FAQ</a></li><li><a href="tax-updates.html">Gazettes &amp; notices</a></li></ul></div>
+    <div class="footer-col"><h4>Sri Lanka resources</h4><ul><li><a href="resources.html">Resources</a></li><li><a href="tax-calculator.html">Tax calculator</a></li><li><a href="payroll-calculators.html">Salary and APIT</a></li><li><a href="invoice-generator.html">Invoice &amp; quotation</a></li><li><a href="tax-calendar.html">Tax calendar</a></li><li><a href="tax-payment-helper.html">Payment code helper</a></li><li><a href="how-to-pay-tax.html">How to pay tax</a></li><li><a href="tax-faq.html">Tax FAQ</a></li><li><a href="tax-updates.html">Gazettes &amp; notices</a></li></ul></div>
     <div class="footer-col footer-contact"><h4>Get in touch</h4><p>💬 <a href="https://wa.me/94717071829" target="_blank" rel="noopener">WhatsApp 071 707 1829</a></p><p>📞 <a href="tel:+94717071829">+94 71 707 1829</a></p><p>✉ <a href="mailto:hello@numera360.com">hello@numera360.com</a></p><p>📍 <a href="https://maps.app.goo.gl/MNkYtH9BL4yepJSYA" target="_blank" rel="noopener">502/09, Co-operative Road, Panagoda, Homagama, Sri Lanka</a></p></div>
   </div>
   <div class="copyright"><div class="container">© <span id="year"></span> Numera 360 Private Limited. See Your Business in 360°.</div></div>
@@ -172,101 +172,134 @@
 <script src="script.js"></script>
 <script src="connect.js" defer></script>
 <script>
-/* ===========================================================
-   Tax data — VAT/GST + Income Tax brackets (2025/26)
-   =========================================================== */
-const COUNTRIES = {
-  LK:{name:"Sri Lanka",currency:"LKR",vatName:"VAT",vatRate:18,years:{
-    "2026/27":{std:1800000,brackets:[[1000000,0.06],[500000,0.18],[500000,0.24],[500000,0.30],[Infinity,0.36]],note:"Resident individuals. Rates unchanged from 2025/26. Source: Inland Revenue (Amendment) Act No. 2 of 2025."},
-    "2025/26":{std:1800000,brackets:[[1000000,0.06],[500000,0.18],[500000,0.24],[500000,0.30],[Infinity,0.36]],note:"Resident individuals. Personal relief Rs. 1,800,000 and 6% to 36% slabs from 1 April 2025 (Act No. 2 of 2025)."},
-    "2024/25":{std:1200000,brackets:[[500000,0.06],[500000,0.12],[500000,0.18],[500000,0.24],[500000,0.30],[Infinity,0.36]],note:"Resident individuals. Personal relief Rs. 1,200,000 and six slabs of Rs. 500,000."},
-    "2027/28 (Budget proposal, not law)":{std:1950000,brackets:[[850000,0.06],[600000,0.12],[600000,0.18],[600000,0.24],[600000,0.30],[Infinity,0.36]],note:"PROPOSED in the 2027 Budget (12 Nov 2026). It becomes law only if Parliament passes an amending Act. Use 2026/27 for current tax."}
-  }},
-  IN:{name:"India",currency:"INR",vatName:"GST",vatRate:18,std:300000,brackets:[[300000,0],[400000,0.05],[300000,0.10],[200000,0.15],[300000,0.20],[Infinity,0.30]]},
-  GB:{name:"United Kingdom",currency:"GBP",vatName:"VAT",vatRate:20,std:12570,brackets:[[37700,0.20],[87440,0.40],[Infinity,0.45]]},
-  US:{name:"United States",currency:"USD",vatName:"Sales Tax",vatRate:7,std:14600,brackets:[[11600,0.10],[35550,0.12],[53375,0.22],[91925,0.24],[52450,0.32],[183750,0.35],[Infinity,0.37]]},
-  AU:{name:"Australia",currency:"AUD",vatName:"GST",vatRate:10,std:18200,brackets:[[26800,0.16],[90000,0.30],[55000,0.37],[Infinity,0.45]]},
-  CA:{name:"Canada",currency:"CAD",vatName:"GST/HST",vatRate:5,std:15705,brackets:[[55867,0.15],[55866,0.205],[61472,0.26],[73547,0.29],[Infinity,0.33]]},
-  AE:{name:"UAE",currency:"AED",vatName:"VAT",vatRate:5,std:0,brackets:[[Infinity,0]]},
-  SA:{name:"Saudi Arabia",currency:"SAR",vatName:"VAT",vatRate:15,std:0,brackets:[[Infinity,0]]},
-  SG:{name:"Singapore",currency:"SGD",vatName:"GST",vatRate:9,std:20000,brackets:[[10000,0.02],[10000,0.035],[40000,0.07],[40000,0.115],[40000,0.15],[40000,0.18],[40000,0.19],[40000,0.195],[180000,0.22],[Infinity,0.24]]},
-  DE:{name:"Germany",currency:"EUR",vatName:"VAT",vatRate:19,std:11604,brackets:[[5395,0.14],[49445,0.24],[211267,0.42],[Infinity,0.45]]},
-  FR:{name:"France",currency:"EUR",vatName:"VAT",vatRate:20,std:11294,brackets:[[17500,0.11],[50293,0.30],[97005,0.41],[Infinity,0.45]]},
-  NL:{name:"Netherlands",currency:"EUR",vatName:"VAT",vatRate:21,std:0,brackets:[[38441,0.0832],[37936,0.3748],[Infinity,0.4950]]},
-  IE:{name:"Ireland",currency:"EUR",vatName:"VAT",vatRate:23,std:1875,brackets:[[42000,0.20],[Infinity,0.40]]},
-  MY:{name:"Malaysia",currency:"MYR",vatName:"SST",vatRate:8,std:9000,brackets:[[5000,0],[15000,0.01],[15000,0.03],[15000,0.06],[20000,0.11],[30000,0.19],[300000,0.25],[200000,0.26],[1400000,0.28],[Infinity,0.30]]},
-  ZA:{name:"South Africa",currency:"ZAR",vatName:"VAT",vatRate:15,std:17235,brackets:[[237100,0.18],[133499,0.26],[132798,0.31],[221101,0.36],[197343,0.39],[675000,0.41],[Infinity,0.45]]},
-  NZ:{name:"New Zealand",currency:"NZD",vatName:"GST",vatRate:15,std:0,brackets:[[14000,0.105],[34000,0.175],[2000,0.30],[130000,0.33],[Infinity,0.39]]}
+/* Tax data by country and tax year. Checked 26 Dec 2026. Update each new tax year. */
+const INF=Infinity;
+function slabs(x,t){let prev=0,tax=0,rows=[];for(const [upto,rate] of t){if(x<=prev)break;const s=Math.min(x,upto)-prev;tax+=s*rate;rows.push([s,rate,s*rate]);prev=upto;}return {tax,rows};}
+function less(r,amt,label){const used=Math.min(r.tax,Math.max(0,amt));if(used){r.tax-=used;r.rows.push([null,label,-used]);}return r;}
+function plus(r,amt,label){if(amt>0){r.tax+=amt;r.rows.push([null,label,amt]);}return r;}
+const S=t=>({calc:x=>slabs(x,t)});
+const Y=(o,extra)=>Object.assign(o,extra||{});
+
+const LKnow=[[1000000,.06],[1500000,.18],[2000000,.24],[2500000,.30],[INF,.36]];
+const LKold=[[500000,.06],[1000000,.12],[1500000,.18],[2000000,.24],[2500000,.30],[INF,.36]];
+const LKbud=[[850000,.06],[1450000,.12],[2050000,.18],[2650000,.24],[3250000,.30],[INF,.36]];
+
+const inSlabs=[[400000,0],[800000,.05],[1200000,.10],[1600000,.15],[2000000,.20],[2400000,.25],[INF,.30]];
+function india(x){const r=slabs(x,inSlabs);if(x<=1200000)return less(r,r.tax,'Section 87A rebate');
+  less(r,r.tax-(x-1200000),'Marginal relief');
+  const sc=x>20000000?.25:x>10000000?.15:x>5000000?.10:0;plus(r,r.tax*sc,'Surcharge');return plus(r,r.tax*.04,'Cess 4%');}
+
+const gb=[[37700,.20],[125140,.40],[INF,.45]];
+function uk(x){ // x = income less other deductions; allowance reduces above 100,000
+  const pa=Math.max(0,12570-Math.max(0,x-100000)/2);return Object.assign(slabs(Math.max(0,x-pa),gb),{allow:pa});}
+
+const usT=(a,b,c,d,e,f)=>[[a,.10],[b,.12],[c,.22],[d,.24],[e,.32],[f,.35],[INF,.37]];
+const US={2026:{single:[16100,usT(12400,50400,105700,201775,256225,640600)],married:[32200,usT(24800,100800,211400,403550,512450,768700)],hoh:[24150,usT(17700,67450,105700,201750,256200,640600)]},
+          2025:{single:[15750,usT(11925,48475,103350,197300,250525,626350)],married:[31500,usT(23850,96950,206700,394600,501050,751600)],hoh:[23625,usT(17000,64850,103350,197300,250500,626350)]}};
+const usY=y=>({calc:(x,st)=>slabs(x,US[y][st][1]),std:st=>US[y][st][0]});
+
+const au=low=>[[18200,0],[45000,low],[135000,.30],[190000,.37],[INF,.45]];
+function canada(t,low,max,min,from,to){return {calc:x=>{const r=slabs(x,t);const bpa=x<=from?max:x>=to?min:max-(max-min)*(x-from)/(to-from);return less(r,bpa*low,'Basic personal amount credit');}};}
+
+const sg=[[20000,0],[30000,.02],[40000,.035],[80000,.07],[120000,.115],[160000,.15],[200000,.18],[240000,.19],[280000,.195],[320000,.20],[500000,.22],[1000000,.23],[INF,.24]];
+
+function deTariff(x,y){x=Math.floor(x);const p=y===2026?[12348,17799,69878,914.51,173.10,1034.87,11135.63,19470.38]:[12096,17443,68480,932.30,176.64,1015.13,10911.92,19246.67];
+  const [a,b,c,f1,f2,k,m,n]=p;let t;
+  if(x<=a)t=0;else if(x<=b){const v=(x-a)/10000;t=(f1*v+1400)*v;}else if(x<=c){const z=(x-b)/10000;t=(f2*z+2397)*z+k;}else if(x<=277825)t=.42*x-m;else t=.45*x-n;
+  return Math.floor(t);}
+const deY=y=>({calc:(x,st)=>({tax:st==='married'?2*deTariff(x/2,y):deTariff(x,y),rows:[]})});
+
+const frY=t=>({calc:(x,st)=>{const parts=st==='married'?2:1;const r=slabs(x/parts,t);return {tax:r.tax*parts,rows:r.rows.map(([s,rt,tx])=>[s*parts,rt,tx*parts])};}});
+
+function nl(t,ahk,ahkRate,ahkFrom,ak){return {calc:(x,st,gross)=>{const r=slabs(x,t);
+  less(r,ahk-Math.max(0,x-ahkFrom)*ahkRate,'General tax credit');
+  const g=gross;const lc=g<=ak[0]?g*ak[1]:g<=ak[2]?ak[3]+(g-ak[0])*ak[4]:g<=ak[5]?ak[6]+(g-ak[2])*ak[7]:ak[8]-(g-ak[5])*.0651;
+  return less(r,lc,'Labour tax credit');}};}
+
+const ieY={calc:(x,st)=>{const band=st==='married'?53000:44000,cr=st==='married'?6000:4000;return less(slabs(x,[[band,.20],[INF,.40]]),cr,'Personal and employee tax credits');}};
+
+const my=[[5000,0],[20000,.01],[35000,.03],[50000,.06],[70000,.11],[100000,.19],[400000,.25],[600000,.26],[2000000,.28],[INF,.30]];
+const za=(t,rebate)=>({calc:x=>less(slabs(x,t),rebate,'Primary rebate (under 65)')});
+const zero=S([[INF,0]]);
+
+const COUNTRIES={
+ LK:{name:"Sri Lanka",currency:"LKR",vatName:"VAT",vatRate:18,note:"Resident individuals.",years:{
+  "2026/27":Y(S(LKnow),{std:1800000,note:"Rates unchanged from 2025/26 (Inland Revenue (Amendment) Act No. 2 of 2025)."}),
+  "2025/26":Y(S(LKnow),{std:1800000,note:"Personal relief Rs. 1,800,000 and 6% to 36% slabs from 1 April 2025."}),
+  "2024/25":Y(S(LKold),{std:1200000,note:"Personal relief Rs. 1,200,000 and six slabs."}),
+  "2027/28 (Budget proposal, not law)":Y(S(LKbud),{std:1950000,note:"PROPOSED in the 2027 Budget (12 Nov 2026). Not law unless Parliament passes it."})}},
+ AE:{name:"UAE",currency:"AED",vatName:"VAT",vatRate:5,note:"The UAE has no personal income tax. Business corporate tax is separate.",years:{"2026":zero,"2025":zero}},
+ SA:{name:"Saudi Arabia",currency:"SAR",vatName:"VAT",vatRate:15,note:"No personal income tax on salaries. Business income taxes and social insurance are not included.",years:{"2026":zero,"2025":zero}},
+ IN:{name:"India",currency:"INR",vatName:"GST",vatRate:18,note:"New tax regime, resident salaried individual under 60. Surcharge marginal relief and special-rate income are not included.",years:{"2026/27":{calc:india,std:75000},"2025/26":{calc:india,std:75000}}},
+ GB:{name:"United Kingdom",currency:"GBP",vatName:"VAT",vatRate:20,note:"England, Wales and Northern Ireland, earned income. Scotland has different rates. The £12,570 personal allowance is applied automatically. National Insurance is not included.",years:{"2026/27":{calc:uk,std:0},"2025/26":{calc:uk,std:0}}},
+ US:{name:"United States",currency:"USD",vatName:"Sales Tax",vatRate:7,status:["single","married","hoh"],note:"Federal tax only, with the standard deduction. Sales tax varies by state, so set your own rate. State taxes, FICA and credits are not included.",years:{"2026":usY(2026),"2025":usY(2025)}},
+ AU:{name:"Australia",currency:"AUD",vatName:"GST",vatRate:10,note:"Residents. Medicare levy and tax offsets are not included.",years:{"2026/27":S(au(.15)),"2025/26":S(au(.16))}},
+ CA:{name:"Canada",currency:"CAD",vatName:"GST/HST",vatRate:5,note:"Federal tax only, with the basic personal amount. Provincial tax, CPP, EI and other credits are not included.",years:{
+  "2026":canada([[58523,.14],[117045,.205],[181440,.26],[258482,.29],[INF,.33]],.14,16452,14829,181440,258482),
+  "2025":canada([[57375,.145],[114750,.205],[177882,.26],[253414,.29],[INF,.33]],.145,16129,14538,177882,253414)}},
+ SG:{name:"Singapore",currency:"SGD",vatName:"GST",vatRate:9,note:"Residents, chargeable income after reliefs. CPF is not included.",years:{
+  "YA 2026 (income 2025)":S(sg),
+  "YA 2025 (income 2024)":{calc:x=>{const r=slabs(x,sg);return less(r,Math.min(200,r.tax*.6),'Rebate 60% (max 200)');}}}},
+ DE:{name:"Germany",currency:"EUR",vatName:"VAT",vatRate:19,status:["single","married"],note:"Enter taxable income (zvE). Solidarity surcharge, church tax and social insurance are not included.",years:{"2026":deY(2026),"2025":deY(2025)}},
+ FR:{name:"France",currency:"EUR",vatName:"VAT",vatRate:20,status:["single","married"],note:"Enter net taxable income, no children. The low-income reduction (décote), high-income levy and social charges are not included.",years:{
+  "2025 income":frY([[11600,0],[29579,.11],[84577,.30],[181917,.41],[INF,.45]]),
+  "2024 income":frY([[11497,0],[29315,.11],[83823,.30],[180294,.41],[INF,.45]])}},
+ NL:{name:"Netherlands",currency:"EUR",vatName:"VAT",vatRate:21,note:"Box 1, employee below state pension age, with general and labour tax credits.",years:{
+  "2026":nl([[38883,.3575],[78426,.3756],[INF,.495]],3115,.06398,29736,[11965,.08324,25845,996,.31009,45592,5300,.0195,5685]),
+  "2025":nl([[38441,.3582],[76817,.3748],[INF,.495]],3068,.06337,28406,[12169,.08053,26288,980,.3003,43071,5220,.02258,5599])}},
+ IE:{name:"Ireland",currency:"EUR",vatName:"VAT",vatRate:23,status:["single","married"],note:"Employee (PAYE). Married means one income. USC and PRSI are not included.",years:{"2026":ieY,"2025":ieY}},
+ MY:{name:"Malaysia",currency:"MYR",vatName:"Service Tax",vatRate:8,note:"Residents. Only the RM9,000 individual relief is pre-filled; add other reliefs as deductions. Service tax is 8% and sales tax is usually 10%.",years:{"YA 2026":Y(S(my),{std:9000}),"YA 2025":Y(S(my),{std:9000})}},
+ ZA:{name:"South Africa",currency:"ZAR",vatName:"VAT",vatRate:15,note:"Under 65. Medical credits are not included.",years:{
+  "2026/27":za([[245100,.18],[383100,.26],[530200,.31],[695800,.36],[887000,.39],[1878600,.41],[INF,.45]],17820),
+  "2025/26":za([[237100,.18],[370500,.26],[512800,.31],[673000,.36],[857900,.39],[1817000,.41],[INF,.45]],17235)}},
+ NZ:{name:"New Zealand",currency:"NZD",vatName:"GST",vatRate:15,note:"Residents. ACC levy and tax credits are not included.",years:{
+  "2026/27":S([[15600,.105],[53500,.175],[78100,.30],[180000,.33],[INF,.39]]),
+  "2025/26":S([[15600,.105],[53500,.175],[78100,.30],[180000,.33],[INF,.39]])}}
 };
 const fmt=(n,c)=>new Intl.NumberFormat('en-US',{style:'currency',currency:c,maximumFractionDigits:2}).format(n||0);
 const sel=id=>document.getElementById(id);
-
-function currentCountry(){return COUNTRIES[sel('tc-country').value];}
-function currentYearData(){
-  const c=currentCountry();
-  if(c.years){const y=sel('tc-year').value;return c.years[y];}
-  return {std:c.std,brackets:c.brackets};
-}
-function populateCountries(){
-  const s=sel('tc-country');
-  Object.entries(COUNTRIES).forEach(([k,v])=>{const o=document.createElement('option');o.value=k;o.textContent=v.name;s.appendChild(o);});
-  s.value='LK';
-}
-function populateYears(){
-  const c=currentCountry(),w=sel('tc-year-wrap'),s=sel('tc-year');
-  s.innerHTML='';
-  if(c.years){Object.keys(c.years).forEach(y=>{const o=document.createElement('option');o.value=y;o.textContent=y;s.appendChild(o);});w.style.display='';}
-  else w.style.display='none';
-}
+const cur=()=>COUNTRIES[sel('tc-country').value];
+const year=()=>cur().years[sel('tc-year').value];
+const status=()=>cur().status?sel('inc-status').value:'single';
+const stdFor=()=>{const s=year().std;return typeof s==='function'?s(status()):(s||0);};
+function clearOut(){['inc-gross','inc-ded','inc-taxable','inc-tax','inc-net','inc-rate'].forEach(i=>sel(i).textContent='—');sel('inc-breakdown').innerHTML='';}
+function refresh(){sel('inc-std').value=stdFor();clearOut();}
 function applyCountry(){
-  const c=currentCountry();
-  sel('tc-currency-pill').textContent=c.currency;
-  sel('vat-name').textContent=c.vatName;
-  sel('vat-rate').value=c.vatRate;
-  populateYears();
-  sel('inc-std').value=currentYearData().std;
+  const c=cur();
+  sel('tc-currency-pill').textContent=c.currency;sel('vat-name').textContent=c.vatName;sel('vat-rate').value=c.vatRate;
+  const y=sel('tc-year');y.innerHTML='';const ks=Object.keys(c.years);if(/^\d+$/.test(ks[0]))ks.reverse();ks.forEach(k=>y.add(new Option(k,k)));sel('tc-year-wrap').style.display='';
+  const st=sel('inc-status');st.value='single';st.closest('.tc-field').style.display=c.status?'':'none';
+  [...st.options].forEach(o=>{o.hidden=o.disabled=c.status?!c.status.includes(o.value):false;});
   sel('vat-net').textContent=sel('vat-tax').textContent=sel('vat-gross').textContent=sel('vat-applied').textContent='—';
-  sel('inc-gross').textContent=sel('inc-ded').textContent=sel('inc-taxable').textContent=sel('inc-tax').textContent=sel('inc-net').textContent=sel('inc-rate').textContent='—';
-  sel('inc-breakdown').innerHTML='';
+  refresh();
 }
 function calcVAT(){
-  const c=currentCountry(),amt=+sel('vat-amount').value||0,rate=(+sel('vat-rate').value||0)/100,mode=sel('vat-mode').value;
+  const c=cur(),amt=+sel('vat-amount').value||0,rate=(+sel('vat-rate').value||0)/100;
   let net,tax,gross;
-  if(mode==='add'){net=amt;tax=amt*rate;gross=net+tax;} else {gross=amt;net=amt/(1+rate);tax=gross-net;}
-  sel('vat-net').textContent=fmt(net,c.currency);
-  sel('vat-tax').textContent=fmt(tax,c.currency);
-  sel('vat-gross').textContent=fmt(gross,c.currency);
-  sel('vat-applied').textContent=(rate*100).toFixed(2)+'%';
+  if(sel('vat-mode').value==='add'){net=amt;tax=amt*rate;gross=net+tax;}else{gross=amt;net=amt/(1+rate);tax=gross-net;}
+  sel('vat-net').textContent=fmt(net,c.currency);sel('vat-tax').textContent=fmt(tax,c.currency);sel('vat-gross').textContent=fmt(gross,c.currency);sel('vat-applied').textContent=(rate*100).toFixed(2)+'%';
 }
 function calcIncome(){
-  const c=currentCountry(),y=currentYearData();
-  let income=+sel('inc-income').value||0;
-  if(sel('inc-period').value==='month') income*=12;
+  const c=cur(),y=year(),code=sel('tc-country').value;
+  let income=+sel('inc-income').value||0;if(sel('inc-period').value==='month')income*=12;
   const ded=+sel('inc-deduct').value||0,std=+sel('inc-std').value||0;
-  const taxable=Math.max(0,income-std-ded);
-  let remaining=taxable,tax=0,rows=[];
-  for(const [size,rate] of y.brackets){
-    if(remaining<=0)break;
-    const slice=Math.min(remaining,size);
-    const t=slice*rate;tax+=t;remaining-=slice;
-    rows.push(`<tr><td>${fmt(slice,c.currency)}</td><td>${(rate*100).toFixed(2)}%</td><td>${fmt(t,c.currency)}</td></tr>`);
-  }
-  sel('inc-gross').textContent=fmt(income,c.currency);
-  sel('inc-ded').textContent=fmt(std+ded,c.currency);
-  sel('inc-taxable').textContent=fmt(taxable,c.currency);
-  sel('inc-tax').textContent=fmt(tax,c.currency);
-  sel('inc-net').textContent=fmt(income-tax,c.currency);
-  sel('inc-rate').textContent=income>0?((tax/income)*100).toFixed(2)+'%':'0%';
-  const monthly=c.name==="Sri Lanka"&&income>0?`<p class="tc-note"><strong>Average monthly APIT if all income is salary: ${fmt(tax/12,c.currency)}</strong>. Your employer withholds APIT using IRD tables, so the actual monthly amount can differ.</p>`:'';
-  const ynote=y.note?`<p class="tc-note">${y.note} <a href="tax-updates.html">Latest gazettes and notices</a></p>`:'';
-  sel('inc-breakdown').innerHTML=(rows.length?`<table><thead><tr><th>Slice</th><th>Rate</th><th>Tax</th></tr></thead><tbody>${rows.join('')}</tbody></table>`:'')+monthly+ynote;
+  let taxable=Math.max(0,income-std-ded);
+  const r=y.calc(taxable,status(),income);
+  if(r.allow!==undefined){taxable=Math.max(0,taxable-r.allow);}
+  const allow=r.allow||0,tax=r.tax;
+  sel('inc-gross').textContent=fmt(income,c.currency);sel('inc-ded').textContent=fmt(std+ded+allow,c.currency);
+  sel('inc-taxable').textContent=fmt(taxable,c.currency);sel('inc-tax').textContent=fmt(tax,c.currency);
+  sel('inc-net').textContent=fmt(income-tax,c.currency);sel('inc-rate').textContent=income>0?((tax/income)*100).toFixed(2)+'%':'0%';
+  const rows=r.rows.map(([s,rt,tx])=>s===null?`<tr><td colspan="2">${rt}</td><td>${fmt(tx,c.currency)}</td></tr>`:`<tr><td>${fmt(s,c.currency)}</td><td>${(rt*100).toFixed(2)}%</td><td>${fmt(tx,c.currency)}</td></tr>`).join('');
+  const monthly=code==='LK'&&income>0?`<p class="tc-note"><strong>Average monthly APIT if all income is salary: ${fmt(tax/12,c.currency)}</strong>. Your employer withholds APIT using IRD tables, so the actual monthly amount can differ.</p>`:'';
+  const link=code==='LK'?' <a href="tax-updates.html">Latest gazettes and notices</a>':code==='AE'?' <a href="uae-tax-updates.html">UAE laws and notices</a>':'';
+  sel('inc-breakdown').innerHTML=(rows?`<table><thead><tr><th>Slice</th><th>Rate</th><th>Tax</th></tr></thead><tbody>${rows}</tbody></table>`:'')+monthly+`<p class="tc-note">${[c.note,y.note].filter(Boolean).join(' ')} Estimate only.${link}</p>`;
 }
 document.addEventListener('DOMContentLoaded',()=>{
-  populateCountries();applyCountry();
+  Object.entries(COUNTRIES).forEach(([k,v])=>sel('tc-country').add(new Option(v.name,k)));sel('tc-country').value='LK';applyCountry();
   sel('tc-country').addEventListener('change',applyCountry);
-  sel('tc-year').addEventListener('change',()=>{sel('inc-std').value=currentYearData().std;});
-  sel('vat-calc').addEventListener('click',calcVAT);
-  sel('inc-calc').addEventListener('click',calcIncome);
+  sel('tc-year').addEventListener('change',refresh);sel('inc-status').addEventListener('change',refresh);
+  sel('vat-calc').addEventListener('click',calcVAT);sel('inc-calc').addEventListener('click',calcIncome);
 });
 </script>
 </body>
