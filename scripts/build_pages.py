@@ -304,3 +304,6 @@ page('tax-faq.html','Sri Lanka Tax FAQ: VAT, APIT, EPF, ETF, TIN | Numera 360','
 print('more built')
 import os, runpy
 runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'clean_urls.py'))
+
+import runpy,os
+runpy.run_path(os.path.join('scripts','split_updates.py'))

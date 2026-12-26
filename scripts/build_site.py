@@ -28,8 +28,6 @@ def NAV(active):
           <a href="industries.html">Industries we support</a>
         </div>
       </div>
-      {a("insights.html","Insights")}
-      {a("about.html","About")}
       <div class="nav-dd">
         <a href="resources.html"{" class=\"active\"" if active=="Resources" else ""}>Resources</a>
         <button type="button" class="dd-btn" aria-label="Show resources menu" aria-expanded="false">{chev}</button>
@@ -49,6 +47,8 @@ def NAV(active):
           <a href="tax-updates.html">Gazettes and notices</a>
         </div>
       </div>
+      {a("insights.html","Insights")}
+      {a("about.html","About")}
       {a("contact.html","Contact")}
       <a href="contact.html#quote" class="nav-cta">Request a quote</a>
     </nav>'''
@@ -407,7 +407,7 @@ body=f'''<!-- HERO -->
     </div>
   </div>
 </section>'''
-page('index.html','Numera 360 | Accounting, Bookkeeping, Tax & Business Support','Numera 360 provides professional accounting, bookkeeping, financial reporting, tax support, payroll and business services for local and international businesses.',body,hlds,'<script src="home.js" defer></script>\n<script src="tax-calendar.js" defer></script>',css=('style','connect','home','tax','brief'),bodycls='home')
+page('index.html','Numera 360 | Accounting, Bookkeeping, Tax & Business Support','Accounting, bookkeeping, tax, payroll and company incorporation support from Numera 360 for businesses in Sri Lanka, with remote accounting abroad.',body,hlds,'<script src="home.js" defer></script>\n<script src="tax-calendar.js" defer></script>',css=('style','connect','home','tax','brief'),bodycls='home')
 
 # ---------- contact form ----------
 c=open('contact.html',encoding='utf-8').read()
@@ -475,3 +475,11 @@ open('_headers','w').write('''/*
 print('site built',len(core),'urls')
 import os, runpy
 runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'clean_urls.py'))
+
+# ---------- UAE page (uae.html is hand-written; keep it listed) ----------
+def _patch(f,old,new):
+    s=open(f,encoding='utf-8').read()
+    if new not in s: open(f,'w',encoding='utf-8').write(s.replace(old,new+old,1))
+_patch('sitemap.xml','</urlset>',f'  <url><loc>{SITE}/uae</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>\n')
+_patch('llms.txt','\n\n## About',f'\n- [UAE Accounting & Bookkeeping Support]({SITE}/uae): remote bookkeeping and financial reporting for businesses in the United Arab Emirates. Tax return filing and company incorporation are not included.')
+_patch('global-support.html','<p class="small">Client names and details are kept confidential.</p>','<p><a href="uae.html">Accounting support for UAE businesses</a></p>\n')
